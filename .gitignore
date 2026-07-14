@@ -2,6 +2,7 @@ node_modules/
 dist/
 .astro/
 .DS_Store
+.env
 products-src/node_modules/
 products-src/*.pdf
 .claude/launch.json
