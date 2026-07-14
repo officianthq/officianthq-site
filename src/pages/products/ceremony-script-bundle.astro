@@ -1,0 +1,64 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE } from "../../config";
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: "Wedding Ceremony Script Bundle",
+  description: "6 complete, editable wedding ceremony scripts plus mix-and-match openings, vows, ring exchanges, and pronouncements for first-time officiants.",
+  brand: { "@type": "Brand", name: SITE_NAME },
+  url: `${SITE_URL}/products/ceremony-script-bundle`,
+  offers: { "@type": "Offer", price: "19.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_SCRIPTS },
+}];
+---
+<Base
+  title="Wedding Ceremony Script Bundle — 6 Complete Editable Scripts | Officiant HQ"
+  description="Six complete wedding ceremony scripts (traditional, modern, short, interfaith, elopement, vow renewal) plus mix-and-match sections. Editable Word + PDF, instant download, $19."
+  jsonLd={jsonLd}
+  ogType="product"
+>
+  <div class="narrow" style="margin:0 auto;">
+    <div class="eyebrow">Digital download · Word + PDF</div>
+    <h1>The Wedding Ceremony Script Bundle</h1>
+    <p style="font-size:1.15rem;">
+      You said yes to officiating. Then you opened a blank document and realized you have
+      <em>no idea what actually gets said at a wedding.</em> This bundle fixes that in the next five minutes.
+    </p>
+    <p><a class="btn" href={GUMROAD_SCRIPTS}>Download now — $19</a></p>
+
+    <h2 class="sans">What's inside</h2>
+    <ul>
+      <li><strong>6 complete ceremony scripts</strong> — read them word-for-word or edit freely:
+        <ul>
+          <li>Classic Traditional (non-denominational, ~20 min)</li>
+          <li>Modern &amp; Heartfelt (secular, warm, ~15 min)</li>
+          <li>Short &amp; Sweet (~8 min, perfect for nervous first-timers)</li>
+          <li>Interfaith / Blended Families</li>
+          <li>Elopement &amp; Tiny Wedding (2–10 guests)</li>
+          <li>Vow Renewal</li>
+        </ul>
+      </li>
+      <li><strong>Mix-and-match section library</strong> — 5 openings, 6 readings, 4 vow styles, 3 ring exchanges, 4 pronouncements. Build a custom ceremony like Lego.</li>
+      <li><strong>Personalization worksheet</strong> — 12 questions to ask the couple so the ceremony sounds like <em>them</em>, not a template.</li>
+      <li><strong>Editable .docx + print-ready PDF</strong> of everything.</li>
+    </ul>
+
+    <h2 class="sans">Who this is for</h2>
+    <p>
+      Friends, siblings, cousins, and coworkers officiating for the first time. No clergy experience,
+      no public-speaking background required. Every script is written in plain, natural American English —
+      no thee, no thou, unless you want it.
+    </p>
+
+    <h2 class="sans">Common questions</h2>
+    <p><strong>Can I edit the scripts?</strong> Yes — the .docx files are fully editable. Swap names, cut sections, merge two scripts.</p>
+    <p><strong>How long are the ceremonies?</strong> From 8 minutes (Short &amp; Sweet) to about 20 minutes (Classic Traditional).</p>
+    <p><strong>Is this instant?</strong> Yes. You get the download link immediately after checkout.</p>
+
+    <div class="cta-box" style="text-align:center;">
+      <h3 class="sans">Better together</h3>
+      <p>Add the Checklist &amp; Timeline Kit and save — the Complete Bundle is $24 (a $28 value).</p>
+      <a class="btn gold" href={GUMROAD_BUNDLE}>Get the Complete Bundle — $24</a>
+    </div>
+  </div>
+</Base>

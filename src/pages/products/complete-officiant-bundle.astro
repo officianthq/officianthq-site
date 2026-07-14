@@ -1,0 +1,55 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE_URL, SITE_NAME, GUMROAD_BUNDLE } from "../../config";
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: "Complete Officiant Bundle",
+  description: "Everything a first-time wedding officiant needs: 6 complete ceremony scripts, mix-and-match section library, 12-week timeline, legal checklist, rehearsal guide, and day-of run sheet.",
+  brand: { "@type": "Brand", name: SITE_NAME },
+  url: `${SITE_URL}/products/complete-officiant-bundle`,
+  offers: { "@type": "Offer", price: "24.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_BUNDLE },
+}];
+---
+<Base
+  title="Complete Officiant Bundle — Scripts + Checklists + Run Sheet | Officiant HQ"
+  description="The all-in-one kit for first-time wedding officiants: 6 editable ceremony scripts, mix-and-match sections, 12-week timeline, legal checklist, rehearsal guide, and day-of run sheet. $24."
+  jsonLd={jsonLd}
+  ogType="product"
+>
+  <div class="narrow" style="margin:0 auto;">
+    <div class="eyebrow">Digital download · Best value</div>
+    <h1>The Complete Officiant Bundle</h1>
+    <p style="font-size:1.15rem;">
+      From "wait, I have to get <em>ordained</em>?" to the moment you say "you may kiss" — one download
+      that carries you through the whole thing.
+    </p>
+    <p><a class="btn gold" href={GUMROAD_BUNDLE}>Download the Complete Bundle — $24</a></p>
+
+    <h2 class="sans">Everything included</h2>
+    <div class="grid cols2">
+      <div class="card">
+        <h3 class="sans" style="margin-top:0;">✍️ Ceremony Script Bundle <span class="muted">($19 value)</span></h3>
+        <ul>
+          <li>6 complete, editable ceremony scripts</li>
+          <li>Mix-and-match openings, readings, vows, ring exchanges, pronouncements</li>
+          <li>Couple personalization worksheet</li>
+          <li>.docx + PDF formats</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 class="sans" style="margin-top:0;">✅ Checklist &amp; Timeline Kit <span class="muted">($9 value)</span></h3>
+        <ul>
+          <li>12-week countdown timeline</li>
+          <li>Legal to-do checklist</li>
+          <li>30-minute rehearsal guide</li>
+          <li>Printable day-of run sheet</li>
+        </ul>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:2rem;">
+      <strong>$28 value — yours for $24.</strong><br />
+      <a class="btn gold" href={GUMROAD_BUNDLE} style="margin-top:.7rem;">Get instant access</a>
+    </p>
+  </div>
+</Base>

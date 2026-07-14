@@ -1,0 +1,78 @@
+---
+import Base from "../layouts/Base.astro";
+import PostCard from "../components/PostCard.astro";
+import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE, CATEGORIES } from "../config";
+import { getPublishedPosts } from "../utils";
+const posts = (await getPublishedPosts()).slice(0, 6);
+const jsonLd = [
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE_NAME,
+    url: SITE_URL,
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: SITE_NAME,
+    url: SITE_URL,
+  },
+];
+---
+<Base
+  title="Officiant HQ — Wedding Ceremony Scripts & Guides for First-Time Officiants"
+  description="Asked to officiate a wedding? Get ready-to-read ceremony scripts, week-by-week checklists, and practical guides written for first-time wedding officiants."
+  jsonLd={jsonLd}
+>
+  <section style="text-align:center; padding:2rem 0 3rem;">
+    <div class="eyebrow">For first-time wedding officiants</div>
+    <h1 style="font-size:2.7rem; max-width:44rem; margin:0.3em auto;">Someone asked you to officiate their wedding. Now what?</h1>
+    <p style="max-width:38rem; margin:1em auto; font-size:1.15rem;">
+      Deep breath — you've got this. Officiant HQ gives you complete ceremony scripts,
+      legal checklists, and calm, practical guidance so you can stand up there and nail it.
+    </p>
+    <p>
+      <a class="btn" href={GUMROAD_SCRIPTS}>Get the Ceremony Script Bundle — $19</a>
+      &nbsp; <a class="btn gold" href={GUMROAD_BUNDLE}>Complete Bundle — $24</a>
+    </p>
+    <p class="muted">Instant download · Editable Word + PDF · Written for real first-timers</p>
+  </section>
+
+  <section>
+    <h2 class="sans" style="text-align:center;">Start with your biggest question</h2>
+    <div class="grid cols3" style="margin-top:1.5rem;">
+      <div class="card">
+        <h3>"What do I even say?"</h3>
+        <p class="muted">6 complete scripts you can read word-for-word or make your own — traditional to totally modern.</p>
+        <a href="/products/ceremony-script-bundle" class="sans">Ceremony Script Bundle →</a>
+      </div>
+      <div class="card">
+        <h3>"Is this even legal?"</h3>
+        <p class="muted">State-by-state guides on ordination, signing the license, and what actually makes a marriage official.</p>
+        <a href="/legal-ordination" class="sans">Legal & Ordination guides →</a>
+      </div>
+      <div class="card">
+        <h3>"What if I mess up?"</h3>
+        <p class="muted">Nerves, pacing, microphone technique, and recovering gracefully when things go sideways.</p>
+        <a href="/nerves-delivery" class="sans">Nerves & Delivery guides →</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sans">Latest guides</h2>
+    <div class="grid cols3">
+      {posts.map((post) => <PostCard post={post} />)}
+    </div>
+    <p style="text-align:center; margin-top:1.5rem;"><a class="btn" href="/blog" style="background:var(--ink);">Browse all guides</a></p>
+  </section>
+
+  <section class="cta-box" style="text-align:center;">
+    <h2 class="sans" style="margin-top:0;">Officiating is a gift. Give it well.</h2>
+    <p style="max-width:36rem; margin:0.8em auto;">
+      They chose <em>you</em> over a stranger for the most important 20 minutes of their wedding day.
+      Our downloads make sure that trust pays off.
+    </p>
+    <a class="btn" href="/products/complete-officiant-bundle">See the Complete Bundle</a>
+  </section>
+</Base>

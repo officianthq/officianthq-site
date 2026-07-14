@@ -1,0 +1,36 @@
+---
+import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../config";
+interface Props { product: "scripts" | "checklist" | "bundle" }
+const { product } = Astro.props;
+const data = {
+  scripts: {
+    title: "Get 6 Complete, Ready-to-Read Ceremony Scripts",
+    body: "Stop staring at a blank page. The Wedding Ceremony Script Bundle gives you 6 full ceremony scripts (traditional, modern, short & sweet, interfaith, elopement, vow renewal) plus mix-and-match openings, vows, and ring exchanges — in editable Word format.",
+    href: "/products/ceremony-script-bundle",
+    buy: GUMROAD_SCRIPTS,
+    price: "$19",
+  },
+  checklist: {
+    title: "Never Wonder \"What Am I Forgetting?\" Again",
+    body: "The First-Time Officiant Checklist & Timeline Kit walks you week by week from \"I said yes\" to the final pronouncement — legal to-dos, rehearsal guide, and a day-of run sheet you can hold in your hand.",
+    href: "/products/officiant-checklist-kit",
+    buy: GUMROAD_CHECKLIST,
+    price: "$9",
+  },
+  bundle: {
+    title: "Everything You Need to Officiate With Confidence",
+    body: "The Complete Officiant Bundle: 6 full ceremony scripts, mix-and-match sections, the 12-week timeline, legal checklist, rehearsal guide, and day-of run sheet — everything in one download.",
+    href: "/products/complete-officiant-bundle",
+    buy: GUMROAD_BUNDLE,
+    price: "$24",
+  },
+}[product];
+---
+<div class="cta-box">
+  <h3 class="sans">{data.title}</h3>
+  <p>{data.body}</p>
+  <p>
+    <a class="btn" href={data.buy}>Download now — {data.price}</a>
+    &nbsp; <a href={data.href} class="sans">See what's inside →</a>
+  </p>
+</div>

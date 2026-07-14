@@ -1,0 +1,47 @@
+---
+import Base from "../../layouts/Base.astro";
+import { SITE_URL, SITE_NAME, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
+const jsonLd = [{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  name: "First-Time Officiant Checklist & Timeline Kit",
+  description: "A 12-week countdown timeline, legal to-do checklist, rehearsal guide, and day-of run sheet for first-time wedding officiants.",
+  brand: { "@type": "Brand", name: SITE_NAME },
+  url: `${SITE_URL}/products/officiant-checklist-kit`,
+  offers: { "@type": "Offer", price: "9.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_CHECKLIST },
+}];
+---
+<Base
+  title="First-Time Officiant Checklist & Timeline Kit | Officiant HQ"
+  description="A 12-week officiant countdown, legal to-do checklist, rehearsal guide, and printable day-of run sheet so you never wonder what you're forgetting. Instant PDF, $9."
+  jsonLd={jsonLd}
+  ogType="product"
+>
+  <div class="narrow" style="margin:0 auto;">
+    <div class="eyebrow">Digital download · Printable PDF</div>
+    <h1>The First-Time Officiant Checklist &amp; Timeline Kit</h1>
+    <p style="font-size:1.15rem;">
+      The scary part of officiating isn't the speaking — it's the quiet 3 a.m. fear that you're
+      forgetting something important. This kit replaces that fear with a plan.
+    </p>
+    <p><a class="btn" href={GUMROAD_CHECKLIST}>Download now — $9</a></p>
+
+    <h2 class="sans">What's inside</h2>
+    <ul>
+      <li><strong>12-week countdown timeline</strong> — exactly what to do each week, from getting ordained to the final read-through.</li>
+      <li><strong>Legal to-do checklist</strong> — ordination, county clerk questions, marriage license handling, signing, and returning it on time.</li>
+      <li><strong>Rehearsal guide</strong> — how to run a 30-minute rehearsal that actually prevents day-of chaos.</li>
+      <li><strong>Day-of run sheet</strong> — a one-page sheet you can literally hold: processional order, cue lines, license signing, and a "if something goes wrong" panel.</li>
+    </ul>
+
+    <h2 class="sans">Common questions</h2>
+    <p><strong>Does this cover my state's laws?</strong> It gives you the exact questions to confirm with your county clerk — the one authority that always has the final say. Pair it with our <a href="/legal-ordination">state guides</a>.</p>
+    <p><strong>Can I print it?</strong> Yes — it's a clean, printer-friendly PDF.</p>
+
+    <div class="cta-box" style="text-align:center;">
+      <h3 class="sans">Need the words too?</h3>
+      <p>The Complete Bundle adds 6 full ceremony scripts and the section library for just $15 more.</p>
+      <a class="btn gold" href={GUMROAD_BUNDLE}>Get the Complete Bundle — $24</a>
+    </div>
+  </div>
+</Base>

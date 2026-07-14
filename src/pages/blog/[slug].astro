@@ -1,0 +1,88 @@
+---
+import { render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import ProductCta from "../../components/ProductCta.astro";
+import PostCard from "../../components/PostCard.astro";
+import Comments from "../../components/Comments.astro";
+import { CATEGORIES, SITE_URL, SITE_NAME } from "../../config";
+import { getPublishedPosts, formatDate } from "../../utils";
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const catName = CATEGORIES[post.data.category];
+const url = `${SITE_URL}/blog/${post.id}`;
+
+const related = (await getPublishedPosts())
+  .filter((p) => p.id !== post.id && p.data.category === post.data.category)
+  .slice(0, 3);
+
+const jsonLd: object[] = [
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: post.data.title,
+    description: post.data.description,
+    datePublished: post.data.pubDate.toISOString(),
+    mainEntityOfPage: url,
+    author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: SITE_URL },
+      { "@type": "ListItem", position: 2, name: catName, item: `${SITE_URL}/${post.data.category}` },
+      { "@type": "ListItem", position: 3, name: post.data.title, item: url },
+    ],
+  },
+];
+if (post.data.faq?.length) {
+  jsonLd.push({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: post.data.faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  });
+}
+---
+<Base title={`${post.data.title} — ${SITE_NAME}`} description={post.data.description} jsonLd={jsonLd} ogType="article">
+  <div class="narrow" style="margin:0 auto;">
+    <div class="breadcrumbs">
+      <a href="/">Home</a> › <a href={`/${post.data.category}`}>{catName}</a>
+    </div>
+    <article>
+      <h1>{post.data.title}</h1>
+      <p class="postmeta">Published {formatDate(post.data.pubDate)} · {catName}</p>
+      <Content />
+    </article>
+    <ProductCta product={post.data.product} />
+    {post.data.faq?.length ? (
+      <section>
+        <h2 class="sans">Frequently asked questions</h2>
+        {post.data.faq.map((f) => (
+          <details style="margin-bottom:.8rem;">
+            <summary class="sans" style="font-weight:600; cursor:pointer;">{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </section>
+    ) : null}
+    {related.length ? (
+      <section>
+        <h2 class="sans">Keep reading</h2>
+        <div class="grid cols3">
+          {related.map((p) => <PostCard post={p} />)}
+        </div>
+      </section>
+    ) : null}
+    <Comments slug={post.id} />
+  </div>
+</Base>

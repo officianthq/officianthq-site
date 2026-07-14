@@ -1,0 +1,120 @@
+---
+import Base from "../../layouts/Base.astro";
+---
+<Base title="Admin — Officiant HQ" description="Admin dashboard." noindex={true}>
+  <div class="narrow" style="margin:0 auto;">
+    <h1>Admin</h1>
+
+    <div id="login-box" class="card" style="max-width:24rem;">
+      <p class="muted">Sign in with the admin account to moderate comments.</p>
+      <input type="email" id="a-email" placeholder="Email" style="width:100%; padding:.6rem; margin-bottom:.6rem; border:1px solid var(--border); border-radius:6px;" />
+      <input type="password" id="a-pass" placeholder="Password" style="width:100%; padding:.6rem; margin-bottom:.6rem; border:1px solid var(--border); border-radius:6px;" />
+      <button id="a-login" class="btn">Sign in</button>
+      <p id="a-status" class="muted"></p>
+    </div>
+
+    <div id="dashboard" style="display:none;">
+      <div class="sans" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <span class="muted">Signed in</span>
+        <button id="a-logout" class="btn" style="background:var(--ink);">Sign out</button>
+      </div>
+
+      <h2 class="sans">Product links</h2>
+      <p class="muted">Edit these in <code>src/config.ts</code> and redeploy — they're not stored in the database. Current values are shown here for reference only.</p>
+
+      <h2 class="sans">All comments</h2>
+      <div style="margin-bottom:1rem;">
+        <input type="text" id="filter-slug" placeholder="Filter by article slug…" class="sans" style="padding:.5rem; border:1px solid var(--border); border-radius:6px; width:100%; max-width:26rem;" />
+      </div>
+      <div id="admin-comments"></div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { supabase } from "../../lib/supabase";
+
+  const loginBox = document.getElementById("login-box")!;
+  const dashboard = document.getElementById("dashboard")!;
+  const statusEl = document.getElementById("a-status")!;
+  const commentsEl = document.getElementById("admin-comments")!;
+  const filterInput = document.getElementById("filter-slug") as HTMLInputElement;
+
+  function esc(s: string) {
+    const d = document.createElement("div");
+    d.textContent = s;
+    return d.innerHTML;
+  }
+
+  async function checkSession() {
+    if (!supabase) return;
+    const { data } = await supabase.auth.getSession();
+    if (data.session) {
+      loginBox.style.display = "none";
+      dashboard.style.display = "block";
+      loadComments();
+    } else {
+      loginBox.style.display = "block";
+      dashboard.style.display = "none";
+    }
+  }
+
+  document.getElementById("a-login")?.addEventListener("click", async () => {
+    if (!supabase) return;
+    const email = (document.getElementById("a-email") as HTMLInputElement).value.trim();
+    const password = (document.getElementById("a-pass") as HTMLInputElement).value;
+    statusEl.textContent = "Signing in…";
+    const { error } = await supabase.auth.signInWithPassword({ email, password });
+    if (error) {
+      statusEl.textContent = error.message;
+      return;
+    }
+    statusEl.textContent = "";
+    checkSession();
+  });
+
+  document.getElementById("a-logout")?.addEventListener("click", async () => {
+    await supabase?.auth.signOut();
+    checkSession();
+  });
+
+  async function loadComments() {
+    if (!supabase) return;
+    const filter = filterInput.value.trim();
+    let query = supabase.from("comments").select("*").order("created_at", { ascending: false });
+    if (filter) query = query.eq("post_slug", filter);
+    const { data, error } = await query;
+    if (error) {
+      commentsEl.innerHTML = `<p class="muted">${esc(error.message)}</p>`;
+      return;
+    }
+    if (!data?.length) {
+      commentsEl.innerHTML = `<p class="muted">No comments found.</p>`;
+      return;
+    }
+    commentsEl.innerHTML = data
+      .map(
+        (c: any) => `
+      <div class="card" style="margin-bottom:.75rem;">
+        <div class="sans muted" style="font-size:.85rem;">${esc(c.post_slug)} · ${new Date(c.created_at).toLocaleString()} ${c.is_author ? " · author" : ""} ${c.approved ? "" : " · <strong>pending</strong>"}</div>
+        <div class="sans" style="font-weight:600; margin-top:.3rem;">${esc(c.author_name)}</div>
+        <p style="margin:.3rem 0;">${esc(c.body)}</p>
+        <button class="sans del-btn" data-id="${c.id}" style="background:#c0392b; color:#fff; border:none; padding:.3rem .8rem; border-radius:6px; cursor:pointer;">Delete</button>
+      </div>`
+      )
+      .join("");
+    commentsEl.querySelectorAll(".del-btn").forEach((btn) =>
+      btn.addEventListener("click", async (e) => {
+        const id = (e.target as HTMLElement).dataset.id;
+        if (!supabase || !id) return;
+        if (!confirm("Delete this comment?")) return;
+        await supabase.from("comments").delete().eq("id", id);
+        loadComments();
+      })
+    );
+  }
+
+  filterInput?.addEventListener("input", () => loadComments());
+
+  checkSession();
+</script>

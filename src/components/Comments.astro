@@ -1,0 +1,109 @@
+---
+interface Props { slug: string }
+const { slug } = Astro.props;
+---
+<section id="comments" data-slug={slug}>
+  <h2 class="sans">Comments</h2>
+  <div id="comments-list" class="muted">Loading comments…</div>
+
+  <form id="comment-form" class="sans" style="margin-top:1.5rem;">
+    <div style="display:flex; gap:.75rem; flex-wrap:wrap;">
+      <input type="text" id="c-name" placeholder="Your name" required style="flex:1; min-width:160px; padding:.6rem; border:1px solid var(--border); border-radius:6px;" />
+    </div>
+    <textarea id="c-body" placeholder="Ask a question or share your experience…" required rows="4" style="width:100%; margin-top:.75rem; padding:.6rem; border:1px solid var(--border); border-radius:6px; font-family:inherit;"></textarea>
+    <button type="submit" class="btn" style="margin-top:.75rem;">Post comment</button>
+    <span id="c-status" class="muted" style="margin-left:.75rem;"></span>
+  </form>
+</section>
+
+<style>
+  .comment { border-bottom: 1px solid var(--border); padding: 1rem 0; }
+  .comment.reply { margin-left: 2rem; border-left: 3px solid var(--accent); padding-left: 1rem; border-bottom: none; }
+  .comment-author { font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; }
+  .comment-author.author-badge::after { content: " · Officiant HQ"; color: var(--accent-dark); font-weight: 400; font-size: .8em; }
+  .comment-date { font-size: .8rem; color: var(--ink-soft); font-family: "Segoe UI", system-ui, sans-serif; }
+</style>
+
+<script>
+  import { supabase } from "../lib/supabase";
+
+  const section = document.getElementById("comments")!;
+  const slug = section.dataset.slug!;
+  const listEl = document.getElementById("comments-list")!;
+  const form = document.getElementById("comment-form") as HTMLFormElement;
+  const statusEl = document.getElementById("c-status")!;
+
+  function esc(s: string) {
+    const d = document.createElement("div");
+    d.textContent = s;
+    return d.innerHTML;
+  }
+
+  function render(comments: any[]) {
+    if (!comments.length) {
+      listEl.innerHTML = "<p class='muted'>No comments yet — be the first to ask a question.</p>";
+      return;
+    }
+    const top = comments.filter((c) => !c.parent_id);
+    const byParent: Record<string, any[]> = {};
+    comments.filter((c) => c.parent_id).forEach((c) => {
+      (byParent[c.parent_id] ||= []).push(c);
+    });
+    const date = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+    listEl.innerHTML = top
+      .map((c) => `
+        <div class="comment">
+          <div class="comment-author${c.is_author ? " author-badge" : ""}">${esc(c.author_name)}</div>
+          <div class="comment-date">${date(c.created_at)}</div>
+          <p>${esc(c.body)}</p>
+          ${(byParent[c.id] || [])
+            .map(
+              (r) => `
+            <div class="comment reply">
+              <div class="comment-author${r.is_author ? " author-badge" : ""}">${esc(r.author_name)}</div>
+              <div class="comment-date">${date(r.created_at)}</div>
+              <p>${esc(r.body)}</p>
+            </div>`
+            )
+            .join("")}
+        </div>`)
+      .join("");
+  }
+
+  async function load() {
+    if (!supabase) {
+      listEl.innerHTML = "<p class='muted'>Comments are temporarily unavailable.</p>";
+      return;
+    }
+    const { data, error } = await supabase
+      .from("comments")
+      .select("*")
+      .eq("post_slug", slug)
+      .eq("approved", true)
+      .order("created_at", { ascending: true });
+    if (error) {
+      listEl.innerHTML = "<p class='muted'>Comments are temporarily unavailable.</p>";
+      return;
+    }
+    render(data || []);
+  }
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!supabase) return;
+    const name = (document.getElementById("c-name") as HTMLInputElement).value.trim();
+    const body = (document.getElementById("c-body") as HTMLTextAreaElement).value.trim();
+    if (!name || !body) return;
+    statusEl.textContent = "Posting…";
+    const { error } = await supabase.from("comments").insert({ post_slug: slug, author_name: name, body });
+    if (error) {
+      statusEl.textContent = "Something went wrong — please try again.";
+      return;
+    }
+    statusEl.textContent = "Posted!";
+    form.reset();
+    load();
+  });
+
+  load();
+</script>

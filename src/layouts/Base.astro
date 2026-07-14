@@ -1,0 +1,150 @@
+---
+import { SITE_URL, SITE_NAME, CATEGORIES } from "../config";
+interface Props {
+  title: string;
+  description: string;
+  jsonLd?: object[];
+  ogType?: string;
+  noindex?: boolean;
+}
+const { title, description, jsonLd = [], ogType = "website", noindex = false } = Astro.props;
+const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ""), SITE_URL).href;
+---
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    {noindex && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    {jsonLd.map((block) => (
+      <script type="application/ld+json" set:html={JSON.stringify(block)} />
+    ))}
+    <style is:global>
+      :root {
+        --ink: #2b2540;
+        --ink-soft: #5d5575;
+        --accent: #7c5cbf;
+        --accent-dark: #5f3fa6;
+        --gold: #c9a227;
+        --bg: #fdfcfa;
+        --bg-alt: #f5f1ea;
+        --border: #e6e0d6;
+        --max: 72rem;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background: var(--bg);
+        line-height: 1.7;
+        font-size: 1.06rem;
+      }
+      h1, h2, h3, .sans { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+      h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 .6em; }
+      h2 { font-size: 1.5rem; margin-top: 2em; }
+      a { color: var(--accent-dark); }
+      img { max-width: 100%; }
+      .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+      .narrow { max-width: 46rem; }
+      header.site {
+        background: #fff;
+        border-bottom: 1px solid var(--border);
+        font-family: "Segoe UI", system-ui, sans-serif;
+      }
+      header.site .wrap { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding-top: .9rem; padding-bottom: .9rem; }
+      .logo { font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
+      .logo span { color: var(--accent); }
+      nav.main { display: flex; gap: 1.1rem; flex-wrap: wrap; margin-left: auto; }
+      nav.main a { text-decoration: none; color: var(--ink-soft); font-size: .95rem; }
+      nav.main a:hover { color: var(--accent-dark); }
+      nav.main a.cta {
+        background: var(--accent); color: #fff; padding: .35rem .9rem; border-radius: 999px;
+      }
+      nav.main a.cta:hover { background: var(--accent-dark); color: #fff; }
+      main { padding: 2.5rem 0 4rem; }
+      .btn {
+        display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+        padding: .8rem 1.6rem; border-radius: 8px; font-family: "Segoe UI", system-ui, sans-serif;
+        font-weight: 600; font-size: 1.05rem;
+      }
+      .btn:hover { background: var(--accent-dark); }
+      .btn.gold { background: var(--gold); }
+      .card {
+        background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem;
+      }
+      .grid { display: grid; gap: 1.25rem; }
+      @media (min-width: 720px) { .grid.cols3 { grid-template-columns: repeat(3, 1fr); } .grid.cols2 { grid-template-columns: repeat(2, 1fr); } }
+      .muted { color: var(--ink-soft); font-size: .92rem; }
+      .eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .78rem; color: var(--accent-dark); font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; }
+      footer.site {
+        background: var(--ink); color: #cfc8e0; font-family: "Segoe UI", system-ui, sans-serif;
+        padding: 2.5rem 0; font-size: .92rem; margin-top: 2rem;
+      }
+      footer.site a { color: #e6e0f5; }
+      footer.site .cols { display: flex; gap: 3rem; flex-wrap: wrap; }
+      .breadcrumbs { font-family: "Segoe UI", system-ui, sans-serif; font-size: .85rem; color: var(--ink-soft); margin-bottom: 1.2rem; }
+      .postmeta { color: var(--ink-soft); font-size: .9rem; font-family: "Segoe UI", system-ui, sans-serif; }
+      article h2 { border-bottom: 2px solid var(--bg-alt); padding-bottom: .25em; }
+      blockquote { border-left: 4px solid var(--accent); margin: 1.5em 0; padding: .5em 1.2em; background: var(--bg-alt); font-style: italic; }
+      table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+      th, td { border: 1px solid var(--border); padding: .5rem .7rem; text-align: left; }
+      th { background: var(--bg-alt); font-family: "Segoe UI", system-ui, sans-serif; }
+      .cta-box {
+        background: linear-gradient(135deg, #f3edff, #faf6ec); border: 1px solid var(--border);
+        border-radius: 12px; padding: 1.6rem; margin: 2.2rem 0;
+      }
+      .cta-box h3 { margin-top: 0; }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="logo" href="/">Officiant<span>HQ</span></a>
+        <nav class="main">
+          <a href="/blog">Guides</a>
+          {Object.entries(CATEGORIES).map(([slug, name]) => (
+            <a href={`/${slug}`}>{name}</a>
+          ))}
+          <a href="/products/ceremony-script-bundle" class="cta">Get the Scripts</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap">
+        <slot />
+      </div>
+    </main>
+    <footer class="site">
+      <div class="wrap cols">
+        <div>
+          <strong>{SITE_NAME}</strong><br />
+          Helping first-time officiants deliver unforgettable ceremonies.
+        </div>
+        <div>
+          <a href="/products/ceremony-script-bundle">Ceremony Script Bundle</a><br />
+          <a href="/products/officiant-checklist-kit">Officiant Checklist Kit</a><br />
+          <a href="/blog">All Guides</a>
+        </div>
+        <div>
+          <a href="/about">About</a><br />
+          <a href="/contact">Contact</a><br />
+          <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a>
+        </div>
+      </div>
+      <div class="wrap" style="margin-top:1.5rem; opacity:.7;">
+        © {new Date().getFullYear()} {SITE_NAME}. Not legal advice — always confirm officiant requirements with your county clerk.
+      </div>
+    </footer>
+  </body>
+</html>

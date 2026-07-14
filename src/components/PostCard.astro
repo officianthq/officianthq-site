@@ -1,0 +1,13 @@
+---
+import type { CollectionEntry } from "astro:content";
+import { CATEGORIES } from "../config";
+import { formatDate } from "../utils";
+interface Props { post: CollectionEntry<"blog"> }
+const { post } = Astro.props;
+---
+<div class="card">
+  <div class="eyebrow">{CATEGORIES[post.data.category]}</div>
+  <h3 style="margin:.4em 0;"><a href={`/blog/${post.id}`} style="text-decoration:none;">{post.data.title}</a></h3>
+  <p class="muted" style="margin:.3em 0;">{post.data.description}</p>
+  <div class="postmeta">{formatDate(post.data.pubDate)}</div>
+</div>

@@ -1,0 +1,26 @@
+---
+import Base from "../layouts/Base.astro";
+import PostCard from "../components/PostCard.astro";
+import { CATEGORIES, type CategorySlug } from "../config";
+import { getPublishedPosts } from "../utils";
+
+export async function getStaticPaths() {
+  return Object.keys(CATEGORIES).map((category) => ({ params: { category } }));
+}
+const { category } = Astro.params;
+const name = CATEGORIES[category as CategorySlug];
+const posts = (await getPublishedPosts()).filter((p) => p.data.category === category);
+const descriptions: Record<string, string> = {
+  "scripts-wording": "Ceremony scripts, sample wording, openings, vows, and pronouncements for wedding officiants.",
+  "legal-ordination": "State-by-state legal requirements, online ordination, and marriage license rules for officiants.",
+  "ceremony-planning": "Timelines, rehearsal guides, and planning help for wedding officiants.",
+  "nerves-delivery": "Public speaking, nerves, pacing, and delivery tips for first-time wedding officiants.",
+};
+---
+<Base title={`${name} — Officiant HQ`} description={descriptions[category!]}>
+  <div class="breadcrumbs"><a href="/">Home</a> › <a href="/blog">Guides</a> › {name}</div>
+  <h1>{name}</h1>
+  <div class="grid cols3">
+    {posts.map((post) => <PostCard post={post} />)}
+  </div>
+</Base>
