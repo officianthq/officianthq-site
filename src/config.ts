@@ -4,9 +4,9 @@ export const SITE_NAME = "Officiant HQ";
 export const SITE_TAGLINE = "Scripts, checklists, and calm guidance for first-time wedding officiants";
 
 // Gumroad product URLs — replace with your real Gumroad links after uploading.
-export const GUMROAD_SCRIPTS = "https://gumroad.com/l/REPLACE-script-bundle";
-export const GUMROAD_CHECKLIST = "https://gumroad.com/l/REPLACE-checklist-kit";
-export const GUMROAD_BUNDLE = "https://gumroad.com/l/REPLACE-complete-bundle";
+export const GUMROAD_SCRIPTS = "https://authorityaid.gumroad.com/l/hafmam";
+export const GUMROAD_CHECKLIST = "https://authorityaid.gumroad.com/l/lcmprp";
+export const GUMROAD_BUNDLE = "https://authorityaid.gumroad.com/l/uhhsg";
 
 export const CATEGORIES = {
   "scripts-wording": "Scripts & Wording",
