@@ -34,4 +34,8 @@ Regardless of which option the couple chooses, confirm two things ahead of time:
 
 When you reach the ring exchange, a simple verbal cue like "may I have the rings" or "the rings, please" signals clearly to whoever's holding them that it's time, without needing a rehearsed hand signal or awkward pause while people figure out the moment has arrived.
 
+## A backup plan if a ring genuinely can't be found
+
+In the rare case a ring is truly missing when you reach this moment, keep moving — acknowledge it lightly ("we'll circle back to this") and continue the ceremony, handling the actual ring placement privately once it's located. The pronouncement and legal marriage don't depend on the physical ring exchange happening at a specific moment.
+
 For a full ceremony-flow checklist covering rings and every other logistical detail, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

@@ -36,4 +36,16 @@ Since there's no legal pronouncement happening, work out with the couple what cl
 
 Officiating this kind of ceremony is a genuine honor, even without the legal component — you're helping a couple share and celebrate a commitment that's already real and already made, with the community that matters to them.
 
+## Timing this ceremony relative to the legal event
+
+Some couples hold this symbolic ceremony very soon after the legal one abroad; others wait months or even a year or more, especially if they wanted to plan a larger celebration or coordinate around guests' schedules. Either timeline is completely normal — ask the couple directly if there's a specific reason for their chosen timing that you might want to acknowledge in your remarks.
+
+## If the couple wants to explain the situation to confused guests
+
+Some guests may not realize the couple is already legally married and could be confused by ceremony language that doesn't include a legal pronouncement. If the couple wants this clarified, a brief, warm line early in the ceremony handles it naturally: *"For those who may not know, [Partner A] and [Partner B] made things officially official a few months ago — today is about sharing that joy with all of you."*
+
+## Comparing this to a vow renewal
+
+This situation is functionally similar to a [vow renewal ceremony](/how-to-officiate-a-vow-renewal-ceremony) in that both lack a legal component — the key difference is timing and framing: a vow renewal typically reflects back on years of marriage, while this kind of ceremony is closer in spirit to a couple's "real" wedding celebration, just without the legal paperwork attached to this specific moment.
+
 For adaptable symbolic-ceremony templates suited to this exact situation, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

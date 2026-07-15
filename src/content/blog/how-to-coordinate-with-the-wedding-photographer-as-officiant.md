@@ -48,3 +48,7 @@ If the wedding also has a videographer, many of the same principles apply, with 
 ## Keep the couple's experience central
 
 While photo coordination matters, remember that your primary job is delivering a meaningful ceremony for the couple and guests — not performing for the camera. Good coordination with the photographer should feel like a quiet, background adjustment to your positioning and pacing, not something that visibly changes how you're delivering the ceremony itself.
+
+## If there's also a livestream for remote guests
+
+Increasingly common alongside in-person photography — if guests are watching remotely, ask whether there's a specific camera or angle you should also be mindful of, similar to the photographer conversation, so remote guests get a clear view of key moments too.

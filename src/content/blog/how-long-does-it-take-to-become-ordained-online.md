@@ -15,15 +15,13 @@ If you've just been asked to officiate a friend's wedding, one of the first ques
 
 Online ordination through organizations like Universal Life Church (ULC) or American Marriage Ministries (AMM) is typically instant. You fill out a short form with your basic information, submit it, and you're ordained immediately — no waiting period, no approval process, no fee required for the basic ordination itself (though optional add-ons like printed certificates or wallet cards usually cost a small amount).
 
-## Step-by-step: what actually happens
+## The quick version of the process
 
-**1. Choose an organization.** Universal Life Church and American Marriage Ministries are the two most widely recognized and commonly used options for this purpose.
+Choose an organization (ULC or AMM), fill out a short form with your basic contact information, and you'll typically get confirmation by email within minutes — no interview, background check, or religious test involved. For the complete step-by-step walkthrough, including what to do after ordination and state-specific considerations, see our full guide on [getting ordained online to officiate a wedding](/how-to-get-ordained-online-to-officiate-a-wedding).
 
-**2. Fill out the signup form.** This usually just requires your name, email, and basic contact information — no extensive application or background check involved.
+## Why the speed specifically matters for last-minute requests
 
-**3. Receive confirmation immediately.** Most organizations confirm your ordination instantly via email, and you can typically access a digital version of your ordination credential right away.
-
-**4. Optionally order physical documentation.** Some officiants choose to order a printed certificate or wallet card for a small fee, mostly for peace of mind or as a keepsake — this isn't required to legally perform a ceremony in most states.
+Because the process takes minutes rather than days, online ordination is uniquely well-suited to situations where you're asked to officiate on relatively short notice — a few weeks out, or occasionally even less. This is genuinely different from many other credentialing processes (a notary license, a professional certification), which typically involve real processing time. If a couple asks you close to their wedding date, the ordination step itself is almost never the bottleneck — other logistics (marriage license waiting periods, any state-specific officiant registration) are far more likely to require lead time. See our [state-by-state legal guides](/blog) to check those separately.
 
 ## Does the speed matter for legal validity?
 
@@ -36,5 +34,13 @@ Once you're ordained, the next steps are: confirm your specific state's requirem
 ## A note on timing relative to the wedding
 
 While ordination itself is instant, it's still worth completing it well ahead of the wedding date rather than the week before — this gives you buffer time to handle any state-specific registration steps and simply removes one item from your pre-wedding to-do list early.
+
+## Does wedding season or high demand slow anything down?
+
+No — because online ordination doesn't involve manual review or approval (it's an automated confirmation process), there's no seasonal slowdown even during peak wedding months. This is different from, say, marriage license offices, which can occasionally have longer processing times during their busiest periods. Ordination itself stays instant year-round.
+
+## If you need proof of ordination faster than email confirmation
+
+In the rare case you need to show physical proof sooner than a printed certificate could arrive by mail, most organizations' digital confirmation email (or an account login showing your ordination status) is generally sufficient — very few situations actually require a physical document, and those that do (some specific county requirements) usually allow enough notice to order one. See our guide on [getting ordained online](/how-to-get-ordained-online-to-officiate-a-wedding) for what documentation different situations typically call for.
 
 For a complete step-by-step first-time officiant checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

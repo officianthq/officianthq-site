@@ -40,4 +40,16 @@ If a planned surprise doesn't go perfectly, staying calm and adapting smoothly (
 
 If you're one of the few people who knows about a planned surprise, treat that information with real discretion — an accidentally leaked surprise, even unintentionally, can genuinely disappoint the person planning it.
 
+## A practice run without giving anything away
+
+If the surprise involves a specific cue in your script, you can often rehearse your own timing alone (reading through your script and pausing at the planned moment) without needing to involve the couple in a full rehearsal of the surprise itself — this lets you nail the timing without risking an accidental reveal during a group rehearsal.
+
+## Weighing whether a surprise is worth the risk
+
+Surprises add genuine magic when they land well, but they also add real risk (timing issues, last-minute changes, someone not showing up as planned) compared to a straightforward ceremony. If whoever's planning the surprise seems uncertain about logistics, it's fair to gently raise this trade-off with them — not to discourage the idea, but to make sure they've thought through a realistic backup plan.
+
+## After the surprise: getting back on track smoothly
+
+Once a surprise moment concludes, have a clear, prepared transition line ready to guide the ceremony back into its normal flow — a brief pause and a warm, simple line ("and now, back to where we were…") works well and keeps the ceremony from feeling like it's lost its footing after an emotional or exciting interruption.
+
 For general ceremony-coordination tools that help with complex logistics like this, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

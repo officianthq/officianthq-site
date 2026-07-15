@@ -11,3 +11,16 @@ jobs:
     steps:
       - name: Trigger Vercel Deploy Hook
         run: curl -X POST "${{ secrets.VERCEL_DEPLOY_HOOK_URL }}"
+
+      - name: Wait for deploy to go live
+        run: sleep 90
+
+      - name: Ping Bing with the updated sitemap
+        run: curl -s "https://www.bing.com/ping?sitemap=https://officianthq.space/sitemap-index.xml" || true
+
+      - name: Submit all URLs to IndexNow (Bing, Yandex, and other participating engines)
+        run: |
+          URLS=$(curl -s https://officianthq.space/sitemap-0.xml | grep -oP '(?<=<loc>)[^<]+' | sed 's/&/\&amp;/' | jq -R . | jq -s .)
+          curl -s -X POST "https://api.indexnow.org/indexnow" \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"officianthq.space\",\"key\":\"edaef11945934655aa62d861c76b0bfa\",\"keyLocation\":\"https://officianthq.space/edaef11945934655aa62d861c76b0bfa.txt\",\"urlList\":$URLS}" || true

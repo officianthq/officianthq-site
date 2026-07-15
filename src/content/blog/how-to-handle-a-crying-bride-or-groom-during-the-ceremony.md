@@ -37,4 +37,8 @@ Officiants sometimes get caught up in the emotion too, which is natural, but sta
 
 Couples and guests rarely remember a wedding ceremony as "awkward" because of happy tears — if anything, these moments are often the ones people describe as the most touching part of the day. Your calm, unhurried handling of an emotional moment is what actually shapes whether it feels beautiful or uncomfortable, far more than the tears themselves.
 
+## If you get emotional too
+
+It's genuinely common for officiants — especially close friends or family — to tear up themselves during an emotional moment. A brief pause to collect yourself is completely fine; guests generally find a visibly moved officiant endearing rather than unprofessional, as long as you're able to continue once you've taken that moment.
+
 For a full pre-ceremony preparation checklist covering delivery and composure, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

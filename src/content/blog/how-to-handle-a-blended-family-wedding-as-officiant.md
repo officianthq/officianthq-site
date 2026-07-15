@@ -40,4 +40,8 @@ Blended families sometimes come with complicated histories — previous marriage
 
 Blended-family weddings, done thoughtfully, are often some of the most meaningful ceremonies an officiant can be part of — they're explicitly celebrating a family being built, not just a couple's romance. A little extra care in the planning conversation pays off enormously in how the ceremony actually feels.
 
+## If a co-parent or ex-spouse is present for the children's sake
+
+Approach this the same way you would any complex family dynamic — stay warm and focused on the couple, and avoid language that could feel pointed given who else may be in the room. See our guide on [handling family conflict during wedding planning](/how-to-handle-family-conflict-during-wedding-planning-as-officiant) for related guidance.
+
 For blended-family ceremony language, family-vow templates, and more, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

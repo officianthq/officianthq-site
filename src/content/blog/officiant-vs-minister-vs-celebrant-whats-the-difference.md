@@ -31,6 +31,22 @@ No — in virtually every US state, what matters legally is that you're properly
 
 For most friend-officiated, secular or lightly personalized weddings, "officiant" is the clearest, most widely understood term and the one guests are most likely to recognize without confusion. If the ceremony has a more religious character, "minister" might feel more fitting, particularly if that's the language the couple or their families are already using.
 
+## Other terms you might encounter
+
+**"Wedding officiator"** — a less common variant of "officiant," used interchangeably in casual conversation but rarely in formal documentation.
+
+**"Justice of the peace"** — refers specifically to a government official empowered to perform marriages, distinct from all the categories above; this isn't a role a friend can step into without holding the actual government position.
+
+**"Notary public"** — in a small number of states (Florida and South Carolina, notably), notaries public are separately authorized to perform marriages, but this is a different legal pathway than online ordination and isn't relevant to most friend officiants.
+
+## Does the couple care which term you use?
+
+Generally, no — most couples are focused on who's performing their ceremony and how it feels, not the specific title used to describe that role on any paperwork. If it comes up in conversation or on a wedding program, use whichever term feels most natural and accurately reflects the ceremony's tone (see our guide on [writing a wedding ceremony order of service](/how-to-write-a-wedding-ceremony-order-of-service) if you're listing your role in print).
+
+## What to put on the marriage license itself
+
+The marriage license typically has a field for the officiant's signature and sometimes a title field — check the specific form for your state, but "officiant" is broadly understood and accepted virtually everywhere it's requested, regardless of which term you personally prefer to use in conversation.
+
 ## The bottom line
 
 These terms overlap significantly and, for legal purposes, are functionally interchangeable — the choice mostly comes down to what feels most accurate and comfortable for you and the couple, not a meaningful legal distinction.

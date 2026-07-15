@@ -32,4 +32,16 @@ Some introverted individuals feel genuine discomfort with the idea of an extende
 
 An introverted couple's ceremony doesn't need to look like anyone else's to be meaningful — the goal is simply making sure the format, energy, and content genuinely reflect what feels comfortable and authentic to them, rather than defaulting to a louder, more expressive style because that's what feels more traditionally "wedding-like."
 
+## If only one partner is introverted
+
+It's common for only one partner in a couple to identify strongly as introverted — in this case, the goal isn't necessarily a fully quiet ceremony, but making sure the more introverted partner isn't put in a position that feels overwhelming (an extended, highly public vow reading, for instance) while still honoring what the more extroverted partner wants. A brief private conversation with each partner separately can surface this kind of imbalance before it becomes an issue on the day itself.
+
+## Handling audience-participation moments thoughtfully
+
+Some ceremony traditions involve guest participation — call-and-response elements, guests standing at specific moments, or a receiving line immediately after the ceremony. For an introverted couple, it's worth checking whether these traditions feel welcome or draining, and adjusting or skipping them if they don't fit the couple's actual preferences rather than including them by default.
+
+## A note on the reception, even though it's outside your role
+
+While the reception isn't your responsibility as officiant, being aware that an introverted couple may want built-in quiet time (a private moment together shortly after the ceremony, for instance) can help you understand their overall preferences and calibrate the ceremony itself accordingly — a couple who wants a quiet reception often wants a correspondingly understated ceremony too.
+
 For adaptable, understated ceremony templates suited to a quieter style, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

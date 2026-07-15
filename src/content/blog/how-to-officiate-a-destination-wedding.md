@@ -43,4 +43,8 @@ Beyond your usual ceremony materials (script, any props for unity rituals), cons
 
 Despite all the additional logistics, remember that the core of your job doesn't change: delivering a warm, well-paced, meaningful ceremony for the couple in front of you. The travel and location logistics are additional preparation — not a reason to change how you approach the ceremony itself.
 
+## Currency, language, and cultural considerations abroad
+
+If the destination is outside the US, be mindful of basic local etiquette and language differences, even if the wedding itself is conducted in English — a few polite phrases in the local language and general cultural awareness go a long way in showing respect for the location, beyond just the ceremony logistics themselves.
+
 For a complete destination-wedding preparation checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

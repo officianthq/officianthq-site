@@ -39,4 +39,12 @@ Nervous energy before officiating is close to universal, even among confident pu
 
 Pause, take a breath, glance at your printed script (you should always have one, even if memorized), and continue. A two-second pause feels enormous to you and completely unnoticeable to everyone else.
 
+## A specific breathing technique that works fast
+
+**Box breathing:** inhale for 4 counts, hold for 4, exhale for 4, hold for 4, and repeat the cycle 3-4 times. This is a technique used by performers and public speakers specifically because it activates your parasympathetic nervous system quickly — it's more effective in the moment than simply "taking a deep breath," since the structured counting also gives your mind something concrete to focus on instead of the anxious thought loop.
+
+## For a broader mindset shift, not just in-the-moment techniques
+
+If your nerves feel like more than a pre-ceremony jitter — genuine dread, or persistent anxiety through the preparation process — see our companion guides on [handling stage fright as a first-time officiant](/how-to-handle-stage-fright-as-a-first-time-officiant) and [building genuine confidence before officiating](/how-to-give-yourself-a-confidence-boost-before-officiating), which go deeper into the preparation process and mental reframing that reduce nerves at the source, rather than just managing them in the moment.
+
 Want more delivery tips like these? Explore our full [Nerves & Delivery guide collection](/nerves-delivery).

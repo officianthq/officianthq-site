@@ -44,4 +44,8 @@ Readings commonly appear either right after the welcome (setting a tone before t
 
 While coordinating readings is partly logistical, it's also an opportunity to make a guest reader feel genuinely included and prepared for a meaningful role in the ceremony — a quick, warm check-in with them beforehand goes a long way toward reducing their nerves and making sure their moment lands well.
 
+## If a reader gets nervous mid-reading
+
+Treat it the same way you'd handle your own composure — a brief pause is fine, and a small reassuring nod from you can help them regroup without drawing extra attention to the moment. Most guest readers are more nervous than any other part of the ceremony, precisely because public speaking isn't something they do often.
+
 For curated reading suggestions and reader-coordination templates, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

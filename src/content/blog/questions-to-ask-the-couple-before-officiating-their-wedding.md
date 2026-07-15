@@ -1,30 +1,47 @@
 ---
-title: "12 Questions to Ask the Couple Before Officiating Their Wedding"
-description: "The exact questions to ask engaged couples before writing their ceremony, so the script sounds personal instead of generic."
+title: "Questions to Ask the Couple Before Officiating Their Wedding (Beyond the Script)"
+description: "The logistics, legal, and expectations-setting questions to cover with a couple after accepting — separate from the creative interview for writing their ceremony."
 pubDate: 2026-06-12
 category: ceremony-planning
-product: scripts
+product: checklist
 ---
 
-A great ceremony starts with a great conversation. Here are the 12 questions worth asking the couple before you write a single word.
+Once you've said yes to officiating, there's an entire conversation worth having with the couple that goes beyond gathering material for the ceremony script itself — logistics, legal responsibilities, and expectations that are easy to leave unaddressed until they become a last-minute scramble. If you're specifically looking for the creative interview questions used to write personalized ceremony content, see our companion guide on [questions to ask before writing the ceremony](/what-questions-to-ask-the-couple-before-writing-their-ceremony) — this guide covers the practical side instead.
 
-1. **How did you two meet?** Get the real version, not the polished elevator-pitch version.
-2. **What was your first impression of each other?**
-3. **When did you know this was the person you wanted to marry?**
-4. **What tone do you want — funny, formal, emotional, brief, or a mix?**
-5. **Do you want any religious or spiritual elements included?**
-6. **Are there any rituals you'd like** (unity candle, sand ceremony, handfasting, etc.)?
-7. **Do you want traditional vows, personal vows, or both?**
-8. **Is there anyone you'd like acknowledged** (a deceased parent, someone who couldn't attend)?
-9. **Are there any topics or phrases you specifically don't want mentioned?**
-10. **How long do you want the ceremony to run?**
-11. **Do you have a reading, quote, or song lyric that's meaningful to you?**
-12. **Is there anything about your relationship you want guests to understand that they might not already know?**
+## Legal and paperwork questions
 
-## How to use the answers
+**What state (and county) is the wedding taking place in?** This determines waiting periods, registration requirements, and where the license needs to be filed — see our [state-by-state legal guides](/blog) for specifics once you know.
 
-You won't use every answer directly — the goal is to gather enough material that you can pick the 2-3 most specific, telling details and weave them into the ceremony (see our guide on [personalizing a ceremony script](/how-to-personalize-a-wedding-ceremony-script)).
+**Who's responsible for the marriage license — you, the couple, or a planner?** Don't assume; confirm directly. See our guide on [who signs and returns the marriage license](/who-signs-the-marriage-license-and-when).
 
-## Make this conversation easy
+**Do they already have a timeline for applying for the license?** Some states have waiting periods or short validity windows — knowing their timeline helps you flag if something needs to happen sooner.
 
-Send these questions ahead of time so the couple can think about their answers rather than being put on the spot. Our [Ceremony Script Bundle](/products/ceremony-script-bundle) includes a printable personalization worksheet with these exact questions, formatted to hand or email to the couple.
+## Ceremony logistics questions
+
+**Will there be a rehearsal, and are you expected to lead it?** See our guide on [running an effective rehearsal](/how-to-run-a-wedding-rehearsal-as-the-officiant) if so.
+
+**What time do they need you to arrive, and where should you go first?** See our guide on [officiant arrival timing](/how-early-should-the-officiant-arrive-at-the-wedding) for general benchmarks to compare against what they tell you.
+
+**Is there a wedding coordinator or planner you should be coordinating with directly**, rather than going through the couple for every logistical question?
+
+**Will there be a microphone or sound system**, or should you plan your own projection? See our guide on [using a microphone when officiating](/how-to-use-a-microphone-when-officiating-a-wedding).
+
+## Role and expectations questions
+
+**Do they want you to give a toast at the reception**, in addition to officiating? See our guide on [officiant reception toasts](/how-to-give-a-wedding-toast-as-the-officiant) — this is worth clarifying early rather than assuming either way.
+
+**Are there family dynamics or sensitivities you should be aware of** — a blended family situation, a strained relationship, a topic to avoid? Getting this information early prevents an accidental misstep in your remarks or general conduct around the family.
+
+**What's the dress code**, and is there a specific formality level they'd like you to match? See our guide on [what to wear as an officiant](/what-to-wear-as-a-wedding-officiant).
+
+## Confirming the division of labor with the creative interview
+
+Once these logistical and legal questions are settled, move into the separate creative conversation — the questions specifically aimed at gathering material for the ceremony script itself (their story, tone preferences, rituals, readings). See our full guide on [questions to ask before writing the ceremony](/what-questions-to-ask-the-couple-before-writing-their-ceremony) for that complete list.
+
+## Why separating these two conversations helps
+
+Combining logistics and creative-material questions into a single overwhelming list can make couples feel like officiating you has turned into a project management exercise rather than something personal. Splitting the conversation — practical logistics first (often over text or email), creative material second (ideally in person or over a call) — tends to feel more natural and produces better answers in both categories.
+
+## Make both conversations easy on the couple
+
+Send logistics questions in a simple written format (text or email) so they can answer at their own pace, and save the creative interview for a slightly more relaxed, unhurried setting. Our [Checklist & Timeline Kit](/products/officiant-checklist-kit) includes a printable version of both question sets, ready to send or bring to your first planning conversation.

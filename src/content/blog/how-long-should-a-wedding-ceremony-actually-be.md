@@ -43,4 +43,16 @@ Guests are typically standing or seated in one position, often outdoors or in fo
 
 If the couple hasn't specified a length preference, ask directly — some want an efficient, no-frills ceremony; others want to savor every moment with a longer, fuller structure. Their preference should guide your content choices more than any general benchmark.
 
+## How guest count and venue affect the ideal length
+
+Larger, more formal venues can generally support a slightly longer ceremony without losing energy, since there's often more built-in structure (a longer aisle, more elaborate seating) that gives a longer ceremony room to breathe. Smaller, more intimate settings — see our guides on [micro weddings](/how-to-handle-a-micro-wedding-as-officiant) and [elopements](/how-to-officiate-an-elopement) — tend to feel most natural at the shorter end of the range, since the intimacy of the setting doesn't need an extended structure to feel significant.
+
+## Length in hot or uncomfortable weather
+
+For outdoor ceremonies in significant heat or cold, err toward the shorter end of your planned range regardless of style — guest comfort genuinely affects how a ceremony is remembered, and trimming 3-5 minutes from a script rarely diminishes its emotional impact but meaningfully improves the experience for guests standing in difficult conditions.
+
+## Practicing your actual timing, not just estimating it
+
+The only reliable way to know your real ceremony length is a full out-loud read-through with a timer, including pauses — see our guide on [ceremony length and word count](/how-long-should-a-wedding-ceremony-script-be) for a detailed word-budget approach if you're building a script from scratch and want to hit a specific length target.
+
 For ceremony templates in multiple lengths — short, standard, and extended — see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -38,4 +38,16 @@ If parents, grandparents, or wedding party members are mentioned by role ("the f
 
 Building a flexible, inclusive base script isn't about stripping all personality or warmth from the ceremony — it's about making sure the default language doesn't accidentally assume something about the couple that isn't true. Once you have an inclusive foundation, you still add all the specific, personal, couple-focused details that make a ceremony feel genuinely theirs.
 
+## Handling family members who may need extra care
+
+Occasionally, a couple's family includes members who are still adjusting to or processing the relationship, even when everyone is present and supportive of the day itself. Your role isn't to manage this dynamic directly, but staying warm, professional, and focused on the couple throughout the ceremony helps keep the day's tone centered on celebration rather than on any underlying tension.
+
+## Legal considerations worth confirming
+
+Same-sex marriage is legally recognized nationwide in the US, so the same [state-by-state legal guides](/blog) that apply to any wedding — waiting periods, ordination recognition, license filing — apply here without any additional legal complexity specific to the couple's gender composition.
+
+## A note on terminology preferences
+
+Beyond the ceremony's structural language, some couples have specific preferences about terms used to describe them individually or as a couple — confirm directly rather than assuming, the same way you would for any couple's naming and introduction preferences (see our guide on [pre-ceremony interview questions](/what-questions-to-ask-the-couple-before-writing-their-ceremony)).
+
 For fully inclusive script templates ready to customize for any couple, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

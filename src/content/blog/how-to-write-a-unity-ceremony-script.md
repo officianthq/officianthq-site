@@ -45,4 +45,8 @@ Some couples like to expand the ritual to include children from a previous relat
 
 **Timing your script to the physical action.** Unity rituals take real time to physically perform — write your script with natural pauses that match how long the pouring or lighting will actually take, rather than talking over the entire action without a break.
 
+## Rehearsing the physical handoff, not just the words
+
+Unlike most ceremony sections, a unity ritual involves physical props changing hands — practice this specific handoff at the rehearsal so it's smooth on the day, since fumbling with sand containers or candles is one of the more common small hiccups in an otherwise well-delivered ceremony.
+
 For fully written unity ceremony scripts across multiple ritual types, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -42,4 +42,8 @@ No — giving a reception toast is entirely optional and not part of the traditi
 
 Ultimately, whether you give a toast, how long it should be, and what tone fits the reception is entirely up to what the couple wants — a quick conversation ahead of time removes any guesswork about whether this is even expected of you.
 
+## Timing your toast within the reception schedule
+
+If you are giving a toast, confirm roughly when in the reception timeline it's expected — early alongside other speeches, or later in the evening — so you're mentally prepared and not caught off guard by an unexpected cue to stand up and speak.
+
 For toast templates and reception speech guidance, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

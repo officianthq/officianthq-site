@@ -43,4 +43,8 @@ For guest counts above roughly 30-40 people, or any venue near roads, wind, wate
 
 If at all possible, do at least one run-through of your ceremony script outdoors — even just in a backyard — rather than only practicing indoors. The acoustic difference is significant enough that indoor-only practice can leave you unprepared for how much more effort real outdoor projection requires.
 
+## Recognizing the signs guests can't hear you
+
+Watch for guests leaning forward, cupping their ears, or looking to each other in confusion — these are cues to increase volume or slow down immediately, rather than waiting for someone to say something. Catching this early prevents an entire section of the ceremony from being missed by the back rows.
+
 For a complete rehearsal and day-of checklist covering this and every other delivery detail, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

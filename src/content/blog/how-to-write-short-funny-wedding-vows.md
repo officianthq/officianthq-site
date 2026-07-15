@@ -42,4 +42,8 @@ The best funny vows still convey real love and commitment — they just use humo
 
 As covered in our guide on [helping couples write their own vows](/how-to-write-vows-for-someone-elses-wedding-as-the-officiant), your job is to offer structure and prompts, not to write the final vows yourself — this applies just as much to funny vows as serious ones.
 
+## Reading funny vows aloud with the right timing
+
+If you're the one delivering the vows on the couple's behalf (rather than the couple reading them), comedic timing matters — a brief pause after a punchline, similar to your delivery of a [funny opening line](/funny-wedding-officiant-opening-lines), gives the laugh room to land before you continue.
+
 For humor-forward vow templates and prompts, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

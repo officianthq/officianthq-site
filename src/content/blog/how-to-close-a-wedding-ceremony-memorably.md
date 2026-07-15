@@ -40,4 +40,8 @@ Once the closing line lands, a brief, clear cue to the couple (a small nod, or s
 
 Guests remember beginnings and endings more vividly than the middle of almost any event, ceremonies included. A closing that's warm, clear, and well-paced sends everyone into the celebration with real emotional momentum — while a rushed or awkward close can undercut an otherwise beautifully delivered ceremony.
 
+## Coordinating the recessional music cue
+
+Confirm with whoever's handling music exactly when the recessional song should start — ideally right as you finish your closing line, so the transition from spoken word to music feels seamless rather than leaving an awkward gap of silence before the music catches up.
+
 For complete closing sequences across multiple ceremony styles, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -1,0 +1,38 @@
+---
+// Loads Google Analytics (GA4) only if a Measurement ID has been set from the admin
+// Settings tab — no ID configured means this script does nothing, no code change or
+// redeploy needed to turn GA on/off or swap the ID later.
+---
+<script>
+  import { supabase } from "../lib/supabase";
+
+  async function loadGA() {
+    if (!supabase) return;
+    try {
+      const { data } = await supabase
+        .from("site_settings")
+        .select("value")
+        .eq("key", "ga_measurement_id")
+        .maybeSingle();
+      const id = data?.value?.trim();
+      if (!id || !/^G-[A-Z0-9]+$/i.test(id)) return;
+
+      const s = document.createElement("script");
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${id}`;
+      document.head.appendChild(s);
+
+      (window as any).dataLayer = (window as any).dataLayer || [];
+      function gtag(...args: unknown[]) {
+        (window as any).dataLayer.push(args);
+      }
+      (window as any).gtag = gtag;
+      gtag("js", new Date());
+      gtag("config", id);
+    } catch {
+      // Analytics should never break the page.
+    }
+  }
+
+  loadGA();
+</script>

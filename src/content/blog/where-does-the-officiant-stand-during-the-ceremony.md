@@ -38,4 +38,8 @@ For outdoor ceremonies, position the couple so they aren't squinting directly in
 
 Positioning is one of those details that's much easier to get right after physically walking through it once, rather than trying to figure it out for the first time on the actual wedding day. Use the rehearsal to confirm exactly where you'll stand, where the couple will stand, and how any additional participants (readers, ring bearers) will move through the space.
 
+## Adjusting position for a videographer
+
+If there's a videographer in addition to a photographer, confirm whether their camera angle needs anything different from the photographer's — occasionally a videographer is positioned at the back for a wide shot, which can mean your positioning matters even more for keeping the couple visible from that distance too.
+
 For a full rehearsal checklist covering positioning and every other detail, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

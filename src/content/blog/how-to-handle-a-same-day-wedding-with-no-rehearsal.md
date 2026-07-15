@@ -36,4 +36,16 @@ Since you can't rely on a rehearsal to catch confusion ahead of time, your own p
 
 If a couple asks you to officiate without a rehearsal, it doesn't mean anything has gone wrong in their planning — many couples, especially those having smaller or more spontaneous ceremonies, intentionally skip this step. Approaching it with the same calm preparation you'd bring to any ceremony (just compressed into a shorter pre-ceremony window) works perfectly well.
 
+## Building extra buffer time into your own arrival
+
+Since there's no separate rehearsal to iron out logistics in advance, arrive with more buffer than you might for a rehearsed wedding — see our guide on [officiant arrival timing](/how-early-should-the-officiant-arrive-at-the-wedding) and lean toward the longer end of the suggested range, since you'll be doing your walkthrough and settling in during the same window.
+
+## Communicating more explicitly during the ceremony itself
+
+Without a rehearsal, participants (readers, anyone with a specific role) haven't had a practice run — slightly more explicit verbal cues during the actual ceremony ("please come up now for the reading") help guide people who haven't walked through the sequence before, without it feeling awkward or overly scripted.
+
+## When a no-rehearsal wedding pairs with a small guest count
+
+This situation often overlaps with [elopements](/how-to-officiate-an-elopement) and [micro weddings](/how-to-handle-a-micro-wedding-as-officiant), where the smaller scale makes a formal rehearsal feel unnecessary — if that's the case here, the reduced complexity of a small ceremony also makes the lack of rehearsal much less consequential than it would be for a large, complex one.
+
 For a complete no-rehearsal ceremony flow guide and quick-reference checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

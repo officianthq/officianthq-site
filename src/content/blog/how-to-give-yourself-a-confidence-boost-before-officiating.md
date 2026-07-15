@@ -40,4 +40,8 @@ If self-doubt creeps in, it can help to remember that the couple specifically ch
 
 Many first-time officiants report feeling more confident by the day of the wedding than they did weeks earlier, simply because the preparation process itself builds familiarity and comfort. Trust that the process works, and give yourself enough lead time for it to actually happen.
 
+## A quick confidence check the week before
+
+If you're still feeling shaky a week out, run through this quick check: Have you read the full script aloud at least twice? Have you visited or seen photos of the venue? Do you know your arrival time and who to contact with questions? Checking yes to these three questions covers most of what genuinely builds pre-ceremony confidence.
+
 For a complete step-by-step preparation checklist designed to build genuine confidence, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

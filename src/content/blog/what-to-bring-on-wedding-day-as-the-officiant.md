@@ -46,4 +46,16 @@ Wedding day has enough moving parts without also scrambling to remember what you
 
 The evening before the wedding, lay out everything from this list in one place so the morning-of doesn't involve any last-minute searching. A five-minute check the night before prevents a genuinely stressful scramble on the actual wedding morning.
 
+## What to bring for a destination or travel wedding
+
+If you're flying or traveling a significant distance, see our guide on [officiating a destination wedding](/how-to-officiate-a-destination-wedding) for additional considerations — but specifically for packing, a printed script matters even more here, since you're less able to quickly print a replacement if something goes wrong with a digital-only copy.
+
+## What to leave at home
+
+A few things that don't need to make the trip: anything not directly related to your officiant role (this isn't the time to also serve as photographer or extra planner), overly bulky reference materials (a single well-organized script beats several loose backup documents), and anything that could create a distraction during the ceremony itself, like a phone that isn't silenced.
+
+## A simple bag-packing order
+
+Pack in this order so the most time-sensitive items are easiest to reach first: script and legal documents at the top, followed by any items you're physically responsible for (rings, unity ceremony materials), then personal comfort items (water, weather gear) at the bottom, since you'll likely grab those last on your way out.
+
 For a complete printable day-of checklist covering this and every other detail, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

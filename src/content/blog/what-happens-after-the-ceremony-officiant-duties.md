@@ -40,4 +40,12 @@ If you did take responsibility for returning the license, follow through promptl
 
 Once the paperwork is properly handled, your formal responsibilities as officiant are complete — the rest of the celebration is simply yours to enjoy as a guest.
 
+## If you're asked to help with anything else post-ceremony
+
+Occasionally a couple or coordinator asks the officiant to help with a small logistical task right after the ceremony (moving a chair, helping direct guests to the reception). It's fine to help if you're able, but remember your core responsibilities — the license paperwork specifically — take priority over any informal requests in those first few minutes.
+
+## Following up days later, if you were responsible for filing
+
+If you took on responsibility for returning the signed license, follow through within the timeframe your state requires (see our [state-by-state legal guides](/blog)) rather than letting wedding-week busyness cause delay — this is the one task that genuinely needs prompt follow-through after everything else is done.
+
 For a complete post-ceremony checklist covering every remaining task, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

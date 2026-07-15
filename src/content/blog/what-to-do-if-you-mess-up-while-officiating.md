@@ -35,6 +35,28 @@ Have a backup plan discussed in advance: a placeholder object, or simply continu
 
 A brief, warm acknowledgment ("well, that's one way to lighten the mood") often gets a laugh and resets the room better than ignoring it entirely.
 
+## You accidentally skip a section
+
+If you realize mid-ceremony that you jumped ahead of something (forgot a reading, skipped straight to vows), the smoothest fix is usually to simply continue rather than awkwardly backtrack — most skipped sections aren't legally required, and guests won't know something was missing unless you draw attention to it. If it's something genuinely important to the couple (like a reading from a specific person), you can quietly loop it back in at a natural pause, framed as an intentional addition rather than a correction.
+
+## The microphone or sound system fails
+
+Stay calm and project your voice as if speaking without amplification — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) for technique that applies here too, and our guide on [using a microphone](/how-to-use-a-microphone-when-officiating-a-wedding) for what to do if it's a technical fix rather than a full outage.
+
+## Weather interrupts the ceremony
+
+If rain or wind disrupts an outdoor ceremony mid-flow, see our complete guide on [handling a rainy day wedding](/how-to-handle-a-rainy-day-wedding-as-officiant) for how to adjust your pacing and composure specifically for this scenario.
+
+## Prevention: reducing how often mistakes happen in the first place
+
+While recovery matters most, a few preparation habits reduce how often you'll need it:
+
+**Practice your script aloud multiple times**, not just read it silently — see our guide on [memorizing vs. reading your script](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for a practical approach that reduces the odds of losing your place.
+
+**Confirm pronunciation of any unfamiliar names in advance** — ask the couple directly if you're unsure how to say a name correctly, rather than guessing in the moment.
+
+**Do a final calm read-through the morning of the wedding** — not to memorize anything new, just to refresh your familiarity with the flow.
+
 ## The single most important mindset
 
 Nobody in that audience is hoping you fail — they're rooting for you and for the couple. A calm, good-humored recovery from a small mistake is almost always forgotten within minutes, while a ceremony filled with warmth and care is what people actually remember.

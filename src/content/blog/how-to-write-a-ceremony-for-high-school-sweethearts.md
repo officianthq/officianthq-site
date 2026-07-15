@@ -36,4 +36,8 @@ Some high school sweethearts have navigated skepticism from others along the way
 
 Not every high school relationship was a straight line — some couples broke up during college or early adulthood and found their way back to each other later. If this is part of their story, it can actually make for even richer material — ask directly rather than assuming an uninterrupted relationship.
 
+## Including parents who watched the relationship unfold
+
+For a couple who met this young, parents on both sides have often known each other for years and watched the relationship develop firsthand — a brief acknowledgment of this extended history involving both families can add a nice layer that's unique to this kind of long-known couple.
+
 For remarks templates designed to help distill a long relationship history into meaningful, specific highlights, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

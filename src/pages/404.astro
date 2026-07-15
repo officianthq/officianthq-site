@@ -1,0 +1,31 @@
+---
+import Base from "../layouts/Base.astro";
+import { CATEGORIES, GUMROAD_SCRIPTS } from "../config";
+---
+<Base title="Page Not Found — Officiant HQ" description="This page doesn't exist, but here's how to find what you're looking for." noindex={true}>
+  <div class="narrow" style="margin:0 auto; text-align:center;">
+    <div class="eyebrow">404</div>
+    <h1>We couldn't find that page</h1>
+    <p style="font-size:1.1rem; max-width:32rem; margin:0 auto 1.5rem;">
+      The link might be old, or the page may have moved. Here's how to find what you need instead.
+    </p>
+    <p style="margin-bottom:2.5rem;">
+      <a class="btn" href="/">Go to the homepage</a>
+    </p>
+
+    <h2 class="sans">Browse by topic</h2>
+    <div class="grid cols3" style="margin-top:1rem; text-align:left;">
+      {Object.entries(CATEGORIES).map(([slug, name]) => (
+        <div class="card">
+          <a href={`/${slug}`} class="sans" style="font-weight:600; text-decoration:none;">{name} →</a>
+        </div>
+      ))}
+    </div>
+
+    <div class="cta-box" style="margin-top:2.5rem;">
+      <h3 class="sans" style="margin-top:0;">Looking for the ceremony scripts?</h3>
+      <p>Six complete, ready-to-read wedding ceremony scripts — instant download.</p>
+      <a class="btn" href={GUMROAD_SCRIPTS}>Get the Ceremony Script Bundle — $19</a>
+    </div>
+  </div>
+</Base>

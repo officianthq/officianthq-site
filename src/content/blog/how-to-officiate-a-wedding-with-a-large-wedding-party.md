@@ -36,4 +36,16 @@ If specific wedding party members are holding rings or other ceremony items (see
 
 While a larger wedding party requires more careful coordination, it shouldn't change the emotional core of the ceremony itself — your focus should still remain primarily on the couple, with the wedding party's logistics handled efficiently but without becoming the central focus of your energy during the ceremony itself.
 
+## Adjusting your projection and pacing for a wider standing arrangement
+
+A large wedding party standing on both sides of you changes the acoustic dynamics slightly compared to a ceremony with just the couple in front — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) if the ceremony is also outdoors, since a wider physical arrangement can make consistent volume more important than usual.
+
+## Coordinating a large number of readers or participants
+
+If several members of a large wedding party have speaking roles (multiple readers, for instance), confirm each person's cue clearly and in writing if possible — with more people involved, verbal-only coordination at the rehearsal is more likely to get lost or forgotten by the actual day.
+
+## Timing considerations specific to large parties
+
+A large wedding party generally extends both the processional and recessional meaningfully — budget extra time in your overall ceremony length estimate (see our guide on [ceremony length](/how-long-should-a-wedding-ceremony-actually-be)) if the wedding party is notably larger than average, since more people walking means more total minutes even at the same per-person pace.
+
 For a complete large-wedding-party coordination worksheet, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

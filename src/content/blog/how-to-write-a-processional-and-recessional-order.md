@@ -44,6 +44,18 @@ As officiant, you typically don't have an active role during the processional it
 
 ## Confirm the plan at the rehearsal
 
-Whatever order is decided, walking through it during the rehearsal (see our guide on [running a rehearsal](/blog)) is the best way to catch confusion before the actual ceremony — processional and recessional order is one of the most common sources of last-minute mix-ups precisely because it involves the most people coordinating simultaneously.
+Whatever order is decided, walking through it during the rehearsal (see our guide on [running a rehearsal](/how-to-run-a-wedding-rehearsal-as-the-officiant)) is the best way to catch confusion before the actual ceremony — processional and recessional order is one of the most common sources of last-minute mix-ups precisely because it involves the most people coordinating simultaneously.
+
+## Processional order for blended or non-traditional families
+
+If the couple's family structure doesn't fit the standard template (divorced and remarried parents, a parent who's passed away, no father figure walking anyone down the aisle), work with the couple directly to design an order that reflects their actual family rather than defaulting to tradition — see our guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant) for related considerations that often overlap with processional planning specifically.
+
+## Signaling transitions clearly during the actual ceremony
+
+Beyond planning the order in advance, having a clear, subtle way to signal transitions on the day itself helps everyone stay coordinated — a small nod to whoever's cueing music, or a consistent verbal cue rehearsed in advance, prevents confusion in the moment even if nerves make people forget the plan.
+
+## What if the processional order changes at the last minute?
+
+Family emergencies, last-minute travel issues, or a change of heart about who walks with whom can all shift plans close to the wedding day. If this happens, get the updated order confirmed clearly (ideally in writing) and do a very quick mental walkthrough before the ceremony starts, rather than relying on memory of the original rehearsal plan.
 
 For a complete processional planning worksheet, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

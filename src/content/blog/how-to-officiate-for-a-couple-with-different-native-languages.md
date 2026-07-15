@@ -36,4 +36,16 @@ If a full bilingual delivery isn't practical, consider whether a bilingual print
 
 A bilingual ceremony done well isn't just a literal translation exercise — it's a genuine effort to make sure every important person in the room, regardless of language, feels like the ceremony was created with them in mind too.
 
+## Practicing phonetic pronunciation properly
+
+If you're delivering a second-language phrase phonetically, don't just glance at a written-out pronunciation guide once — practice it aloud repeatedly, ideally with feedback from the couple or a fluent family member, until it feels natural rather than halting. A confidently delivered short phrase lands much better than a longer passage stumbled through uncertainly.
+
+## Written translation as a supplement, not a replacement
+
+Even if you're not delivering the full ceremony bilingually, a bilingual printed program (see our guide on [ceremony order of service](/how-to-write-a-wedding-ceremony-order-of-service)) can help non-native-language-speaking guests follow along with at least a summary of what's happening, which adds a layer of inclusion beyond what your spoken delivery alone can achieve.
+
+## Interfaith and bilingual overlap
+
+Some ceremonies are both interfaith and bilingual — see our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) if language differences overlap with differing religious or cultural traditions, since the same principles of genuine research and direct conversation with the couple apply to both dimensions simultaneously.
+
 For adaptable ceremony templates that work well alongside bilingual customization, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -1,6 +1,7 @@
 ---
 import { SITE_URL, SITE_NAME, CATEGORIES } from "../config";
 import Analytics from "../components/Analytics.astro";
+import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getImage } from "../lib/images";
 interface Props {
   title: string;
@@ -155,5 +156,6 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
       </div>
     </footer>
     <Analytics />
+    <GoogleAnalytics />
   </body>
 </html>

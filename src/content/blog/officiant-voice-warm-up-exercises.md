@@ -38,3 +38,7 @@ Beyond the vocal benefits, this kind of warm-up routine does double duty as a ne
 ## Pairing this with your script
 
 A warm voice delivers a script better, but the script itself still matters. If you're looking for ceremony wording that's been written specifically to sound natural when spoken aloud, our [Ceremony Script Bundle](/products/ceremony-script-bundle) is designed with spoken delivery in mind — not just written elegance — so your newly warmed-up voice has strong material to work with.
+
+## When to do these exercises
+
+A short 5-minute warm-up in the car or a private room shortly before the ceremony works well — enough to loosen your voice without over-tiring it. Avoid warming up too far in advance (hours before), since the effect fades and you'll want your voice freshest right before you actually speak.

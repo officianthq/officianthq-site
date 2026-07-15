@@ -36,4 +36,8 @@ If your personal material is more limited, it's completely reasonable to use a h
 
 If a couple has specifically asked you, despite not being their closest friend, trust that they have a genuine reason and simply focus on preparing thoughtfully with the tools and information available to you, rather than feeling like an impostor in the role.
 
+## A useful phrase for your remarks
+
+If you're worried about overstating a closeness that isn't quite there, a simple honest framing works well: "I may not have known [Partner A] and [Partner B] for decades, but in the time I have, I've seen something worth talking about." This kind of transparency often reads as more genuine than pretending to a closeness the audience may sense isn't accurate.
+
 For adaptable ceremony templates and interview tools that work well even without deep personal history, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

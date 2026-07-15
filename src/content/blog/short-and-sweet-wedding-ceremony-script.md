@@ -37,7 +37,39 @@ Not every couple wants a 20-minute ceremony with three readings and a unity cand
 
 ## When this style works best
 
-This script is ideal for elopements, courthouse-style ceremonies, backyard weddings, or any couple who's told you "keep it short." It hits every essential beat without dragging.
+This script is ideal for elopements, courthouse-style ceremonies, backyard weddings, or any couple who's told you directly "keep it short." It hits every essential beat — welcome, a personal note, declaration, rings, pronouncement — without dragging, which makes it a strong fit whenever the couple's priority is efficiency and sincerity over elaborate ceremony.
+
+See our dedicated guides on [officiating an elopement](/how-to-officiate-an-elopement) and [courthouse-style weddings](/how-to-officiate-a-city-hall-or-courthouse-wedding) for more on the specific logistics that pair well with a script this length.
+
+## How to customize it without losing the brevity
+
+**Swap in one specific detail.** The "few words" section above is intentionally generic so it works for any couple — but replacing "they found their person" with one real, specific detail (how they met, a shared inside joke, a quality that defines them) makes the script feel personal without adding meaningful length. One well-chosen sentence does more work than three generic ones.
+
+**Adjust the declaration wording to match tone.** "Today and always" reads warm and simple — if the couple wants something slightly more traditional, "to have and to hold" fits the same brief structure; if they want something more casual, "for good, no take-backs" (or similar humor, if it fits their personality) works just as well within the same short frame.
+
+**Keep the ring section optional-aware.** If the couple isn't exchanging rings, this section can simply be cut — the script still holds together as a complete ceremony with five parts instead of six.
+
+## What to add back in, if the couple wants slightly more
+
+Some couples want brevity but still want one or two additional touches. The most common additions that don't significantly extend a short ceremony:
+
+**A single short reading** (30-45 seconds) — adds warmth without turning into a full traditional-length ceremony. See our guide on [choosing and coordinating ceremony readings](/how-to-write-a-reading-request-for-guests).
+
+**A brief nod to family or a deceased loved one**, if relevant — even one sentence acknowledging someone significant can matter enormously to the couple without disrupting the ceremony's pace. See our guide on [honoring a deceased loved one](/how-to-write-a-ceremony-honoring-a-deceased-parent-or-loved-one).
+
+**A short blessing before the pronouncement** — see our guide on [writing a wedding blessing](/how-to-write-a-wedding-blessing) for options that run just a few sentences.
+
+## Delivery tips specific to a short script
+
+**Don't rush just because the script is short.** A common mistake is treating "short script" as permission to speed through — the pacing should still include natural pauses, especially before the declaration and pronouncement, even though the overall ceremony is brief. See our guide on [ceremony length and pacing](/how-long-should-a-wedding-ceremony-actually-be) for more on this distinction.
+
+**Practice it enough that it doesn't feel clipped.** Ironically, a short script sometimes takes as much (or more) practice as a longer one to deliver naturally, since there's less room to recover if a line feels awkward — every sentence carries proportionally more weight.
+
+**Make eye contact count.** With fewer words to say, the moments of eye contact with the couple and guests carry extra emotional weight — don't rush past them just because the script itself is brief.
+
+## Short doesn't mean less meaningful
+
+A tightly written, well-delivered short ceremony can feel just as significant as an elaborate one — many couples specifically choose this format because it reflects who they are, not because they're settling for something smaller. Approaching it with the same care and preparation as a full-length ceremony is what makes the difference.
 
 ## Want five more styles to choose from?
 

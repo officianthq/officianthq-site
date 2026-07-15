@@ -46,3 +46,7 @@ Drink water steadily throughout the morning rather than gulping a large amount r
 ## Bring backup
 
 Pack a small snack and a water bottle in your officiant bag regardless of how well you plan the morning — wedding days rarely go exactly on schedule, and having backup food and water means a delayed timeline doesn't leave you running on empty right when you need to be at your best.
+
+## Avoiding foods that cause mid-ceremony discomfort
+
+Skip anything heavy, greasy, or unfamiliar in the hours before the ceremony — this isn't the moment to try a new restaurant or an unusually rich meal, since digestive discomfort is an entirely avoidable distraction you don't want competing with your focus during the ceremony itself.

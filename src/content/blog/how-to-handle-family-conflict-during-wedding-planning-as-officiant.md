@@ -36,4 +36,8 @@ Regardless of whatever tension exists during planning, the actual ceremony shoul
 
 The safest general principle: when family dynamics create uncertainty about what belongs in the ceremony, always check directly with the couple rather than guessing or trying to please multiple family members at once. It's their wedding, and their preferences are what should ultimately guide your decisions.
 
+## A simple script for redirecting persistent pressure
+
+If a family member repeatedly pushes for something the couple hasn't approved, a calm, consistent response works best: "I really do want to include everyone's input, but I have to follow what [Partner A] and [Partner B] have asked for." Repeating this kindly but firmly, without escalating, usually resolves the pressure over time.
+
 For a complete ceremony-planning framework that keeps decision-making clearly centered on the couple, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

@@ -44,4 +44,8 @@ If the venue, timing, or format shifts unexpectedly, draw on your general prepar
 
 Last-minute changes are stressful for everyone involved, but they're also completely normal parts of wedding planning. An officiant who handles them with calm flexibility — rather than rigidity or visible stress — genuinely makes the couple's experience better during an already high-pressure time.
 
+## Keeping a backup copy while changes are in flux
+
+During a stretch of last-minute edits, keep a dated backup of each script version rather than only ever overwriting the same file — this way, if a specific requested change turns out to be a mistake or gets reversed, you're not stuck trying to reconstruct an earlier version from memory.
+
 For a complete officiant preparation toolkit that helps you stay organized even through last-minute changes, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

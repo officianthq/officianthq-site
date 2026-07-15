@@ -292,8 +292,30 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
           <li>✅ Article / Product / FAQ / Breadcrumb structured data</li>
           <li>✅ OpenGraph + Twitter card meta tags</li>
           <li>✅ Hero images with descriptive alt text on every article (all verified unique)</li>
-          <li>⬜ Submit sitemap to Google Search Console (manual, one-time)</li>
+          <li>✅ Submitted to Google Search Console</li>
+          <li>✅ IndexNow enabled (Bing, Yandex) — every daily deploy pushes updated URLs directly, no waiting on crawl scheduling</li>
+          <li>✅ Bing sitemap ping on every daily deploy</li>
+          <li>⬜ Verify with Bing Webmaster Tools — the fastest path: sign in with the same account, click "Import from Google Search Console" (one click, since GSC is already verified) — see below for the manual file-upload alternative</li>
         </ul>
+        <p class="muted" style="margin-top:.5rem;">
+          Manual alternative if you'd rather not use the GSC import: bingwebmaster.com → add your site → choose the
+          "Upload an XML file" verification option → download the file it gives you and send it to me, I'll add it to
+          the site the same way I added the Google verification file.
+        </p>
+
+        <h3 class="sans" style="margin-top:2rem;">Google Analytics</h3>
+        <p class="muted">
+          Paste your GA4 Measurement ID here to turn on Google Analytics site-wide — no code
+          change or redeploy needed. Leave it blank to keep GA off. Find your ID in Google
+          Analytics under Admin → Data Streams → your web stream (starts with <code>G-</code>).
+        </p>
+        <form id="ga-form" class="sans" style="max-width:24rem;">
+          <label class="sans">GA4 Measurement ID
+            <input type="text" id="ga-id" placeholder="G-XXXXXXXXXX" class="sans" />
+          </label>
+          <button type="submit" class="sans" style="margin-top:.6rem; background:none; border:1px solid var(--border); border-radius:6px; padding:.5rem 1rem; cursor:pointer;">Save</button>
+          <span id="ga-status" class="muted" style="margin-left:.6rem; font-size:.85rem;"></span>
+        </form>
       </section>
 
       <!-- PROFILE TAB -->
@@ -430,6 +452,19 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
   .pending-badge { background: #fdf0d5; color: #92600a; padding: .1rem .5rem; border-radius: 999px; font-size: .75rem; font-weight: 600; }
   .del-btn { background: none; border: 1px solid #e0b4ad; color: #b3261e; padding: .3rem .7rem; border-radius: 6px; cursor: pointer; font-size: .8rem; }
   .del-btn:hover { background: #fbeceb; }
+  .reply-btn { background: none; border: 1px solid var(--accent); color: var(--accent-dark); padding: .3rem .7rem; border-radius: 6px; cursor: pointer; font-size: .8rem; }
+  .reply-btn:hover { background: #f3edff; }
+  .comment-row.is-reply-row { margin-left: 2.5rem; background: var(--bg-alt); }
+  .reply-form-wrap { background: var(--bg-alt); border-radius: 8px; padding: .7rem; }
+  .reply-textarea {
+    width: 100%; font-family: inherit; border: 1px solid var(--border); border-radius: 6px;
+    padding: .5rem .6rem; font-size: .9rem; resize: vertical;
+  }
+  .send-reply-btn {
+    background: var(--accent); color: #fff; border: none; padding: .35rem .9rem;
+    border-radius: 6px; cursor: pointer; font-size: .8rem; font-weight: 600;
+  }
+  .send-reply-btn:hover { background: var(--accent-dark); }
 
   .schedule-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem .9rem; border: 1px solid var(--border); border-radius: 8px; margin-bottom: .5rem; background: #fff; }
   .schedule-status { font-size: .75rem; font-weight: 700; padding: .15rem .55rem; border-radius: 999px; white-space: nowrap; }
@@ -480,6 +515,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       if (name === "analytics") loadAnalytics(currentRange);
       if (name === "publish") loadPublishList();
       if (name === "profile") loadProfile();
+      if (name === "seo") loadGaSetting();
     });
   });
 
@@ -585,9 +621,12 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
     }
 
     commentsEl.innerHTML = data
-      .map(
-        (c: any) => `
-      <div class="comment-row${c.is_author ? " is-author" : ""}">
+      .map((c: any) => {
+        const replyBtn = !c.is_author && !c.parent_id
+          ? `<button class="sans reply-btn" data-id="${c.id}">Reply</button>`
+          : "";
+        return `
+      <div class="comment-row${c.is_author ? " is-author" : ""}${c.parent_id ? " is-reply-row" : ""}">
         <div class="avatar-sm">${c.is_author ? "★" : esc(initials(c.author_name))}</div>
         <div style="flex:1; min-width:0;">
           <div class="comment-meta-row">
@@ -595,12 +634,23 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
             <span class="slug-badge">${esc(c.post_slug)}</span>
             <span class="muted">${new Date(c.created_at).toLocaleString()}</span>
             ${c.approved ? "" : '<span class="pending-badge">pending</span>'}
+            ${c.parent_id ? '<span class="slug-badge">reply</span>' : ""}
           </div>
           <p style="margin:.4rem 0;">${esc(c.body)}</p>
-          <button class="sans del-btn" data-id="${c.id}">Delete</button>
+          <div style="display:flex; gap:.5rem;">
+            ${replyBtn}
+            <button class="sans del-btn" data-id="${c.id}">Delete</button>
+          </div>
+          <div class="reply-form-wrap" id="reply-form-${c.id}" style="display:none; margin-top:.6rem;">
+            <textarea class="sans reply-textarea" id="reply-text-${c.id}" rows="2" placeholder="Reply as Officiant HQ…"></textarea>
+            <div style="display:flex; align-items:center; gap:.6rem; margin-top:.4rem;">
+              <button class="sans send-reply-btn" data-id="${c.id}" data-slug="${esc(c.post_slug)}">Send reply</button>
+              <span class="muted reply-status" id="reply-status-${c.id}"></span>
+            </div>
+          </div>
         </div>
-      </div>`
-      )
+      </div>`;
+      })
       .join("");
 
     commentsEl.querySelectorAll(".del-btn").forEach((btn) =>
@@ -609,6 +659,40 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
         if (!supabase || !id) return;
         if (!confirm("Delete this comment?")) return;
         await supabase.from("comments").delete().eq("id", id);
+        loadComments();
+      })
+    );
+
+    commentsEl.querySelectorAll(".reply-btn").forEach((btn) =>
+      btn.addEventListener("click", (e) => {
+        const id = (e.target as HTMLElement).dataset.id;
+        const wrap = document.getElementById(`reply-form-${id}`);
+        if (wrap) wrap.style.display = wrap.style.display === "none" ? "block" : "none";
+      })
+    );
+
+    commentsEl.querySelectorAll(".send-reply-btn").forEach((btn) =>
+      btn.addEventListener("click", async (e) => {
+        if (!supabase) return;
+        const target = e.target as HTMLElement;
+        const id = target.dataset.id!;
+        const slug = target.dataset.slug!;
+        const textarea = document.getElementById(`reply-text-${id}`) as HTMLTextAreaElement;
+        const statusEl = document.getElementById(`reply-status-${id}`)!;
+        const body = textarea.value.trim();
+        if (!body) return;
+        statusEl.textContent = "Sending…";
+        const { error } = await supabase.from("comments").insert({
+          post_slug: slug,
+          author_name: "Officiant HQ",
+          body,
+          parent_id: id,
+          is_author: true,
+        });
+        if (error) {
+          statusEl.textContent = "Failed — " + error.message;
+          return;
+        }
         loadComments();
       })
     );
@@ -906,6 +990,33 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       schedPage = 1;
       loadPublishList();
     });
+  });
+
+  // --- SEO tab: Google Analytics setting ---
+  async function loadGaSetting() {
+    if (!supabase) return;
+    const { data } = await supabase
+      .from("site_settings")
+      .select("value")
+      .eq("key", "ga_measurement_id")
+      .maybeSingle();
+    (document.getElementById("ga-id") as HTMLInputElement).value = data?.value || "";
+  }
+
+  document.getElementById("ga-form")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!supabase) return;
+    const statusEl = document.getElementById("ga-status")!;
+    const id = (document.getElementById("ga-id") as HTMLInputElement).value.trim();
+    if (id && !/^G-[A-Z0-9]+$/i.test(id)) {
+      statusEl.textContent = "That doesn't look like a GA4 ID (should start with G-).";
+      return;
+    }
+    statusEl.textContent = "Saving…";
+    const { error } = await supabase
+      .from("site_settings")
+      .upsert({ key: "ga_measurement_id", value: id }, { onConflict: "key" });
+    statusEl.textContent = error ? error.message : "Saved.";
   });
 
   // --- Profile ---

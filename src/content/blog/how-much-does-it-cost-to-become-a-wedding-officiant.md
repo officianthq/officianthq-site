@@ -37,6 +37,18 @@ Both Universal Life Church and American Marriage Ministries offer free basic ord
 
 **Travel costs**, if the wedding is a destination event — see our guide on [officiating a destination wedding](/how-to-officiate-a-destination-wedding).
 
+## Comparing the cost to hiring a professional officiant
+
+Professional wedding officiants in the US typically charge anywhere from $150 to $600+ depending on location and experience. A friend officiating, by comparison, usually costs the couple nothing beyond an optional thank-you gift (see our guide on [whether to charge a friend to officiate](/should-you-charge-a-friend-to-officiate-their-wedding)) — a meaningful cost savings that's part of why couples increasingly ask a friend or family member instead of hiring a stranger.
+
+## A realistic total-cost estimate for a friend officiant
+
+Putting the pieces together: $0 for ordination, $0-50 for any state-specific registration if required, $0-30 for optional printed credentials, and whatever the officiant personally chooses to spend on attire or ceremony-writing resources. For most first-time officiants, total out-of-pocket spending — beyond anything the couple offers to cover — lands somewhere between $0 and $50, occasionally more if travel is involved for a destination wedding.
+
+## Who typically covers what
+
+In most cases, the officiant covers their own ordination cost (which is usually free anyway) and any personal attire, while the couple covers the marriage license fee and often offers to reimburse or cover officiant-specific travel costs for a destination wedding. There's no universal rule here — a direct conversation about expectations, especially for a destination wedding, prevents any confusion about who's paying for what.
+
 ## The bottom line on cost
 
 Becoming a wedding officiant is genuinely one of the most affordable ways to be deeply involved in a friend's wedding — the core legal requirement (ordination) costs nothing, and any additional spending is entirely optional and driven by personal preference rather than requirement.

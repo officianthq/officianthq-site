@@ -31,6 +31,28 @@ If you've never sat close enough to a wedding ceremony to notice the structure, 
 
 You don't need Shakespearean language, religious references (unless the couple wants them), or anything that doesn't sound like you. The best ceremonies sound like a warm, articulate friend talking — not a script read off a page in a monotone.
 
+## A closer look at each section
+
+**Welcome and opening remarks.** See our complete guide on [writing a personalized welcome](/how-to-write-a-personalized-welcome-for-a-wedding-ceremony) for structure and example language — this section is typically 2-3 minutes and sets the tone for everything that follows.
+
+**Reflection on the couple.** Often the emotional centerpiece of what you say — see our guide on [writing meaningful remarks about the couple](/how-to-write-remarks-about-the-couple-as-officiant) for how to gather and structure this material.
+
+**Readings.** If included, these are usually delivered by a friend or family member rather than the officiant — see our guide on [choosing and coordinating ceremony readings](/how-to-write-a-reading-request-for-guests).
+
+**Declaration of intent and vows.** These two sections are sometimes treated as one continuous moment and sometimes kept distinct — see our guide on [helping couples write their own vows](/how-to-write-vows-for-someone-elses-wedding-as-the-officiant) if the couple wants support with this section specifically.
+
+**Ring exchange.** A short, symbolic piece of wording — see our guide on [ring exchange wording](/ring-exchange-wording-for-officiants) for eleven ready-to-use options across different tones.
+
+**Pronouncement.** The closing legal and symbolic moment — see our guide on [pronouncement wording examples](/wedding-pronouncement-wording-examples) for options ranging from classic to modern to funny.
+
+## Optional sections some ceremonies include
+
+Beyond the seven core parts, some ceremonies add: a unity ritual (see our guide on [writing a unity ceremony script](/how-to-write-a-unity-ceremony-script)), a blessing before the closing (see our guide on [writing a wedding blessing](/how-to-write-a-wedding-blessing)), or a specific acknowledgment of family members or a deceased loved one (see our guide on [honoring a deceased loved one](/how-to-write-a-ceremony-honoring-a-deceased-parent-or-loved-one)). None of these are required — they're additions couples choose based on what feels meaningful to them.
+
+## How much of this is actually memorized versus read
+
+Most officiants don't fully memorize all seven sections — reading from notes or a printed script during a ceremony is completely normal and expected by guests. See our guide on [memorizing vs. reading your script](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for a practical middle-ground approach.
+
 ## Don't want to write this from scratch?
 
 Our [Ceremony Script Bundle](/products/ceremony-script-bundle) has all seven sections fully written in six different styles, so you can pick and choose exactly what fits this couple.

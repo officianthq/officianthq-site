@@ -36,4 +36,16 @@ Avoid assuming the ceremony will be smaller, less formal, or less emotionally si
 
 Regardless of whether this is someone's first or third marriage, your role as officiant is the same: to reflect the couple's actual relationship and wishes back to them and their guests, as specifically and genuinely as possible — not to apply a generic script that treats the day as somehow less significant.
 
+## If children from a previous marriage are part of the ceremony
+
+Many second marriages involve blending an existing family — see our complete guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant) for specific language and structural options if children are part of the ceremony itself, whether through a family vow, a symbolic gesture, or a simple acknowledgment.
+
+## Handling an ex-spouse who may be present for the children's sake
+
+Occasionally, an ex-spouse attends a second-marriage ceremony specifically to support shared children, even though the relationship with the couple has otherwise ended. This isn't something you need to address directly in your remarks, but being aware of the dynamic helps you avoid language that could feel awkward or pointed given who's actually in the room.
+
+## Guests who knew the couple during a previous marriage
+
+Some guests at a second-marriage ceremony may have known the couple (or one partner) during an earlier relationship — your language doesn't need to account for this directly, but staying focused on the present relationship rather than making comparisons (even positive ones) to the past keeps the tone appropriately forward-looking.
+
 For adaptable ceremony language suited to any couple's story, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

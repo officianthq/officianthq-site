@@ -41,4 +41,8 @@ Nervousness before officiating isn't a sign you're unprepared or unsuited for th
 
 Even officiants who've done this dozens of times often report some pre-ceremony nervous energy — it doesn't fully disappear with experience, but the relationship to it changes. Most describe it becoming manageable rather than vanishing entirely, which is a genuinely reassuring frame for a first-time officiant to hold onto.
 
+## If nerves feel like more than typical stage fright
+
+For most people, pre-ceremony nerves are situational and pass once the ceremony begins. If anxiety about the event is significantly disrupting your sleep, appetite, or daily functioning in the weeks leading up to it, that's worth taking seriously as more than routine stage fright — talking to a doctor or counselor is a reasonable step, not an overreaction.
+
 For a complete pre-ceremony preparation and confidence-building checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

@@ -38,4 +38,16 @@ Pets, unlike trained wedding party members, don't fully understand ceremony etiq
 
 For couples who choose to include a pet, this is often a genuinely meaningful decision, not just a cute addition — approaching it with real thoughtfulness (rather than treating it as a novelty) reflects well on you as an officiant and honors what the couple is trying to express about their family.
 
+## Example vow language acknowledging a pet
+
+If the couple wants their pet directly referenced in their own vows (rather than just present at the ceremony), a simple line works well: *"I promise to love you, choose you, and — yes — continue splitting walking duties with [pet's name] for the rest of our lives together."* Light and specific tends to land better here than an overly sentimental treatment, unless the couple's overall tone is more serious throughout.
+
+## What if the pet can't attend but the couple still wants them acknowledged?
+
+Some couples want to reference a beloved pet who can't physically be at the ceremony — due to travel, age, or even a pet who has passed away. A brief, warm acknowledgment works well here too, similar in spirit to acknowledging a family member who couldn't attend: *"And to [pet's name], who couldn't be here today but has been part of this journey from the very beginning — you're missed and loved."*
+
+## Multiple pets
+
+If a couple has more than one pet they'd like included, the same principles apply — just confirm handling logistics for each animal separately, since coordinating multiple pets during a live ceremony adds real complexity that's worth planning for explicitly rather than assuming it'll sort itself out.
+
 For pet-inclusive ceremony language and coordination tips, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

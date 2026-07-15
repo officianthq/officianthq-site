@@ -40,4 +40,16 @@ Being asked to officiate a friend's or family member's wedding is a genuine hono
 
 If you're unsure whether you can commit the necessary time and effort, it's completely reasonable to ask for a day or two to think it over rather than answering on the spot. Most couples would rather you say yes thoughtfully than agree impulsively and feel overwhelmed later.
 
+## If you decide it's not the right fit
+
+If, after reflecting on these questions, you realize officiating isn't something you can commit to fully, see our guide on [politely declining an invitation to officiate](/how-to-say-no-to-officiating-a-wedding) for how to handle that conversation gracefully — declining thoughtfully is far better for the friendship than agreeing reluctantly and struggling through the preparation.
+
+## Questions worth asking yourself, not just the couple
+
+Beyond the practical questions to ask the couple, a few worth privately reflecting on: Do I genuinely feel comfortable with public speaking, even if nervous? Do I have the actual time in the coming weeks to prepare properly? Am I saying yes out of genuine excitement, or out of obligation? Honest answers to these help you commit fully rather than half-heartedly.
+
+## What happens after you say yes
+
+Once you've accepted, the next steps typically involve getting ordained (see our guide on [getting ordained online](/how-to-get-ordained-online-to-officiate-a-wedding)), confirming the specific state's legal requirements, and beginning the broader planning conversation covered in our guide on [logistics questions to ask the couple](/questions-to-ask-the-couple-before-officiating-their-wedding).
+
 For a complete officiant preparation checklist covering every step from acceptance to ceremony day, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

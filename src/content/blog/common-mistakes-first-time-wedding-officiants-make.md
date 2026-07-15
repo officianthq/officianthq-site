@@ -44,4 +44,8 @@ Officiating a wedding for the first time comes with a learning curve — but mos
 
 Nearly every mistake on this list is entirely preventable with a bit of intentional preparation — none of them require natural talent or previous experience, just enough lead time and a willingness to ask the couple clarifying questions rather than guessing.
 
+## The single highest-leverage fix
+
+If you only have time to address one thing from this list, make it rehearsing your script out loud multiple times — nearly every other mistake here (rushed pacing, monotone delivery, losing your place) traces back to insufficient out-loud practice, and fixing that one habit prevents most of the rest by extension.
+
 For a complete officiant preparation checklist designed to help you avoid every mistake on this list, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

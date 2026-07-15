@@ -41,4 +41,8 @@ A good opening welcome does three things: it settles the room (guests transition
 
 Typically the welcome comes immediately after the processional, before any readings, before your remarks about the couple, and well before vows and the ring exchange. Think of it as the on-ramp into the ceremony — brief, warm, and oriented toward getting everyone settled and emotionally present for what follows.
 
+## Matching the welcome's energy to your opening line
+
+If you're also using a specific opening line (see our guide on [starting a wedding ceremony](/how-to-start-a-wedding-ceremony-as-an-officiant)), make sure the welcome that follows matches its tone rather than shifting abruptly — a funny opening line followed by an overly formal welcome can feel disjointed.
+
 For fully written welcome examples across multiple ceremony styles, plus the rest of a complete script, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

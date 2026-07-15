@@ -50,4 +50,8 @@ The single biggest difference between a ceremony that feels generic and one that
 
 Ideally, schedule this interview at least 4-6 weeks before the wedding — early enough to give yourself real writing time, and early enough that you can circle back with follow-up questions if something needs more detail.
 
+## Following up after the first draft
+
+Plan for a second, shorter conversation after sharing your first draft — most couples have small adjustment requests, and knowing this is a normal step (not a sign you got it wrong) keeps the process feeling collaborative rather than like a one-shot test.
+
 For a complete printable interview worksheet and ceremony-writing framework, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -4,7 +4,11 @@ import vercel from "@astrojs/vercel";
 
 export default defineConfig({
   site: "https://officianthq.space",
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => !page.includes("/admin"),
+    }),
+  ],
   trailingSlash: "never",
   output: "static",
   adapter: vercel(),

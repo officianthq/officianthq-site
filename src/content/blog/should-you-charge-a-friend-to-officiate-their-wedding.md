@@ -35,4 +35,12 @@ If officiating genuinely requires you to spend money — travel, accommodation, 
 
 Ultimately, most friend-officiated weddings work best when money isn't the central focus of the arrangement — the couple asked you because of your relationship, not because they were hiring a service. Letting appreciation flow naturally, in whatever form feels right to both sides, tends to preserve that spirit better than a formal negotiation.
 
+## If you're asked to officiate for someone you're not extremely close to
+
+The dynamic shifts slightly if you're officiating for an acquaintance, coworker, or more distant family member rather than a close friend — see our guide on [officiating for a couple you don't know very well](/what-to-say-if-you-dont-know-the-couple-well). In these situations, accepting a modest honorarium if offered tends to feel less transactional than it might with a close friend, simply because the relationship itself is less central to why you were asked.
+
+## What most officiants actually report
+
+Anecdotally, most friend officiants report receiving some form of thank-you — a gift, a covered expense, a heartfelt card — without ever formally negotiating anything, simply because most couples want to express genuine appreciation and figure out organically how to do it. This is generally a good sign that letting the arrangement stay informal, rather than proactively raising the topic of payment, tends to work out naturally for most people in this situation.
+
 For a complete officiant preparation checklist that covers this and every other planning consideration, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

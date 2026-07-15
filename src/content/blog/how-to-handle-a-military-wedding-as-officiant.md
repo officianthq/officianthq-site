@@ -34,4 +34,16 @@ If a saber arch or similar tradition is planned, confirm exactly where it fits i
 
 Military families often place significant value on tradition and precision — approaching these ceremony elements with genuine care and getting the details right (correct terminology, appropriate timing, respectful acknowledgment of service if included) reflects well on you as an officiant and matters to the families involved.
 
+## Coordinating the saber arch timing specifically
+
+If a saber (or sword) arch is planned, confirm exactly where it fits in your closing sequence — most commonly right after the pronouncement and kiss, before the recessional begins. Since this tradition is usually organized by fellow service members rather than you, a brief conversation beforehand about your closing line's exact timing helps everyone stay coordinated without an awkward pause or overlap.
+
+## If active-duty status affects the timeline
+
+Some military weddings are planned around deployment schedules with less lead time than a typical civilian wedding — if this applies, approach any compressed planning timeline with extra flexibility and patience rather than treating it as unusual, and prioritize getting the essential legal steps (see our [state-by-state legal guides](/blog)) confirmed early given the shorter runway.
+
+## Acknowledging service without making it the ceremony's focus
+
+If the couple wants their (or their partner's) military service acknowledged, a brief, genuine mention usually works better than an extended tribute — unless they've specifically asked for something more elaborate. The ceremony's focus should remain on the couple's relationship and commitment, with service acknowledged as one meaningful part of who they are, not the central theme.
+
 For adaptable ceremony language that can incorporate military traditions respectfully, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

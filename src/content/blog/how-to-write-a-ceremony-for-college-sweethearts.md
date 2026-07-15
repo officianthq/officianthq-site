@@ -36,4 +36,8 @@ Some college-sweetheart couples appreciate an acknowledgment that their relation
 
 Some college couples had a fairly linear, uncomplicated relationship from the start; others broke up and got back together, dated other people first, or had a slow-burn friendship that took years to become romantic. Ask enough questions to understand their specific version rather than assuming a generic arc.
 
+## Weaving in the post-college years too
+
+Don't let the college story dominate so completely that the years since graduation feel like an afterthought — a brief nod to how the relationship evolved after school (a move, a first apartment together, career changes) shows the fuller arc rather than freezing the story at age 21.
+
 For storytelling prompts and remarks templates that help surface specific, non-generic material, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

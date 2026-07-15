@@ -36,4 +36,16 @@ While structurally similar to a vow renewal (no legal component, purely symbolic
 
 Some couples want their guests to fully understand this is a symbolic celebration of an already-completed legal marriage; others prefer to keep that detail more private and simply let the ceremony feel like "the wedding" without extensive explanation. Confirm their preference so your language matches what they're comfortable sharing publicly.
 
+## Why couples choose this path
+
+Common reasons include wanting a private, low-pressure legal moment before a larger celebration, family or logistical complications that made a single combined event difficult, or simply wanting to separate the legal paperwork from the emotional celebration entirely. Understanding the couple's specific reason (if they're open to sharing it) can help you calibrate the right tone — some want this acknowledged warmly, others prefer it stay a practical detail rather than a storyline.
+
+## Ring logistics when rings were already exchanged legally
+
+Since rings may have already been exchanged during the private legal ceremony, confirm with the couple whether they want a symbolic re-exchange during this celebration or prefer to skip that section entirely, since the "first" exchange already happened elsewhere.
+
+## Keeping this distinct from a vow renewal in your language
+
+Even though the structure is similar to a [vow renewal](/how-to-officiate-a-vow-renewal-ceremony), avoid language that implies years have passed since the legal marriage if the two events happened close together — "renewing" vows implies looking back on time together, while this situation is closer to sharing a very recent decision more widely.
+
 For symbolic ceremony templates suited to this exact situation, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

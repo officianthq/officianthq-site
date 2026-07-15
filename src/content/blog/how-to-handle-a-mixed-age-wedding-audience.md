@@ -38,4 +38,16 @@ You can't fully control whether young children stay quiet and attentive during a
 
 A ceremony that leans into universal, genuine warmth rather than trying to be clever or trend-aware for a specific segment of the guest list tends to land well with the widest possible range of people in the room — which, for most weddings, spans several generations at once.
 
+## Seating and physical comfort, even though it's not your responsibility
+
+While seating arrangements aren't something you control as officiant, being aware that a mixed-age guest list often has different physical needs (elderly guests needing accessible seating, families with young children needing an easier exit path) helps you understand the room you're speaking to, and can inform small choices like pacing and volume during the ceremony itself.
+
+## Adjusting for a ceremony with mostly older or mostly younger guests
+
+Not every mixed-age situation is perfectly balanced — sometimes a guest list skews heavily toward one generation with just a few outliers. In these cases, calibrate your default tone toward the majority while still being mindful of the minority (avoiding jokes that would only land with the smaller group, for instance) rather than trying to serve every generation with exactly equal weight.
+
+## Length considerations specific to a wide age range
+
+A ceremony that runs notably long can be harder on both very young children and elderly guests specifically — see our guide on [ceremony length](/how-long-should-a-wedding-ceremony-actually-be) and consider trimming toward the more efficient end of the range if you know the guest list spans a particularly wide age range.
+
 For ceremony templates designed to work well across a broad guest audience, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

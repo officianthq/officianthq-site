@@ -41,4 +41,8 @@ See our guide on [what to do if you lose your place during a ceremony](/blog) fo
 
 There's no "correct" answer between memorizing and reading — what matters is choosing the approach that lets you feel most confident and present during the ceremony. For most first-time officiants, the hybrid approach offers the best balance of genuine connection and practical safety net.
 
+## A middle-ground tool: index cards
+
+Some officiants find index cards (one per ceremony section) easier to manage discreetly than a full bound script — they're less obvious in hand and easy to flip through quickly if you need to check your place, though they carry a higher risk of getting out of order if dropped, so number them clearly.
+
 For a printable, large-format ceremony script template designed for easy in-the-moment reading, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

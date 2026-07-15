@@ -40,4 +40,8 @@ If you decline officiating but still want to be meaningfully involved, suggestin
 
 Most people who ask a friend to officiate genuinely want that friend to feel excited and capable in the role — not obligated. A thoughtful, honest decline, especially paired with an alternative offer to help, is usually received with understanding rather than hurt feelings.
 
+## If you're on the fence rather than a clear no
+
+If you're genuinely unsure rather than leaning toward declining, see our guide on [questions to ask before agreeing to officiate](/questions-to-ask-before-agreeing-to-officiate-a-wedding) — working through those questions often clarifies whether your hesitation is about logistics (solvable) or a deeper sense that it's not the right fit (worth honoring).
+
 If you do decide to accept, our [Checklist & Timeline Kit](/products/officiant-checklist-kit) walks you through everything you'll need from acceptance to ceremony day.

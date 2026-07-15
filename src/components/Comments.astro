@@ -41,9 +41,17 @@ const { slug } = Astro.props;
   .comment-card {
     display: flex; gap: .85rem; padding: 1rem; border-radius: 12px;
     background: #fff; border: 1px solid var(--border);
+    box-shadow: 0 1px 2px rgba(43,37,64,.04);
+    transition: box-shadow .15s, border-color .15s;
   }
+  .comment-card:hover { box-shadow: 0 3px 10px rgba(43,37,64,.07); border-color: #ddd6c8; }
   .comment-card.is-author { background: linear-gradient(135deg, #f3edff, #faf6ec); border-color: #ddd0f7; }
-  .comment-card.is-reply { margin-left: 2.75rem; margin-top: .6rem; }
+  .comment-card.is-author:hover { box-shadow: 0 3px 10px rgba(124,92,191,.12); }
+  .comment-card.is-reply { margin-left: 2.75rem; margin-top: .6rem; position: relative; }
+  .comment-card.is-reply::before {
+    content: ""; position: absolute; left: -1.4rem; top: 1.2rem; width: 1rem; height: 1px;
+    background: var(--border);
+  }
 
   .avatar {
     flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%;
@@ -63,10 +71,17 @@ const { slug } = Astro.props;
   .comment-date { font-size: .8rem; color: var(--ink-soft); font-family: "Segoe UI", system-ui, sans-serif; }
   .comment-text { margin: 0; line-height: 1.6; word-wrap: break-word; }
 
-  .comment-empty { text-align: center; padding: 2.5rem 1rem; background: var(--bg-alt); border-radius: 12px; }
+  .comment-empty {
+    text-align: center; padding: 2.75rem 1rem; background: var(--bg-alt); border-radius: 12px;
+    border: 1px dashed var(--border);
+  }
+  .comment-empty-icon { font-size: 1.6rem; margin-bottom: .5rem; opacity: .5; }
   .comment-empty p { margin: 0; }
 
-  .comment-form-wrap { margin-top: 2rem; background: var(--bg-alt); border-radius: 14px; padding: 1.5rem; }
+  .comment-form-wrap {
+    margin-top: 2rem; background: var(--bg-alt); border-radius: 14px; padding: 1.5rem;
+    border: 1px solid var(--border);
+  }
   .comment-form-title { margin: 0 0 1rem; font-size: 1.05rem; }
   .form-row { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
   .form-avatar {
@@ -76,12 +91,13 @@ const { slug } = Astro.props;
   }
   #c-name, #c-body {
     font-family: inherit; border: 1px solid var(--border); border-radius: 8px; padding: .65rem .8rem;
-    background: #fff; font-size: .95rem;
+    background: #fff; font-size: .95rem; transition: border-color .15s, box-shadow .15s;
   }
   #c-name { flex: 1; min-width: 0; }
   #c-body { width: 100%; resize: vertical; }
   #c-name:focus, #c-body:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124,92,191,.15); }
   .form-footer { display: flex; align-items: center; gap: 1rem; margin-top: .85rem; }
+  .comment-form-wrap .btn:disabled { opacity: .6; cursor: not-allowed; }
   #c-status { font-size: .9rem; }
   #c-status.error { color: #b3261e; }
   #c-status.ok { color: #1f7a4d; }
@@ -150,7 +166,7 @@ const { slug } = Astro.props;
   function render(comments: any[]) {
     countEl.textContent = comments.length ? `(${comments.length})` : "";
     if (!comments.length) {
-      listEl.innerHTML = `<div class="comment-empty"><p class="muted">No comments yet — be the first to ask a question or share your experience.</p></div>`;
+      listEl.innerHTML = `<div class="comment-empty"><div class="comment-empty-icon">💬</div><p class="muted">No comments yet — be the first to ask a question or share your experience.</p></div>`;
       return;
     }
     const top = comments.filter((c) => !c.parent_id);
@@ -193,9 +209,12 @@ const { slug } = Astro.props;
     const name = nameInput.value.trim();
     const body = (document.getElementById("c-body") as HTMLTextAreaElement).value.trim();
     if (!name || !body) return;
+    const submitBtn = form.querySelector("button[type=submit]") as HTMLButtonElement;
+    submitBtn.disabled = true;
     statusEl.className = "muted";
     statusEl.textContent = "Posting…";
     const { error } = await supabase.from("comments").insert({ post_slug: slug, author_name: name, body });
+    submitBtn.disabled = false;
     if (error) {
       statusEl.className = "error";
       statusEl.textContent = "Something went wrong — please try again.";

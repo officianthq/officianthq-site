@@ -40,4 +40,16 @@ Even a short blessing can include one specific detail about the couple to make i
 
 As with all ceremony content, ask the couple directly whether they'd like religious language included or specifically avoided — this is one of the easiest details to get right or wrong, and a quick confirmation removes any guesswork.
 
+## A blessing that addresses the guests, not just the couple
+
+Some officiants like a blessing that briefly extends to everyone gathered, not just the couple — for example: *"And to everyone here today: may you carry a piece of this love back into your own lives — a reminder of what's possible when two people choose each other, fully, every day."* This works well as an alternative closing beat if the couple wants guests to feel directly included in the ceremony's final moment.
+
+## Delivering the blessing well
+
+A blessing benefits from a slightly slower, quieter delivery than the rest of the ceremony — it's meant to feel like a settling, reflective moment rather than building energy toward the pronouncement. See our guide on [closing a ceremony memorably](/how-to-close-a-wedding-ceremony-memorably) for how this fits into the full closing sequence.
+
+## Writing an original blessing versus adapting a template
+
+While the templates above work well as-is, a blessing built around one specific detail about the couple — a shared value, a phrase they use with each other, something distinctly theirs — often lands more powerfully than even a well-written universal one. See our guide on [personalizing a wedding ceremony script](/how-to-personalize-a-wedding-ceremony-script) for the same technique applied to this specific section.
+
 For a range of blessing templates across religious, secular, and blended styles, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

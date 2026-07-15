@@ -35,4 +35,20 @@ If a state requires witnesses and you realize at the last minute that nobody has
 
 Don't confuse the legal witness requirement (the person(s) who sign the actual marriage license) with the general guest list attending the ceremony — these serve entirely different purposes, and a large guest list has no bearing on the specific legal witness requirement.
 
+## Witnesses for elopements and very small ceremonies
+
+If you're officiating an [elopement](/how-to-officiate-an-elopement) or [micro wedding](/how-to-handle-a-micro-wedding-as-officiant) with very few people present, confirm the witness requirement early — with only a handful of attendees, it's worth knowing in advance exactly who's fulfilling that role rather than scrambling to find an eligible adult at the last minute.
+
+## Can family members serve as witnesses?
+
+Yes — in virtually every state, there's no restriction against family members (parents, siblings) serving as witnesses. Some couples specifically choose close family for this role because it adds personal meaning to the paperwork itself, not just a legal formality.
+
+## What if the witness can't read or write in English?
+
+Requirements vary by state and county, but this is worth confirming directly with the specific county office issuing the license if it applies to your situation — most offices can advise on acceptable accommodations.
+
+## A note on international or destination weddings
+
+If you're officiating a [destination wedding](/how-to-officiate-a-destination-wedding) outside the couple's home state or country, witness requirements may differ from what you're used to — always confirm the specific requirements of the actual location where the ceremony and paperwork are taking place, not the couple's home state.
+
 For a complete legal checklist covering witnesses and every other requirement by state, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

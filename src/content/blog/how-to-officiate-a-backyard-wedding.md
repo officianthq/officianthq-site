@@ -32,4 +32,20 @@ Because backyard weddings often don't have a built-in indoor alternative the way
 
 Despite the extra logistics, backyard weddings often have a warmth and intimacy that's hard to replicate at a traditional venue — familiar surroundings, personal touches throughout the space, and often a more relaxed atmosphere for both the couple and guests. Approaching the logistics thoughtfully lets that natural warmth come through without unnecessary stress.
 
+## Coordinating with neighbors in advance
+
+If the property is in a residential area, it's worth the couple giving neighbors a heads-up about the ceremony — noise, parking, and extra cars on the street are common sources of friction that a brief, friendly notice usually prevents. This isn't your responsibility as officiant, but it's worth gently raising with the couple if it hasn't come up, since an unexpected neighbor complaint mid-ceremony is a genuinely avoidable disruption.
+
+## Setting up your own positioning without professional venue markers
+
+Unlike an established venue with a clear front-of-ceremony area already defined, a backyard requires you (or the couple) to decide where that focal point will be — see our guide on [officiant positioning](/where-does-the-officiant-stand-during-the-ceremony) for general placement principles, applied here to a space without pre-existing structure to guide you.
+
+## A simple backyard-specific pre-ceremony checklist
+
+- [ ] Walk the actual space at least once before the wedding day, if possible
+- [ ] Confirm the weather contingency plan directly with the couple
+- [ ] Confirm where you'll wait before the ceremony starts, and how you'll know it's time
+- [ ] Ask about sound — will there be any amplification, or are you projecting naturally? See our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant)
+- [ ] Confirm parking and arrival logistics for yourself, since residential streets sometimes have limited space
+
 For a complete backyard-wedding preparation checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

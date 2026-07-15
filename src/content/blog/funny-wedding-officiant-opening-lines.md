@@ -30,6 +30,36 @@ A good opening line does two things: it gets a laugh, and it releases the nervou
 9. "Weddings are proof that people still believe in something bigger than themselves. Today, that something is [Partner A] and [Partner B]."
 10. "Everyone take a breath — yes, even you two up here. We've got this."
 
+## Self-deprecating (about being a friend, not a professional)
+
+11. "In case anyone's wondering about my qualifications: I filled out a form online. That's it. That's the whole process."
+12. "I want to be transparent — I've officiated exactly one wedding before this, and it was for a cat. Today's a big step up."
+13. "[Partner A] and [Partner B] chose me over an actual professional, which either shows incredible trust or a mild lapse in judgment. Let's find out which."
+
+## About the couple's journey
+
+14. "[Partner A] and [Partner B] dated long-distance for [X], survived [specific shared challenge], and somehow still like each other. Honestly, that's the real accomplishment here."
+15. "These two argued about [specific playful detail — a shared hobby, a pet name] on their first date and got married anyway. Make it make sense."
+
+## Short and punchy
+
+16. "Alright — let's get these two married before they change their minds. Kidding. Mostly."
+17. "We're here for one reason: witnesses. [Partner A] and [Partner B] already know how they feel — they just needed all of us to see it."
+
+## Playing with the "officiant" role itself
+
+18. "By the power vested in me by a website I found at 2 AM, let's get started."
+19. "I want everyone to know this speech has been rehearsed more than my actual wedding vows were. Priorities."
+20. "I've been given one job today: say the right words at the right time. Let's see how that goes."
+
+## Choosing the right line for the couple
+
+Not every couple wants a joke-forward opening, and not every joke fits every relationship. A safe way to gauge fit: if you can imagine the couple themselves laughing at the line together, it's probably right. If it only works because it's edgy or roast-style, save it for couples who've specifically told you they want that energy — see the "playful roast-adjacent" section above for lines built for exactly that audience.
+
+## What to do if the joke doesn't land
+
+Occasionally a line gets a smaller reaction than expected — the fix is simple: don't acknowledge it, don't repeat it, just move smoothly into your next line at the same pace. Drawing attention to a joke that didn't land ("tough crowd!") usually makes the moment more awkward than the quiet joke itself ever was.
+
 ## Delivery tips
 
 - **Pause after the joke.** Let the laugh land before moving on — don't rush through it.

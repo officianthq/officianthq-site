@@ -34,6 +34,28 @@ Personalized details should sound like something a close friend would actually s
 
 Before the big day, read your personalized script to one mutual friend and ask: "Does this sound like them?" If they nod immediately, you're done.
 
+## Before-and-after examples
+
+**Generic:** "They're a perfect match who bring out the best in each other."
+**Personalized:** "Since they started dating, [Partner A] has somehow learned to enjoy hiking — something [Partner B] could never have talked him into on his own. That's the thing about [Partner B]: she doesn't change people, she just makes it easy to become a slightly better version of yourself."
+
+**Generic:** "Their love story is truly special."
+**Personalized:** "They met because [Partner A] returned a lost dog to the wrong address — [Partner B]'s address, not the dog's. Neither of them has ever been able to explain why that felt like fate, but four years later, here we are."
+
+Notice that the personalized versions aren't longer or more elaborate — they're just more specific. Specificity, not length, is what makes a detail land.
+
+## If the couple struggles to give you specific answers
+
+Some couples, especially if put on the spot, default to broad answers ("we just get along really well"). If this happens, try follow-up prompts that push toward specifics: "Can you think of one time that showed that?" or "What's something small your partner does that you'd miss if it stopped?" These narrower questions tend to surface much more usable material than open-ended ones.
+
+## Personalizing when you don't know the couple as well
+
+If you're officiating for a couple you're not extremely close to, see our guide on [officiating for a couple you don't know very well](/what-to-say-if-you-dont-know-the-couple-well) — the same personalization process works, just relying more heavily on input from friends and family who know them well.
+
+## How much personalization is too much?
+
+There's a balance — a script that's 100% inside jokes and hyper-specific references can leave guests who don't know the couple as well feeling a bit lost. A good rule of thumb: 2-4 well-chosen specific details woven into an otherwise clear, broadly understandable ceremony structure tends to land better than trying to personalize every single line.
+
 ## Start with a strong base
 
 Personalizing is much easier when you're not also writing structure and legal language from scratch. Our [Ceremony Script Bundle](/products/ceremony-script-bundle) gives you six fully-written base scripts designed to be personalized exactly this way.

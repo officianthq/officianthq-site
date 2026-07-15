@@ -51,6 +51,26 @@ If you're staring at a blank page trying to figure out what to actually *say* at
 
 *By the power vested in me, and surrounded by everyone who loves you most, I now pronounce you married. You may kiss!*
 
+## How to make this script your own in five minutes
+
+This script is written to work word-for-word, but a few small swaps make it feel noticeably more personal without any real rewriting:
+
+**Replace "[X years]" with the actual detail** of how long you've known the couple, and consider adding one specific, brief memory if it fits naturally into the opening.
+
+**Adjust the declaration wording** if the couple has a preference — some prefer "spouse" language throughout (as written here), others prefer "husband and wife" or a different specific phrasing.
+
+**Confirm how they want to be introduced** at the very end — some couples want last names announced, others prefer first names only, or a specific combined name if they're changing names.
+
+## What this script doesn't include (and where to find it)
+
+This sample intentionally keeps vows as a placeholder, since vows are the part most couples want to personalize themselves or have written specifically for them — see our guide on [helping a couple write their own vows](/how-to-write-vows-for-someone-elses-wedding-as-the-officiant) if they'd like support with that section.
+
+It also doesn't include a unity ritual, reading, or blessing — all optional additions. See our guides on [unity ceremony scripts](/how-to-write-a-unity-ceremony-script), [choosing a reading](/how-to-write-a-reading-request-for-guests), and [writing a closing blessing](/how-to-write-a-wedding-blessing) if the couple wants to add any of these.
+
+## Practicing this script before the wedding
+
+Read it aloud at least 2-3 times before the ceremony, ideally once in front of another person — see our guide on [public speaking tips for officiants](/public-speaking-tips-for-wedding-officiants) for pacing and delivery technique that applies directly to a script this length.
+
 ## Want more options?
 
 This is one style among many. Our [Ceremony Script Bundle](/products/ceremony-script-bundle) includes six complete scripts — traditional, modern, short and sweet, interfaith, elopement, and vow renewal — plus a mix-and-match library of openings, readings, and closings so you can build the exact ceremony this couple deserves.

@@ -44,4 +44,8 @@ If a couple is going to ask for writing help, it's worth encouraging them to sta
 
 Ultimately, your job as officiant isn't to be the co-author of their vows — it's to be a calm, encouraging guide who helps them find their own words. The vows that land best at a ceremony are almost always the ones that sound unmistakably like the person saying them.
 
+## Helping without seeing the other partner's vows
+
+If one partner asks for writing help, keep their vows confidential from their partner unless they specifically want to share — most couples keep vows a surprise from each other until the ceremony itself, and your role as a helper shouldn't compromise that if it matters to them.
+
 For vow-writing prompts, structure templates, and full example vows across several tones, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

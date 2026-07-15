@@ -42,4 +42,8 @@ If the couple wants a reading, look toward poetry, literature, or philosophy foc
 
 A well-written secular ceremony doesn't feel like something is "missing" — it simply draws its emotional and symbolic weight from the couple's own story and universal ideas about commitment, rather than from religious tradition.
 
+## If one partner is religious and one isn't
+
+A fully secular script can still work for a couple where only one partner holds religious beliefs, as long as both are comfortable with the approach — but confirm this directly rather than assuming. If one partner would prefer at least a light acknowledgment of faith, see our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) for a blended approach instead.
+
 For fully secular ceremony script templates ready to customize, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

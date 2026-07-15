@@ -41,4 +41,8 @@ In nearly every case, your role isn't to control the interruption itself — it'
 
 The single most useful preparation isn't memorizing responses to every possible scenario — it's simply deciding in advance that you'll treat small interruptions as normal and keep going. That mental decision, made before the ceremony rather than in the moment, is what actually keeps officiants composed when something unexpected happens.
 
+## If a guest is visibly unwell
+
+In the rare case a guest appears to be having a medical issue, pause the ceremony and let nearby guests or venue staff assist — this takes priority over any other consideration, and guests will understand a pause for this reason without it reflecting poorly on the ceremony at all.
+
 For a full pre-ceremony preparation checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

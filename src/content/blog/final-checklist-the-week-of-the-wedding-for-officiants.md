@@ -48,4 +48,16 @@ The final week before a wedding is when all your earlier preparation comes toget
 
 **Take one deep breath, and remember why you were asked to do this.** You've prepared well — trust that preparation, and let the ceremony be the meaningful moment you and the couple have been building toward.
 
+## If something on this list slips
+
+Life happens, and not every officiant hits every item on a checklist exactly as planned — if you notice a gap partway through the week (a script section you haven't finalized, a rehearsal detail you forgot to confirm), address it as soon as you notice rather than letting it slide further. Most last-minute catches are still entirely fixable with a day or two of lead time; it's only the ones caught the morning of the wedding that create real stress.
+
+## Adjusting this checklist for a compressed timeline
+
+If you were asked to officiate on shorter notice than a full week, compress these steps rather than skipping them — prioritize in this order: confirming legal requirements are met, finalizing your script, and doing at least one full out-loud practice read-through. Everything else on this list is valuable but less critical if time is genuinely tight.
+
+## Keeping this checklist for future reference
+
+If this is your first time officiating, save this checklist (or bookmark it) for next time — many people who officiate once are asked again by other friends or family members down the line, and having a proven process ready to go removes most of the uncertainty the second time around.
+
 For the complete week-by-week officiant preparation timeline from the moment you say yes through the wedding day itself, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

@@ -39,4 +39,8 @@ Long-distance stories aren't limited to standard relocation situations — deplo
 
 Whatever the couple's particular version of "distance" looked like, the through-line — choosing each other deliberately through real difficulty — is exactly the kind of specific, meaningful material that elevates ceremony remarks beyond generic language.
 
+## A sample line built around this theme
+
+*"There's a particular kind of commitment it takes to choose someone across a screen, across time zones, across the ache of not being in the same room — and [Partner A] and [Partner B] chose that, again and again, before it ever got easier. If that's what they built apart, imagine what they'll build now that the distance is gone."*
+
 For remarks templates and storytelling prompts designed to surface material like this, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

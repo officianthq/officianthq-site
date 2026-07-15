@@ -42,4 +42,8 @@ Ask the couple where in the ceremony they'd like this acknowledgment — often n
 
 Done thoughtfully, acknowledging a deceased loved one during a ceremony can become one of the most moving parts of the entire day — a genuine reminder that love and memory span far beyond who's physically present in the room.
 
+## If multiple people want to be acknowledged
+
+Some couples have more than one person they'd like remembered — keep the acknowledgment collective rather than a long individual list, unless the couple specifically wants each person named separately. A brief, warm collective mention often carries more weight than an extended roll call.
+
 For sensitive, adaptable memorial-acknowledgment language, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).
