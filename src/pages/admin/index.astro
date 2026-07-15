@@ -67,10 +67,12 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
           <div class="panel-box">
             <h3 class="sans">Top pages</h3>
             <div id="top-pages"></div>
+            <div id="top-pages-pagination" class="sans pagination pagination-sm"></div>
           </div>
           <div class="panel-box">
             <h3 class="sans">Top referrers</h3>
             <div id="top-referrers"></div>
+            <div id="top-referrers-pagination" class="sans pagination pagination-sm"></div>
           </div>
         </div>
         <p id="analytics-empty" class="muted" style="display:none;">No traffic data yet — this fills in as visitors arrive.</p>
@@ -255,6 +257,8 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
   .pagination button:disabled { opacity: .4; cursor: not-allowed; }
   .pagination button:not(:disabled):hover { border-color: var(--accent); color: var(--accent-dark); }
   .pagination .page-info { color: var(--ink-soft); font-size: .85rem; }
+  .pagination-sm { margin-top: .75rem; gap: .6rem; }
+  .pagination-sm button { padding: .3rem .7rem; font-size: .8rem; }
 
   .comment-row { display: flex; gap: .75rem; padding: .9rem; border-radius: 10px; background: #fff; border: 1px solid var(--border); margin-bottom: .7rem; }
   .comment-row .avatar-sm {
@@ -572,15 +576,56 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       const ref = row.referrer ? (() => { try { return new URL(row.referrer).hostname; } catch { return "Direct / none"; } })() : "Direct / none";
       refCounts[ref] = (refCounts[ref] || 0) + 1;
     }
-    const topN = (obj: Record<string, number>, n: number) =>
-      Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, n);
+    sortedPages = Object.entries(pageCounts).sort((a, b) => b[1] - a[1]);
+    sortedReferrers = Object.entries(refCounts).sort((a, b) => b[1] - a[1]);
+    pagesPage = 0;
+    referrersPage = 0;
+    renderTopList("top-pages", sortedPages, pagesPage);
+    renderTopList("top-referrers", sortedReferrers, referrersPage);
+  }
 
-    document.getElementById("top-pages")!.innerHTML = topN(pageCounts, 8)
-      .map(([p, c]) => `<div class="top-row"><span>${esc(p)}</span><strong>${c}</strong></div>`)
-      .join("") || `<p class="muted">No data</p>`;
-    document.getElementById("top-referrers")!.innerHTML = topN(refCounts, 8)
-      .map(([r, c]) => `<div class="top-row"><span>${esc(r)}</span><strong>${c}</strong></div>`)
-      .join("") || `<p class="muted">No data</p>`;
+  const TOP_LIST_PAGE_SIZE = 10;
+  let sortedPages: [string, number][] = [];
+  let sortedReferrers: [string, number][] = [];
+  let pagesPage = 0;
+  let referrersPage = 0;
+
+  function renderTopList(containerId: string, list: [string, number][], page: number) {
+    const container = document.getElementById(containerId)!;
+    const paginationEl = document.getElementById(`${containerId}-pagination`)!;
+    if (!list.length) {
+      container.innerHTML = `<p class="muted">No data</p>`;
+      paginationEl.innerHTML = "";
+      return;
+    }
+    const from = page * TOP_LIST_PAGE_SIZE;
+    const pageItems = list.slice(from, from + TOP_LIST_PAGE_SIZE);
+    container.innerHTML = pageItems
+      .map(([k, c]) => `<div class="top-row"><span>${esc(k)}</span><strong>${c}</strong></div>`)
+      .join("");
+
+    const totalPages = Math.max(1, Math.ceil(list.length / TOP_LIST_PAGE_SIZE));
+    if (totalPages <= 1) {
+      paginationEl.innerHTML = "";
+      return;
+    }
+    paginationEl.innerHTML = `
+      <button data-list="${containerId}" data-dir="prev" ${page === 0 ? "disabled" : ""}>← Prev</button>
+      <span class="page-info">Page ${page + 1} of ${totalPages}</span>
+      <button data-list="${containerId}" data-dir="next" ${page + 1 >= totalPages ? "disabled" : ""}>Next →</button>
+    `;
+    paginationEl.querySelectorAll("button").forEach((btn) =>
+      btn.addEventListener("click", () => {
+        const dir = (btn as HTMLElement).dataset.dir;
+        if (containerId === "top-pages") {
+          pagesPage = dir === "next" ? pagesPage + 1 : Math.max(0, pagesPage - 1);
+          renderTopList("top-pages", sortedPages, pagesPage);
+        } else {
+          referrersPage = dir === "next" ? referrersPage + 1 : Math.max(0, referrersPage - 1);
+          renderTopList("top-referrers", sortedReferrers, referrersPage);
+        }
+      })
+    );
   }
 
   // --- Publish (write new article) ---
