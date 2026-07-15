@@ -83,17 +83,22 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
           <span id="p-status" class="muted"></span>
         </form>
         <div id="publish-list" style="margin-top:2rem;">
-          <h3 class="sans">Recently scheduled</h3>
-          <p class="muted">Loads once the publish API is configured with a GitHub token (see <code>PIPELINE.md</code>).</p>
+          <div style="display:flex; align-items:center; justify-content:space-between;">
+            <h3 class="sans" style="margin-bottom:0;">Recently published / scheduled</h3>
+            <button id="refresh-publish-list" class="sans" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.3rem .7rem; cursor:pointer; font-size:.85rem;">↻ Refresh</button>
+          </div>
+          <div id="publish-list-body" class="muted" style="margin-top:.75rem;">Loading…</div>
         </div>
       </section>
 
       <!-- COMMENTS TAB -->
       <section id="tab-comments" class="admin-panel" style="display:none;">
-        <div style="margin-bottom:1rem;">
-          <input type="text" id="filter-slug" placeholder="Filter by article slug…" class="sans" style="padding:.5rem; border:1px solid var(--border); border-radius:6px; width:100%; max-width:26rem;" />
+        <div class="comments-toolbar">
+          <input type="text" id="filter-slug" placeholder="Filter by article slug…" class="sans" />
+          <span id="comments-total" class="muted sans"></span>
         </div>
         <div id="admin-comments"></div>
+        <div id="comments-pagination" class="sans pagination"></div>
       </section>
 
       <!-- SEO TAB -->
@@ -143,6 +148,38 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     border-radius: 8px; font-family: inherit; font-size: .95rem; box-sizing: border-box;
   }
   .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+
+  .comments-toolbar { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; flex-wrap: wrap; }
+  .comments-toolbar input {
+    padding: .55rem .8rem; border: 1px solid var(--border); border-radius: 8px; flex: 1; min-width: 14rem;
+    font-family: inherit; font-size: .9rem;
+  }
+  .comments-toolbar input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124,92,191,.15); }
+  .pagination { display: flex; align-items: center; justify-content: center; gap: 1rem; margin-top: 1.5rem; }
+  .pagination button {
+    font-family: inherit; border: 1px solid var(--border); background: #fff; padding: .45rem 1rem;
+    border-radius: 8px; cursor: pointer; font-size: .9rem;
+  }
+  .pagination button:disabled { opacity: .4; cursor: not-allowed; }
+  .pagination button:not(:disabled):hover { border-color: var(--accent); color: var(--accent-dark); }
+  .pagination .page-info { color: var(--ink-soft); font-size: .85rem; }
+
+  .comment-row { display: flex; gap: .75rem; padding: .9rem; border-radius: 10px; background: #fff; border: 1px solid var(--border); margin-bottom: .7rem; }
+  .comment-row .avatar-sm {
+    flex: none; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent);
+    color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: .8rem;
+  }
+  .comment-row.is-author .avatar-sm { background: var(--gold); }
+  .comment-meta-row { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; font-size: .8rem; }
+  .slug-badge { background: var(--bg-alt); color: var(--ink-soft); padding: .1rem .5rem; border-radius: 999px; font-size: .75rem; }
+  .pending-badge { background: #fdf0d5; color: #92600a; padding: .1rem .5rem; border-radius: 999px; font-size: .75rem; font-weight: 600; }
+  .del-btn { background: none; border: 1px solid #e0b4ad; color: #b3261e; padding: .3rem .7rem; border-radius: 6px; cursor: pointer; font-size: .8rem; }
+  .del-btn:hover { background: #fbeceb; }
+
+  .schedule-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem .9rem; border: 1px solid var(--border); border-radius: 8px; margin-bottom: .5rem; background: #fff; }
+  .schedule-status { font-size: .75rem; font-weight: 700; padding: .15rem .55rem; border-radius: 999px; white-space: nowrap; }
+  .schedule-status.live { background: #dff3e6; color: #1f7a4d; }
+  .schedule-status.scheduled { background: #fdf0d5; color: #92600a; }
 </style>
 
 <script>
@@ -170,6 +207,7 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       const panel = document.getElementById(`tab-${name}`);
       if (panel) (panel as HTMLElement).style.display = "block";
       if (name === "analytics") loadAnalytics(currentRange);
+      if (name === "publish") loadPublishList();
     });
   });
 
@@ -207,32 +245,69 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     checkSession();
   });
 
-  // --- Comments ---
+  // --- Comments (paginated) ---
+  const PAGE_SIZE = 15;
+  let commentsPage = 0;
+  let commentsFilterDebounce: ReturnType<typeof setTimeout> | undefined;
+
+  function initials(name: string) {
+    const parts = name.trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return "?";
+    return (parts[0][0] + (parts[1]?.[0] || "")).toUpperCase();
+  }
+
   async function loadComments() {
     if (!supabase) return;
+    commentsEl.innerHTML = `<p class="muted">Loading…</p>`;
     const filter = filterInput?.value.trim();
-    let query = supabase.from("comments").select("*").order("created_at", { ascending: false });
+    const from = commentsPage * PAGE_SIZE;
+    const to = from + PAGE_SIZE - 1;
+
+    let countQuery = supabase.from("comments").select("*", { count: "exact", head: true });
+    if (filter) countQuery = countQuery.eq("post_slug", filter);
+    const { count } = await countQuery;
+
+    let query = supabase.from("comments").select("*").order("created_at", { ascending: false }).range(from, to);
     if (filter) query = query.eq("post_slug", filter);
     const { data, error } = await query;
+
+    const paginationEl = document.getElementById("comments-pagination")!;
+    const totalEl = document.getElementById("comments-total")!;
+
     if (error) {
       commentsEl.innerHTML = `<p class="muted">${esc(error.message)}</p>`;
+      paginationEl.innerHTML = "";
+      totalEl.textContent = "";
       return;
     }
+    const total = count || 0;
+    totalEl.textContent = total ? `${total} comment${total === 1 ? "" : "s"}` : "";
+
     if (!data?.length) {
       commentsEl.innerHTML = `<p class="muted">No comments found.</p>`;
+      paginationEl.innerHTML = "";
       return;
     }
+
     commentsEl.innerHTML = data
       .map(
         (c: any) => `
-      <div class="card" style="margin-bottom:.75rem;">
-        <div class="sans muted" style="font-size:.85rem;">${esc(c.post_slug)} · ${new Date(c.created_at).toLocaleString()} ${c.is_author ? " · author" : ""} ${c.approved ? "" : " · <strong>pending</strong>"}</div>
-        <div class="sans" style="font-weight:600; margin-top:.3rem;">${esc(c.author_name)}</div>
-        <p style="margin:.3rem 0;">${esc(c.body)}</p>
-        <button class="sans del-btn" data-id="${c.id}" style="background:#c0392b; color:#fff; border:none; padding:.3rem .8rem; border-radius:6px; cursor:pointer;">Delete</button>
+      <div class="comment-row${c.is_author ? " is-author" : ""}">
+        <div class="avatar-sm">${c.is_author ? "★" : esc(initials(c.author_name))}</div>
+        <div style="flex:1; min-width:0;">
+          <div class="comment-meta-row">
+            <strong class="sans">${esc(c.author_name)}</strong>
+            <span class="slug-badge">${esc(c.post_slug)}</span>
+            <span class="muted">${new Date(c.created_at).toLocaleString()}</span>
+            ${c.approved ? "" : '<span class="pending-badge">pending</span>'}
+          </div>
+          <p style="margin:.4rem 0;">${esc(c.body)}</p>
+          <button class="sans del-btn" data-id="${c.id}">Delete</button>
+        </div>
       </div>`
       )
       .join("");
+
     commentsEl.querySelectorAll(".del-btn").forEach((btn) =>
       btn.addEventListener("click", async (e) => {
         const id = (e.target as HTMLElement).dataset.id;
@@ -242,8 +317,30 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
         loadComments();
       })
     );
+
+    // Pagination controls
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    paginationEl.innerHTML = `
+      <button id="page-prev" ${commentsPage === 0 ? "disabled" : ""}>← Prev</button>
+      <span class="page-info">Page ${commentsPage + 1} of ${totalPages}</span>
+      <button id="page-next" ${commentsPage + 1 >= totalPages ? "disabled" : ""}>Next →</button>
+    `;
+    document.getElementById("page-prev")?.addEventListener("click", () => {
+      commentsPage = Math.max(0, commentsPage - 1);
+      loadComments();
+    });
+    document.getElementById("page-next")?.addEventListener("click", () => {
+      commentsPage += 1;
+      loadComments();
+    });
   }
-  filterInput?.addEventListener("input", () => loadComments());
+  filterInput?.addEventListener("input", () => {
+    clearTimeout(commentsFilterDebounce);
+    commentsFilterDebounce = setTimeout(() => {
+      commentsPage = 0;
+      loadComments();
+    }, 300);
+  });
 
   // --- Analytics ---
   let currentRange = "daily";
@@ -399,10 +496,46 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       statusP.textContent = "Published! It will go live at the scheduled time.";
       (document.getElementById("publish-form") as HTMLFormElement).reset();
       slugInput.dataset.touched = "false";
+      loadPublishList();
     } catch (err: any) {
       statusP.textContent = `Error: ${err.message}. (The Publish tool needs a GitHub token configured — see PIPELINE.md.)`;
     }
   });
+
+  async function loadPublishList() {
+    const listBody = document.getElementById("publish-list-body")!;
+    if (!supabase) return;
+    const { data: sessionData } = await supabase.auth.getSession();
+    const token = sessionData.session?.access_token;
+    if (!token) return;
+    listBody.innerHTML = `<p class="muted">Loading…</p>`;
+    try {
+      const res = await fetch("/api/publish", { headers: { Authorization: `Bearer ${token}` } });
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Failed to load");
+      const items = json.items || [];
+      if (!items.length) {
+        listBody.innerHTML = `<p class="muted">No articles found yet.</p>`;
+        return;
+      }
+      listBody.innerHTML = items
+        .map((it: any) => {
+          const date = it.pubDate ? new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "–";
+          return `
+          <div class="schedule-row sans">
+            <div>
+              <strong>${esc(it.title)}</strong>
+              <div class="muted" style="font-size:.8rem;">${esc(it.slug)} · ${date}</div>
+            </div>
+            <span class="schedule-status ${it.scheduled ? "scheduled" : "live"}">${it.scheduled ? "Scheduled" : "Live"}</span>
+          </div>`;
+        })
+        .join("");
+    } catch (err: any) {
+      listBody.innerHTML = `<p class="muted">${esc(err.message)}</p>`;
+    }
+  }
+  document.getElementById("refresh-publish-list")?.addEventListener("click", loadPublishList);
 
   checkSession();
 </script>
