@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Maine?"
 description: "Yes — a complete guide to Maine's requirements for a friend or family member officiating a wedding, including its waiting period rules."
-pubDate: 2030-02-12
+pubDate: 2026-07-24T22:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

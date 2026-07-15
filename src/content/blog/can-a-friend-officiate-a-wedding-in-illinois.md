@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Illinois?"
 description: "Yes — here's what Illinois requires for a friend or family member to legally officiate a wedding."
-pubDate: 2026-07-17T12:00:00.000Z
+pubDate: 2026-07-17T14:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Short, Simple Wedding Ceremony Script"
 description: "A complete short-form ceremony script template for officiants, ideal for couples who want something brief and unfussy."
-pubDate: 2034-10-17
+pubDate: 2026-08-03T18:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

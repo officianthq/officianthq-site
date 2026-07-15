@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate for a Couple You Don't Know Very Well"
 description: "A guide for officiants who've been asked to officiate for an acquaintance, coworker, or distant relative rather than a close friend."
-pubDate: 2034-02-07
+pubDate: 2026-08-02T06:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

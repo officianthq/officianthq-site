@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Wedding Blessing (Religious or Non-Religious)"
 description: "A guide for officiants on writing a closing blessing for a wedding ceremony, with both religious and secular example language."
-pubDate: 2034-04-04
+pubDate: 2026-08-02T14:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

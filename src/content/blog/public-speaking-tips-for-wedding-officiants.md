@@ -1,7 +1,7 @@
 ---
 title: "Public Speaking Tips for Wedding Officiants"
 description: "Practical public speaking techniques specifically for wedding officiants, even if you've never spoken in front of a crowd before."
-pubDate: 2026-07-16T04:00:00.000Z
+pubDate: 2026-07-16T06:09:09.450Z
 category: nerves-delivery
 product: scripts
 ---

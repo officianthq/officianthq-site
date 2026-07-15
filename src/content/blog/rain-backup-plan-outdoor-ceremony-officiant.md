@@ -1,7 +1,7 @@
 ---
 title: "Rain Backup Plan for Outdoor Ceremonies: An Officiant's Guide"
 description: "How to prepare for and handle a rain backup plan as the wedding officiant, from advance planning to last-minute pivots."
-pubDate: 2026-07-17T00:00:00.000Z
+pubDate: 2026-07-17T02:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

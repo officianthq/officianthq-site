@@ -1,7 +1,7 @@
 ---
 title: "Questions to Ask Before Agreeing to Officiate a Wedding"
 description: "What first-time officiants should clarify with the couple before saying yes, covering time commitment, expectations, and legal logistics."
-pubDate: 2033-02-08
+pubDate: 2026-07-31T02:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

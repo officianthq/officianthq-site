@@ -1,7 +1,7 @@
 ---
 title: "How to Help a Couple Write Short, Funny Wedding Vows"
 description: "Tips and examples for officiants helping couples who want lighthearted, humorous vows instead of a traditional serious tone."
-pubDate: 2034-03-07
+pubDate: 2026-08-02T10:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

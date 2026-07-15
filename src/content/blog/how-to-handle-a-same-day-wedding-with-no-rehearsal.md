@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Wedding With No Rehearsal"
 description: "A practical guide for officiants handling a ceremony with little or no formal rehearsal — common at elopements, courthouse weddings, and last-minute events."
-pubDate: 2032-12-14
+pubDate: 2026-07-30T18:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in New Mexico?"
 description: "Yes — a complete guide to New Mexico's requirements for a friend or family member officiating a wedding, including its no-waiting-period process."
-pubDate: 2029-07-03
+pubDate: 2026-07-23T14:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

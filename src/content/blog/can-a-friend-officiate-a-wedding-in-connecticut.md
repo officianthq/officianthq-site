@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Connecticut?"
 description: "Yes — a complete guide to Connecticut's requirements for a friend or family member officiating a wedding, including its town-level clerk system."
-pubDate: 2028-04-10
+pubDate: 2026-07-20T22:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

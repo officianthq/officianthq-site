@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Rhode Island?"
 description: "Yes — a complete guide to Rhode Island's requirements for a friend or family member officiating a wedding, including its municipal clerk system."
-pubDate: 2030-07-02
+pubDate: 2026-07-25T18:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

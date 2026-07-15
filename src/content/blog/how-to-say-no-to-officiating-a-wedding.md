@@ -1,7 +1,7 @@
 ---
 title: "How to Politely Decline an Invitation to Officiate"
 description: "A guide for handling a request to officiate that you don't feel able to accept, with example language for declining respectfully."
-pubDate: 2033-04-05
+pubDate: 2026-07-31T10:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

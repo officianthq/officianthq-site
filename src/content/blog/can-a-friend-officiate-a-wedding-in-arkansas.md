@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Arkansas?"
 description: "Yes — a complete guide to Arkansas's requirements for a friend or family member officiating a wedding, including how quickly the process moves."
-pubDate: 2029-03-13
+pubDate: 2026-07-22T22:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

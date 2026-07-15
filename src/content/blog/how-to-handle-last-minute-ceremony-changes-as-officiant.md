@@ -1,7 +1,7 @@
 ---
 title: "How to Handle Last-Minute Ceremony Changes as Officiant"
 description: "A guide for officiants on staying flexible and composed when the couple requests changes close to the wedding date, or when plans shift unexpectedly."
-pubDate: 2035-02-06
+pubDate: 2026-08-04T10:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

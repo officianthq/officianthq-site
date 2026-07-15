@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Multi-Faith or Interfaith Wedding"
 description: "A guide for officiants on thoughtfully blending traditions from two different faiths into one respectful, meaningful ceremony."
-pubDate: 2031-04-08
+pubDate: 2026-07-27T10:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

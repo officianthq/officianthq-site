@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Minnesota?"
 description: "Yes — everything a friend or family member needs to know about Minnesota's requirements for officiating a wedding, including its short waiting period."
-pubDate: 2026-07-19T20:00:00.000Z
+pubDate: 2026-07-19T22:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

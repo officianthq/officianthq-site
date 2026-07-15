@@ -1,7 +1,7 @@
 ---
 title: "Where Does the Officiant Stand During a Wedding Ceremony?"
 description: "A practical guide to officiant positioning during a wedding ceremony, covering standard placement, adjustments for different venues, and common mistakes."
-pubDate: 2028-10-24
+pubDate: 2026-07-22T02:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

@@ -1,7 +1,7 @@
 ---
 title: "What to Eat (and Avoid) Before Officiating a Wedding"
 description: "Practical food and hydration advice for wedding officiants on the day of the ceremony, covering what supports steady energy and a clear voice."
-pubDate: 2028-07-03
+pubDate: 2026-07-21T10:09:09.450Z
 category: nerves-delivery
 product: checklist
 faq:

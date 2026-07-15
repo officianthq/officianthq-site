@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Holiday-Season Wedding"
 description: "A guide for officiants handling weddings held around major holidays, including thematic incorporation and scheduling considerations."
-pubDate: 2035-07-24
+pubDate: 2026-08-05T10:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

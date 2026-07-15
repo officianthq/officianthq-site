@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Ohio?"
 description: "Yes — here's what Ohio requires for a friend or family member to legally officiate a wedding."
-pubDate: 2026-07-17T08:00:00.000Z
+pubDate: 2026-07-17T10:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

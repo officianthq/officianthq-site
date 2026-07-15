@@ -1,7 +1,7 @@
 ---
 title: "How to Handle Stage Fright as a First-Time Officiant"
 description: "Practical, specific techniques for managing nerves and stage fright before and during a wedding ceremony, from breathing exercises to mindset shifts."
-pubDate: 2032-08-24
+pubDate: 2026-07-30T06:09:09.450Z
 category: nerves-delivery
 product: checklist
 faq:

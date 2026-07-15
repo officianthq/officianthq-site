@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Symbolic Ceremony After a Legal Elopement"
 description: "A guide for officiants handling a 'ceremony-only' event for a couple who already legally married elsewhere, common with elopements followed by a larger celebration."
-pubDate: 2034-08-22
+pubDate: 2026-08-03T10:09:09.450Z
 category: ceremony-planning
 product: scripts
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Voice Warm-Up Exercises for Wedding Day"
 description: "Simple vocal warm-up exercises wedding officiants can do before a ceremony to sound clearer, more confident, and less nervous."
-pubDate: 2028-06-05
+pubDate: 2026-07-21T06:09:09.450Z
 category: nerves-delivery
 product: scripts
 faq:

@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Missouri?"
 description: "Yes — a complete guide to Missouri's requirements for a friend or family member officiating a wedding, plus its brief waiting period."
-pubDate: 2026-07-19T08:00:00.000Z
+pubDate: 2026-07-19T10:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

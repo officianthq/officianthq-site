@@ -1,6 +1,52 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
+import { getCollection } from "astro:content";
+
+// Computed once at build time — the whole point of this tab is a snapshot of the
+// site's actual structure, so there's no need to hit any API at runtime.
+const posts = await getCollection("blog");
+const now = new Date();
+const publishedPosts = posts.filter((p) => p.data.pubDate <= now);
+const scheduledPosts = posts.filter((p) => p.data.pubDate > now);
+
+const siloCounts: Record<string, number> = {};
+for (const p of posts) siloCounts[p.data.category] = (siloCounts[p.data.category] || 0) + 1;
+
+const SILO_LABELS: Record<string, string> = {
+  "legal-ordination": "Legal & Ordination",
+  "scripts-wording": "Scripts & Wording",
+  "ceremony-planning": "Ceremony Planning",
+  "nerves-delivery": "Nerves & Delivery",
+};
+
+let totalInternalLinks = 0;
+let totalWords = 0;
+const linkTargets = new Map<string, number>();
+const LINK_RE = /\]\(\/[a-z0-9\-\/]*\)/g;
+for (const p of posts) {
+  const body = p.body || "";
+  const matches = body.match(LINK_RE) || [];
+  totalInternalLinks += matches.length;
+  for (const m of matches) {
+    const target = m.slice(2, -1);
+    linkTargets.set(target, (linkTargets.get(target) || 0) + 1);
+  }
+  totalWords += body.split(/\s+/).filter(Boolean).length;
+}
+const avgWords = posts.length ? Math.round(totalWords / posts.length) : 0;
+const avgLinksPerArticle = posts.length ? (totalInternalLinks / posts.length).toFixed(1) : "0";
+const orphanCount = posts.filter((p) => {
+  const target1 = `/${p.id}`;
+  const target2 = `/blog/${p.id}`;
+  return !linkTargets.has(target1) && !linkTargets.has(target2);
+}).length;
+
+const stateGuideCount = posts.filter((p) => p.id.startsWith("can-a-friend-officiate-a-wedding-in-")).length;
+
+const STATIC_PAGE_COUNT = 8; // home, about, contact, privacy, terms, 3 product pages
+const CATEGORY_INDEX_COUNT = Object.keys(siloCounts).length; // /[category] pages
+const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; // +1 for /blog index
 ---
 <Base title="Admin — Officiant HQ" description="Admin dashboard." noindex={true}>
   <div class="narrow" style="margin:0 auto; max-width:66rem;">
@@ -31,6 +77,7 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
         <button class="admin-tab active" data-tab="analytics">Traffic</button>
         <button class="admin-tab" data-tab="publish">Publish</button>
         <button class="admin-tab" data-tab="comments">Comments</button>
+        <button class="admin-tab" data-tab="stats">Stats</button>
         <button class="admin-tab" data-tab="seo">SEO</button>
         <button class="admin-tab" data-tab="profile">Profile</button>
       </div>
@@ -116,11 +163,19 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
         </div>
 
         <div id="subtab-schedule" style="display:none;">
-          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem;">
-            <p class="muted" style="margin:0;">All articles, most recent publish date first.</p>
-            <button id="refresh-publish-list" class="sans" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.4rem .8rem; cursor:pointer; font-size:.85rem;">↻ Refresh</button>
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:.75rem;">
+            <div class="sans" style="display:flex; gap:.4rem;">
+              <button class="sched-chip active" data-filter="all">All</button>
+              <button class="sched-chip" data-filter="scheduled">Scheduled</button>
+              <button class="sched-chip" data-filter="published">Live</button>
+            </div>
+            <div style="display:flex; align-items:center; gap:.75rem;">
+              <span id="publish-list-summary" class="muted sans" style="font-size:.85rem;"></span>
+              <button id="refresh-publish-list" class="sans" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.4rem .8rem; cursor:pointer; font-size:.85rem;">↻ Refresh</button>
+            </div>
           </div>
           <div id="publish-list-body" class="muted">Loading…</div>
+          <div id="publish-list-pagination" class="sans pagination"></div>
         </div>
       </section>
 
@@ -132,6 +187,75 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
         </div>
         <div id="admin-comments"></div>
         <div id="comments-pagination" class="sans pagination"></div>
+      </section>
+
+      <!-- STATS TAB -->
+      <section id="tab-stats" class="admin-panel" style="display:none;">
+        <p class="muted sans" style="margin-top:0;">Computed from the live build — always matches what's actually on the site.</p>
+
+        <div class="stat-grid">
+          <div class="sstat-tile">
+            <div class="sstat-value">{totalPages}</div>
+            <div class="sstat-label sans">Total pages</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{posts.length}</div>
+            <div class="sstat-label sans">Total articles</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{publishedPosts.length}</div>
+            <div class="sstat-label sans">Live now</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{scheduledPosts.length}</div>
+            <div class="sstat-label sans">Scheduled</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{CATEGORY_INDEX_COUNT}</div>
+            <div class="sstat-label sans">Silos</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{stateGuideCount}</div>
+            <div class="sstat-label sans">State legal guides</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{totalInternalLinks}</div>
+            <div class="sstat-label sans">Internal links</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{avgLinksPerArticle}</div>
+            <div class="sstat-label sans">Avg links / article</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{avgWords.toLocaleString()}</div>
+            <div class="sstat-label sans">Avg words / article</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">{totalWords.toLocaleString()}</div>
+            <div class="sstat-label sans">Total words published</div>
+          </div>
+          <div class="sstat-tile">
+            <div class="sstat-value">3</div>
+            <div class="sstat-label sans">Digital products</div>
+          </div>
+          <div class="sstat-tile" class:list={{ "sstat-warn": orphanCount > 0 }}>
+            <div class="sstat-value">{orphanCount}</div>
+            <div class="sstat-label sans">Articles with no inbound link</div>
+          </div>
+        </div>
+
+        <h3 class="sans" style="margin-top:2rem;">Articles by silo</h3>
+        <div class="silo-bars">
+          {Object.entries(siloCounts).sort((a, b) => b[1] - a[1]).map(([key, count]) => (
+            <div class="silo-bar-row sans">
+              <span class="silo-bar-label">{SILO_LABELS[key] || key}</span>
+              <div class="silo-bar-track">
+                <div class="silo-bar-fill" style={`width:${Math.round((count / posts.length) * 100)}%`} />
+              </div>
+              <span class="silo-bar-count">{count}</span>
+            </div>
+          ))}
+        </div>
       </section>
 
       <!-- SEO TAB -->
@@ -207,6 +331,8 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
 
   .chip { font-family: inherit; border: 1px solid var(--border); background: #fff; padding: .4rem .9rem; border-radius: 999px; cursor: pointer; font-size: .85rem; }
   .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .sched-chip { font-family: inherit; border: 1px solid var(--border); background: #fff; padding: .4rem .9rem; border-radius: 999px; cursor: pointer; font-size: .85rem; }
+  .sched-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
 
   .stat-row { display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
   .stat-tile {
@@ -219,6 +345,21 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
   }
   .stat-num { font-family: "Segoe UI", system-ui, sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
   .stat-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: .8rem; color: var(--ink-soft); margin-top: .1rem; }
+  .stat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: .8rem; }
+  .sstat-tile {
+    background: linear-gradient(135deg, #fff, #fbf7f2);
+    border: 1px solid var(--border); border-radius: 10px; padding: 1rem;
+  }
+  .sstat-value { font-family: "Segoe UI", system-ui, sans-serif; font-size: 1.7rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
+  .sstat-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: .78rem; color: var(--ink-soft); margin-top: .25rem; }
+  .sstat-tile.sstat-warn { background: linear-gradient(135deg, #fff, #fdf0d5); border-color: #f0c987; }
+  .sstat-tile.sstat-warn .sstat-value { color: #92600a; }
+  .silo-bars { display: flex; flex-direction: column; gap: .6rem; }
+  .silo-bar-row { display: grid; grid-template-columns: 11rem 1fr 2.5rem; align-items: center; gap: .75rem; font-size: .85rem; }
+  .silo-bar-label { color: var(--ink-soft); }
+  .silo-bar-track { background: #f1e9df; border-radius: 999px; height: .55rem; overflow: hidden; }
+  .silo-bar-fill { background: var(--accent); height: 100%; border-radius: 999px; }
+  .silo-bar-count { text-align: right; font-weight: 600; }
   .delta { font-size: .72rem; font-weight: 700; padding: .05rem .4rem; border-radius: 999px; margin-left: .3rem; }
   .delta.up { background: #dff3e6; color: #1f7a4d; }
   .delta.down { background: #fbeceb; color: #b3261e; }
@@ -680,20 +821,30 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     }
   });
 
+  let schedFilter = "all";
+  let schedPage = 1;
+
   async function loadPublishList() {
     const listBody = document.getElementById("publish-list-body")!;
+    const pagination = document.getElementById("publish-list-pagination")!;
+    const summary = document.getElementById("publish-list-summary")!;
     if (!supabase) return;
     const { data: sessionData } = await supabase.auth.getSession();
     const token = sessionData.session?.access_token;
     if (!token) return;
     listBody.innerHTML = `<p class="muted">Loading…</p>`;
+    pagination.innerHTML = "";
     try {
-      const res = await fetch("/api/publish", { headers: { Authorization: `Bearer ${token}` } });
+      const res = await fetch(`/api/publish?filter=${schedFilter}&page=${schedPage}`, {
+        headers: { Authorization: `Bearer ${token}` },
+      });
       const json = await res.json();
       if (!res.ok) throw new Error(json.error || "Failed to load");
       const items = json.items || [];
+      schedPage = json.page || 1;
+      summary.textContent = `${json.total ?? items.length} article${(json.total ?? items.length) === 1 ? "" : "s"}`;
       if (!items.length) {
-        listBody.innerHTML = `<p class="muted">No articles found yet.</p>`;
+        listBody.innerHTML = `<p class="muted">No articles found.</p>`;
         return;
       }
       listBody.innerHTML = items
@@ -709,11 +860,35 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
           </div>`;
         })
         .join("");
+
+      const totalPages = json.totalPages || 1;
+      if (totalPages > 1) {
+        pagination.innerHTML = `
+          <button id="sched-prev" ${schedPage <= 1 ? "disabled" : ""}>&larr; Prev</button>
+          <span class="page-info">Page ${schedPage} of ${totalPages}</span>
+          <button id="sched-next" ${schedPage >= totalPages ? "disabled" : ""}>Next &rarr;</button>
+        `;
+        document.getElementById("sched-prev")?.addEventListener("click", () => {
+          if (schedPage > 1) { schedPage--; loadPublishList(); }
+        });
+        document.getElementById("sched-next")?.addEventListener("click", () => {
+          if (schedPage < totalPages) { schedPage++; loadPublishList(); }
+        });
+      }
     } catch (err: any) {
       listBody.innerHTML = `<p class="muted">${esc(err.message)}</p>`;
     }
   }
   document.getElementById("refresh-publish-list")?.addEventListener("click", loadPublishList);
+  document.querySelectorAll(".sched-chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      document.querySelectorAll(".sched-chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      schedFilter = (chip as HTMLElement).dataset.filter || "all";
+      schedPage = 1;
+      loadPublishList();
+    });
+  });
 
   // --- Profile ---
   async function loadProfile() {

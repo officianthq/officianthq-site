@@ -1,7 +1,7 @@
 ---
 title: "How Long Does It Take to Become Ordained Online?"
 description: "A clear answer for first-time officiants: how quickly online ordination happens, which organizations to use, and what to do after you're ordained."
-pubDate: 2032-06-01
+pubDate: 2026-07-29T18:09:09.450Z
 category: legal-ordination
 product: checklist
 faq:

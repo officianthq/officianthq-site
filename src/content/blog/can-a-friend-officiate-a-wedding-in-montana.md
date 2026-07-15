@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Montana?"
 description: "Yes — a complete guide to Montana's requirements for a friend or family member officiating a wedding, including its self-solemnization option."
-pubDate: 2031-06-03
+pubDate: 2026-07-27T18:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

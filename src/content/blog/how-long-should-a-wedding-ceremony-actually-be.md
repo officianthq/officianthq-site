@@ -1,7 +1,7 @@
 ---
 title: "How Long Should a Wedding Ceremony Actually Be?"
 description: "A practical guide to ceremony length by type, with pacing tips for officiants to avoid rushing or dragging out the moment."
-pubDate: 2033-10-18
+pubDate: 2026-08-01T14:09:09.450Z
 category: ceremony-planning
 product: checklist
 faq:

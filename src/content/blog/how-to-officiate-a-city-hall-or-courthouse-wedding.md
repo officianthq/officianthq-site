@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a City Hall or Courthouse-Style Wedding"
 description: "A guide for officiants handling a small, simple courthouse-style ceremony — what to expect, how to structure it, and typical timing."
-pubDate: 2033-05-31
+pubDate: 2026-07-31T18:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

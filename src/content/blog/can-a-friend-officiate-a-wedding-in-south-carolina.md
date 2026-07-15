@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in South Carolina?"
 description: "Yes — a complete guide to South Carolina's requirements for a friend or family member officiating a wedding, including its 1-day waiting period."
-pubDate: 2026-07-20T00:00:00.000Z
+pubDate: 2026-07-20T02:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

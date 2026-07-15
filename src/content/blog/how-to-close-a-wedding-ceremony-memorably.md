@@ -1,7 +1,7 @@
 ---
 title: "How to Close a Wedding Ceremony Memorably"
 description: "A practical guide for officiants on writing a closing that lands well, from the final pronouncement to the walk back up the aisle."
-pubDate: 2029-09-25
+pubDate: 2026-07-24T02:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

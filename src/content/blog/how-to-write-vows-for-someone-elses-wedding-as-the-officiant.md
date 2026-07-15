@@ -1,7 +1,7 @@
 ---
 title: "Can the Officiant Help Write the Couple's Vows?"
 description: "A guide for wedding officiants on how (and how much) to help a couple who's struggling to write their own vows, without writing them entirely yourself."
-pubDate: 2029-12-18
+pubDate: 2026-07-24T14:09:09.450Z
 category: scripts-wording
 product: scripts
 faq:

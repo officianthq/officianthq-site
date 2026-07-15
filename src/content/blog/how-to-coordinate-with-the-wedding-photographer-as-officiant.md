@@ -1,7 +1,7 @@
 ---
 title: "How to Coordinate With the Wedding Photographer as the Officiant"
 description: "Practical tips for wedding officiants on working smoothly with the photographer, including positioning, timing cues, and avoiding common conflicts."
-pubDate: 2028-09-26
+pubDate: 2026-07-21T22:09:09.450Z
 category: ceremony-planning
 product: checklist
 faq:

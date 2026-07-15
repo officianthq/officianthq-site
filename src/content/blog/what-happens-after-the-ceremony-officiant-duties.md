@@ -1,7 +1,7 @@
 ---
 title: "What Happens After the Ceremony: The Officiant's Remaining Duties"
 description: "A guide for officiants on what still needs to happen after the vows and kiss — signing the license, returning it, and wrapping up properly."
-pubDate: 2033-11-15
+pubDate: 2026-08-01T18:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Personalized Welcome for a Wedding Ceremony"
 description: "A step-by-step guide for officiants on writing a warm, personal welcome that opens the ceremony well and sets the tone for everything that follows."
-pubDate: 2029-08-28
+pubDate: 2026-07-23T22:09:09.450Z
 category: scripts-wording
 product: scripts
 faq:

@@ -1,7 +1,7 @@
 ---
 title: "What to Wear as a Wedding Officiant"
 description: "A practical guide to choosing officiant attire — how formal to go, what colors to avoid, and how to match the couple's dress code without outshining them."
-pubDate: 2030-05-07
+pubDate: 2026-07-25T10:09:09.450Z
 category: ceremony-planning
 product: checklist
 faq:

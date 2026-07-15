@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Virginia?"
 description: "Yes — a complete breakdown of Virginia's requirements for a friend or family member officiating a wedding, plus tips specific to the state's marriage license process."
-pubDate: 2026-07-18T08:00:00.000Z
+pubDate: 2026-07-18T10:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

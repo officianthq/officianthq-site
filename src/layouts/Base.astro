@@ -1,15 +1,18 @@
 ---
 import { SITE_URL, SITE_NAME, CATEGORIES } from "../config";
 import Analytics from "../components/Analytics.astro";
+import { getImage } from "../lib/images";
 interface Props {
   title: string;
   description: string;
   jsonLd?: object[];
   ogType?: string;
   noindex?: boolean;
+  ogImage?: string;
 }
-const { title, description, jsonLd = [], ogType = "website", noindex = false } = Astro.props;
+const { title, description, jsonLd = [], ogType = "website", noindex = false, ogImage } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ""), SITE_URL).href;
+const resolvedOgImage = ogImage || getImage("home")?.url;
 ---
 <html lang="en">
   <head>
@@ -25,7 +28,11 @@ const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ""), SITE_URL).h
     <meta property="og:type" content={ogType} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE_NAME} />
+    {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     {jsonLd.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />

@@ -1,7 +1,7 @@
 ---
 title: "Should You Memorize Your Wedding Ceremony Script?"
 description: "A practical guide for officiants on whether to memorize their script, read from notes, or use a hybrid approach — with pros and cons of each."
-pubDate: 2032-07-27
+pubDate: 2026-07-30T02:09:09.450Z
 category: nerves-delivery
 product: checklist
 faq:

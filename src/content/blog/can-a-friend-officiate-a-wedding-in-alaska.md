@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Alaska?"
 description: "Yes — a complete guide to Alaska's requirements for a friend or family member officiating a wedding, including its 3-day waiting period."
-pubDate: 2031-01-14
+pubDate: 2026-07-26T22:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

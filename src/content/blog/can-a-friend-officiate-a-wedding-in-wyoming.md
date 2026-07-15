@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Wyoming?"
 description: "Yes — a complete guide to Wyoming's requirements for a friend or family member officiating a wedding, including its no-waiting-period process."
-pubDate: 2031-08-26
+pubDate: 2026-07-28T06:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

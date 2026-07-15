@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate an Elopement Ceremony"
 description: "A practical guide for officiants on planning and delivering an intimate elopement ceremony, from tone and script length to logistics with just a couple and witnesses."
-pubDate: 2030-11-19
+pubDate: 2026-07-26T14:09:09.450Z
 category: ceremony-planning
 product: scripts
 faq:

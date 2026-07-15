@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Washington State?"
 description: "Yes — here's what Washington State requires for a friend or family member to legally officiate a wedding, including its short waiting period and county-specific filing rules."
-pubDate: 2026-07-18T12:00:00.000Z
+pubDate: 2026-07-18T14:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

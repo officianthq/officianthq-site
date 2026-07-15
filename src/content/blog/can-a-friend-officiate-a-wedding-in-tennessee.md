@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Tennessee?"
 description: "Yes — what a friend or family member needs to know about Tennessee's requirements for officiating a wedding, including its short license validity window."
-pubDate: 2026-07-19T04:00:00.000Z
+pubDate: 2026-07-19T06:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

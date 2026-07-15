@@ -1,7 +1,7 @@
 ---
 title: "Teleprompter vs. Printed Script: What's Better for Wedding Officiants?"
 description: "A practical comparison of using a teleprompter app versus a printed script when officiating a wedding, including pros, cons, and which one fits different situations."
-pubDate: 2026-07-20T04:00:00.000Z
+pubDate: 2026-07-20T06:09:09.450Z
 category: nerves-delivery
 product: scripts
 faq:

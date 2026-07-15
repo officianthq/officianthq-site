@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in New York?"
 description: "Yes — here's what New York State requires for a friend or family member to legally officiate a wedding."
-pubDate: 2026-07-15T16:00:00.000Z
+pubDate: 2026-07-15T18:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

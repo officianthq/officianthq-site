@@ -1,7 +1,7 @@
 ---
 title: "How Many Witnesses Do You Need for a Wedding?"
 description: "A clear guide to witness requirements for signing a marriage license, including which states require them and who can serve as one."
-pubDate: 2034-01-10
+pubDate: 2026-08-02T02:09:09.450Z
 category: legal-ordination
 product: checklist
 faq:

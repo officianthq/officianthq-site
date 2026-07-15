@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Wedding Ceremony Speech as an Officiant"
 description: "A step-by-step framework for writing a wedding officiant speech from scratch, with structure and example phrasing."
-pubDate: 2026-07-15T20:00:00.000Z
+pubDate: 2026-07-15T22:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

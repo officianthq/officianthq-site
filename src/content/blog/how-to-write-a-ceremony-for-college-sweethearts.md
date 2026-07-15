@@ -1,7 +1,7 @@
 ---
 title: "Writing Ceremony Remarks for College Sweethearts"
 description: "A guide for officiants writing remarks for a couple who met in college, with prompts for finding fresh, specific material beyond the basic 'met in college' story."
-pubDate: 2035-05-01
+pubDate: 2026-08-04T22:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

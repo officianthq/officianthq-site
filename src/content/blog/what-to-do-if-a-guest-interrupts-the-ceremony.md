@@ -1,7 +1,7 @@
 ---
 title: "What to Do If a Guest Interrupts the Ceremony"
 description: "A calm, practical guide for wedding officiants on handling unexpected guest interruptions, from crying babies to phone calls to actual objections."
-pubDate: 2029-02-13
+pubDate: 2026-07-22T18:09:09.450Z
 category: nerves-delivery
 product: checklist
 faq:

@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Military Wedding"
 description: "Guidance for officiants on military wedding traditions, timing constraints, and etiquette, including the saber arch and rank considerations."
-pubDate: 2031-11-18
+pubDate: 2026-07-28T14:09:09.450Z
 category: ceremony-planning
 product: scripts
 ---

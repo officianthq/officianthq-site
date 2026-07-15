@@ -1,7 +1,7 @@
 ---
 title: "The Officiant's Final Checklist for the Week of the Wedding"
 description: "A complete week-of checklist for wedding officiants covering final script review, logistics confirmation, and last-minute preparation."
-pubDate: 2035-08-21
+pubDate: 2026-08-05T14:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

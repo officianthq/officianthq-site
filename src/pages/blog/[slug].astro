@@ -57,7 +57,7 @@ if (post.data.faq?.length) {
   });
 }
 ---
-<Base title={`${post.data.title} — ${SITE_NAME}`} description={post.data.description} jsonLd={jsonLd} ogType="article">
+<Base title={`${post.data.title} — ${SITE_NAME}`} description={post.data.description} jsonLd={jsonLd} ogType="article" ogImage={heroImage?.url}>
   <div class="narrow" style="margin:0 auto;">
     <div class="breadcrumbs">
       <a href="/">Home</a> › <a href={`/${post.data.category}`}>{catName}</a>

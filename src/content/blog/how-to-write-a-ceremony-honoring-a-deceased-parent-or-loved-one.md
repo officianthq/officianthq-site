@@ -1,7 +1,7 @@
 ---
 title: "How to Honor a Deceased Loved One During a Wedding Ceremony"
 description: "A sensitive guide for officiants on incorporating a meaningful acknowledgment of a deceased parent or family member into a wedding ceremony."
-pubDate: 2034-11-14
+pubDate: 2026-08-03T22:09:09.450Z
 category: scripts-wording
 product: scripts
 ---

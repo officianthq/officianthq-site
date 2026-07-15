@@ -2,6 +2,7 @@ export const prerender = false;
 
 import type { APIRoute } from "astro";
 import { createClient } from "@supabase/supabase-js";
+import { getCollection } from "astro:content";
 
 const GITHUB_OWNER = "officianthq";
 const GITHUB_REPO = "officianthq-site";
@@ -54,52 +55,46 @@ function parseFrontmatter(content: string) {
   };
 }
 
-export const GET: APIRoute = async ({ request }) => {
+const PAGE_SIZE = 20;
+
+export const GET: APIRoute = async ({ request, url }) => {
   const ok = await verifyAdmin(request);
   if (!ok) return new Response(JSON.stringify({ error: "Not authenticated" }), { status: 401 });
 
-  const githubToken = import.meta.env.GITHUB_TOKEN;
-  if (!githubToken) {
-    return new Response(JSON.stringify({ error: "GITHUB_TOKEN is not configured" }), { status: 500 });
-  }
-
   try {
-    const listUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/src/content/blog`;
-    const listRes = await fetch(listUrl, {
-      headers: { Authorization: `Bearer ${githubToken}`, Accept: "application/vnd.github+json" },
-    });
-    if (!listRes.ok) throw new Error(`GitHub list failed: ${listRes.status}`);
-    const files: any[] = await listRes.json();
-    const mdFiles = files.filter((f) => f.name.endsWith(".md"));
-
-    // Sort by filename mtime isn't available from this endpoint cheaply; instead read
-    // frontmatter for the most recently added files (GitHub returns them in tree order,
-    // so we just take a reasonable sample and sort by pubDate client-side).
-    const sample = mdFiles.slice(-40);
-    const results = await Promise.all(
-      sample.map(async (f) => {
-        try {
-          const fileRes = await fetch(f.url, {
-            headers: { Authorization: `Bearer ${githubToken}`, Accept: "application/vnd.github+json" },
-          });
-          const fileJson = await fileRes.json();
-          const content = Buffer.from(fileJson.content, "base64").toString("utf-8");
-          const fm = parseFrontmatter(content);
-          return { slug: f.name.replace(/\.md$/, ""), ...fm };
-        } catch {
-          return null;
-        }
-      })
-    );
+    // Read straight from the local content collection — every article, every field,
+    // no GitHub API rate limits and no arbitrary sampling. This route runs server-side
+    // in the deployed function, so the collection is always the exact set of files that
+    // shipped with the current deploy.
+    const posts = await getCollection("blog");
     const now = new Date();
-    const items = results
-      .filter(Boolean)
-      .filter((r: any) => r.pubDate)
-      .sort((a: any, b: any) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime())
-      .slice(0, 15)
-      .map((r: any) => ({ ...r, scheduled: new Date(r.pubDate) > now }));
 
-    return new Response(JSON.stringify({ items }), { status: 200 });
+    const filterParam = (url.searchParams.get("filter") || "all").toLowerCase();
+    const page = Math.max(1, parseInt(url.searchParams.get("page") || "1", 10) || 1);
+
+    let all = posts
+      .map((p) => ({
+        slug: p.id,
+        title: p.data.title,
+        pubDate: p.data.pubDate.toISOString(),
+        category: p.data.category,
+        scheduled: p.data.pubDate > now,
+      }))
+      .sort((a, b) => new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime());
+
+    if (filterParam === "scheduled") all = all.filter((p) => p.scheduled);
+    if (filterParam === "published") all = all.filter((p) => !p.scheduled);
+
+    const total = all.length;
+    const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    const safePage = Math.min(page, totalPages);
+    const start = (safePage - 1) * PAGE_SIZE;
+    const items = all.slice(start, start + PAGE_SIZE);
+
+    return new Response(
+      JSON.stringify({ items, total, page: safePage, totalPages, pageSize: PAGE_SIZE }),
+      { status: 200 }
+    );
   } catch (err: any) {
     return new Response(JSON.stringify({ error: err.message || "Unknown error" }), { status: 500 });
   }

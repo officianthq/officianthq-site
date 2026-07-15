@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in South Dakota?"
 description: "Yes — a complete guide to South Dakota's requirements for a friend or family member officiating a wedding, including its waiting period rules."
-pubDate: 2030-09-24
+pubDate: 2026-07-26T06:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

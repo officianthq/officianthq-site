@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Micro Wedding"
 description: "A guide for officiants on adapting ceremony pacing, tone, and structure for micro weddings with small, intimate guest lists."
-pubDate: 2031-07-29
+pubDate: 2026-07-28T02:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

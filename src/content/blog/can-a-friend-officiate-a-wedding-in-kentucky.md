@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Kentucky?"
 description: "Yes — a complete guide to Kentucky's requirements for a friend or family member officiating a wedding, including its short license validity window."
-pubDate: 2026-07-20T16:00:00.000Z
+pubDate: 2026-07-20T18:09:09.450Z
 category: legal-ordination
 product: checklist
 ---

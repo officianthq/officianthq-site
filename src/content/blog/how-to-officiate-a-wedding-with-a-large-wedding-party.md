@@ -1,7 +1,7 @@
 ---
 title: "How to Manage a Ceremony With a Large Wedding Party"
 description: "Practical tips for officiants coordinating a ceremony with a large bridal party, from processional logistics to keeping everyone organized."
-pubDate: 2035-03-06
+pubDate: 2026-08-04T14:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---

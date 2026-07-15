@@ -28,4 +28,29 @@
   }
 
   track();
+
+  // Outbound click tracking on every Gumroad buy button, site-wide. Recorded as a
+  // synthetic pageview (path "/out/<product-slug>") so it shows up in the existing
+  // Top pages list with zero changes needed to the admin dashboard — it's just
+  // another path, and now "which article actually drives a Gumroad click" is visible.
+  function productSlugFromHref(href: string) {
+    if (href.includes("/l/hafmam")) return "scripts";
+    if (href.includes("/l/lcmprp")) return "checklist";
+    if (href.includes("/l/uhhsg")) return "bundle";
+    return "unknown";
+  }
+
+  document.addEventListener("click", (e) => {
+    const link = (e.target as HTMLElement)?.closest?.("a[href*='gumroad.com']") as HTMLAnchorElement | null;
+    if (!link || !supabase) return;
+    e.preventDefault();
+    const slug = productSlugFromHref(link.href);
+    const go = () => window.location.assign(link.href);
+    const timeout = setTimeout(go, 400); // never block the purchase on analytics
+    supabase
+      .from("pageviews")
+      .insert({ path: `/out/${slug}`, referrer: window.location.pathname, utm_source: getUtmSource() })
+      .then(() => { clearTimeout(timeout); go(); })
+      .catch(() => { clearTimeout(timeout); go(); });
+  });
 </script>

@@ -1,7 +1,7 @@
 ---
 title: "How to Navigate Family Conflict as the Wedding Officiant"
 description: "Guidance for officiants who find themselves caught between family tensions during wedding planning, with boundaries and diplomatic approaches."
-pubDate: 2034-09-19
+pubDate: 2026-08-03T14:09:09.450Z
 category: ceremony-planning
 product: checklist
 ---
