@@ -1,7 +1,7 @@
 ---
 title: "How to Write the Couple's Love Story Into Their Ceremony"
 description: "A step-by-step method for turning a couple's real relationship history into the emotional centerpiece of their wedding ceremony, with examples."
-pubDate: 2027-03-08
+pubDate: 2026-07-18T16:00:00.000Z
 category: scripts-wording
 product: scripts
 faq:

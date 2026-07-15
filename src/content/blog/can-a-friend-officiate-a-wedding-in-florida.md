@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Florida?"
 description: "Yes — here's what Florida requires for a friend or family member to legally officiate a wedding."
-pubDate: 2026-07-20
+pubDate: 2026-07-15T12:00:00.000Z
 category: legal-ordination
 product: checklist
 ---

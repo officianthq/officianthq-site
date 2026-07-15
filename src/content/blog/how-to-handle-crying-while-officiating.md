@@ -1,7 +1,7 @@
 ---
 title: "How to Handle Crying While Officiating a Wedding (Yours or Theirs)"
 description: "Practical advice for wedding officiants on managing emotional moments during a ceremony — both the couple's tears and your own — without losing composure or momentum."
-pubDate: 2027-07-26
+pubDate: 2026-07-19T12:00:00.000Z
 category: nerves-delivery
 product: scripts
 faq:

@@ -3,7 +3,7 @@ import Base from "../../layouts/Base.astro";
 import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
 ---
 <Base title="Admin — Officiant HQ" description="Admin dashboard." noindex={true}>
-  <div class="narrow" style="margin:0 auto; max-width:64rem;">
+  <div class="narrow" style="margin:0 auto; max-width:66rem;">
     <h1>Admin</h1>
 
     <div id="login-box" class="card" style="max-width:24rem;">
@@ -15,8 +15,15 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     </div>
 
     <div id="dashboard" style="display:none;">
-      <div class="sans" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
-        <span class="muted">Signed in</span>
+      <div class="sans admin-header">
+        <div class="admin-whoami">
+          <img id="whoami-avatar" class="whoami-avatar" src="" alt="" style="display:none;" />
+          <div id="whoami-avatar-fallback" class="whoami-avatar whoami-avatar-fallback">?</div>
+          <div>
+            <div id="whoami-email" style="font-weight:600;">Signed in</div>
+            <div class="muted" style="font-size:.8rem;">Officiant HQ Admin</div>
+          </div>
+        </div>
         <button id="a-logout" class="btn" style="background:var(--ink);">Sign out</button>
       </div>
 
@@ -25,27 +32,43 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
         <button class="admin-tab" data-tab="publish">Publish</button>
         <button class="admin-tab" data-tab="comments">Comments</button>
         <button class="admin-tab" data-tab="seo">SEO</button>
+        <button class="admin-tab" data-tab="profile">Profile</button>
       </div>
 
       <!-- ANALYTICS TAB -->
       <section id="tab-analytics" class="admin-panel">
-        <div class="sans" style="display:flex; gap:.5rem; margin-bottom:1rem; flex-wrap:wrap;">
-          <button class="chip active" data-range="daily">Daily (30d)</button>
-          <button class="chip" data-range="weekly">Weekly (12mo)</button>
-          <button class="chip" data-range="monthly">Monthly (12mo)</button>
+        <div class="sans" style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:.75rem;">
+          <div style="display:flex; gap:.5rem; flex-wrap:wrap;">
+            <button class="chip active" data-range="daily">Daily (30d)</button>
+            <button class="chip" data-range="weekly">Weekly (12mo)</button>
+            <button class="chip" data-range="monthly">Monthly (12mo)</button>
+          </div>
+          <span id="analytics-updated" class="muted" style="font-size:.8rem;"></span>
         </div>
         <div class="stat-row">
-          <div class="stat-tile"><div class="stat-num" id="stat-total">–</div><div class="stat-label">Total pageviews</div></div>
-          <div class="stat-tile"><div class="stat-num" id="stat-7d">–</div><div class="stat-label">Last 7 days</div></div>
-          <div class="stat-tile"><div class="stat-num" id="stat-today">–</div><div class="stat-label">Today</div></div>
+          <div class="stat-tile">
+            <div class="stat-icon">◆</div>
+            <div><div class="stat-num" id="stat-total">–</div><div class="stat-label">Total pageviews</div></div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-icon">▲</div>
+            <div><div class="stat-num" id="stat-7d">–</div><div class="stat-label">Last 7 days <span id="stat-7d-delta" class="delta"></span></div></div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-icon">●</div>
+            <div><div class="stat-num" id="stat-today">–</div><div class="stat-label">Today</div></div>
+          </div>
         </div>
-        <div id="chart" class="chart"></div>
+        <div class="chart-card">
+          <div id="chart" class="chart"></div>
+          <div class="chart-baseline"></div>
+        </div>
         <div class="grid cols2" style="margin-top:1.5rem;">
-          <div>
+          <div class="panel-box">
             <h3 class="sans">Top pages</h3>
             <div id="top-pages"></div>
           </div>
-          <div>
+          <div class="panel-box">
             <h3 class="sans">Top referrers</h3>
             <div id="top-referrers"></div>
           </div>
@@ -55,39 +78,47 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
 
       <!-- PUBLISH TAB -->
       <section id="tab-publish" class="admin-panel" style="display:none;">
-        <p class="muted">Write a new article and schedule it — this commits straight to the site's content repo and triggers a deploy. No other tools needed.</p>
-        <form id="publish-form" class="sans">
-          <label class="sans">Title<input type="text" id="p-title" required /></label>
-          <label class="sans">Slug (URL, auto-filled)<input type="text" id="p-slug" required /></label>
-          <label class="sans">Meta description<textarea id="p-description" rows="2" required></textarea></label>
-          <div class="form-row-2">
-            <label class="sans">Category
-              <select id="p-category">
-                <option value="scripts-wording">Scripts & Wording</option>
-                <option value="legal-ordination">Legal & Ordination</option>
-                <option value="ceremony-planning">Ceremony Planning</option>
-                <option value="nerves-delivery">Nerves & Delivery</option>
-              </select>
-            </label>
-            <label class="sans">Product CTA
-              <select id="p-product">
-                <option value="scripts">Ceremony Scripts</option>
-                <option value="checklist">Checklist Kit</option>
-                <option value="bundle">Complete Bundle</option>
-              </select>
-            </label>
+        <div class="sans admin-subtabs">
+          <button class="admin-subtab active" data-subtab="write">✎ Write Article</button>
+          <button class="admin-subtab" data-subtab="schedule">📅 Schedule</button>
+        </div>
+
+        <div id="subtab-write">
+          <p class="muted">Write a new article and schedule it — this commits straight to the site's content repo and triggers a deploy. No other tools needed.</p>
+          <form id="publish-form" class="sans">
+            <label class="sans">Title<input type="text" id="p-title" required /></label>
+            <label class="sans">Slug (URL, auto-filled)<input type="text" id="p-slug" required /></label>
+            <label class="sans">Meta description<textarea id="p-description" rows="2" required></textarea></label>
+            <div class="form-row-2">
+              <label class="sans">Category
+                <select id="p-category">
+                  <option value="scripts-wording">Scripts & Wording</option>
+                  <option value="legal-ordination">Legal & Ordination</option>
+                  <option value="ceremony-planning">Ceremony Planning</option>
+                  <option value="nerves-delivery">Nerves & Delivery</option>
+                </select>
+              </label>
+              <label class="sans">Product CTA
+                <select id="p-product">
+                  <option value="scripts">Ceremony Scripts</option>
+                  <option value="checklist">Checklist Kit</option>
+                  <option value="bundle">Complete Bundle</option>
+                </select>
+              </label>
+            </div>
+            <label class="sans">Publish date<input type="datetime-local" id="p-date" required /></label>
+            <label class="sans">Body (Markdown)<textarea id="p-body" rows="14" required placeholder="## Heading&#10;&#10;Write the article body in Markdown..."></textarea></label>
+            <button type="submit" class="btn">Publish / Schedule</button>
+            <span id="p-status" class="muted"></span>
+          </form>
+        </div>
+
+        <div id="subtab-schedule" style="display:none;">
+          <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem;">
+            <p class="muted" style="margin:0;">All articles, most recent publish date first.</p>
+            <button id="refresh-publish-list" class="sans" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.4rem .8rem; cursor:pointer; font-size:.85rem;">↻ Refresh</button>
           </div>
-          <label class="sans">Publish date<input type="datetime-local" id="p-date" required /></label>
-          <label class="sans">Body (Markdown)<textarea id="p-body" rows="14" required placeholder="## Heading&#10;&#10;Write the article body in Markdown..."></textarea></label>
-          <button type="submit" class="btn">Publish / Schedule</button>
-          <span id="p-status" class="muted"></span>
-        </form>
-        <div id="publish-list" style="margin-top:2rem;">
-          <div style="display:flex; align-items:center; justify-content:space-between;">
-            <h3 class="sans" style="margin-bottom:0;">Recently published / scheduled</h3>
-            <button id="refresh-publish-list" class="sans" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.3rem .7rem; cursor:pointer; font-size:.85rem;">↻ Refresh</button>
-          </div>
-          <div id="publish-list-body" class="muted" style="margin-top:.75rem;">Loading…</div>
+          <div id="publish-list-body" class="muted">Loading…</div>
         </div>
       </section>
 
@@ -116,31 +147,92 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
           <li>✅ Canonical URLs on every page</li>
           <li>✅ Article / Product / FAQ / Breadcrumb structured data</li>
           <li>✅ OpenGraph + Twitter card meta tags</li>
-          <li>✅ Hero images with descriptive alt text on every article</li>
+          <li>✅ Hero images with descriptive alt text on every article (all verified unique)</li>
           <li>⬜ Submit sitemap to Google Search Console (manual, one-time)</li>
         </ul>
+      </section>
+
+      <!-- PROFILE TAB -->
+      <section id="tab-profile" class="admin-panel" style="display:none;">
+        <div class="profile-card">
+          <div class="profile-avatar-row">
+            <img id="profile-avatar-preview" class="profile-avatar" src="" alt="" style="display:none;" />
+            <div id="profile-avatar-fallback" class="profile-avatar profile-avatar-fallback">?</div>
+            <div style="flex:1;">
+              <label class="sans" style="font-weight:600; font-size:.9rem;">Avatar image URL
+                <input type="url" id="pr-avatar" placeholder="https://…" class="sans" />
+              </label>
+              <button id="pr-save-avatar" class="sans" style="margin-top:.5rem; background:none; border:1px solid var(--border); border-radius:6px; padding:.4rem .8rem; cursor:pointer; font-size:.85rem;">Save avatar</button>
+            </div>
+          </div>
+
+          <hr class="profile-divider" />
+
+          <label class="sans" style="font-weight:600; font-size:.9rem; display:block; margin-bottom:.5rem;">Email
+            <input type="email" id="pr-email" class="sans" />
+          </label>
+          <button id="pr-save-email" class="btn" style="margin-bottom:1.5rem;">Update email</button>
+
+          <hr class="profile-divider" />
+
+          <label class="sans" style="font-weight:600; font-size:.9rem; display:block; margin-bottom:.5rem;">New password
+            <input type="password" id="pr-password" placeholder="Leave blank to keep current password" class="sans" />
+          </label>
+          <button id="pr-save-password" class="btn">Update password</button>
+          <p id="pr-status" class="muted" style="margin-top:.75rem;"></p>
+        </div>
       </section>
     </div>
   </div>
 </Base>
 
 <style is:global>
+  .admin-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; }
+  .admin-whoami { display: flex; align-items: center; gap: .7rem; }
+  .whoami-avatar { width: 2.6rem; height: 2.6rem; border-radius: 50%; object-fit: cover; }
+  .whoami-avatar-fallback { background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; }
+
   .admin-tabs { display: flex; gap: .5rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; flex-wrap: wrap; }
   .admin-tab { background: none; border: none; padding: .7rem 1rem; cursor: pointer; font-weight: 600; color: var(--ink-soft); border-bottom: 3px solid transparent; }
   .admin-tab.active { color: var(--accent-dark); border-bottom-color: var(--accent); }
+
+  .admin-subtabs { display: flex; gap: .5rem; margin-bottom: 1.5rem; }
+  .admin-subtab {
+    font-family: inherit; border: 1px solid var(--border); background: #fff; color: var(--ink-soft);
+    padding: .5rem 1rem; border-radius: 999px; cursor: pointer; font-size: .88rem; font-weight: 600;
+  }
+  .admin-subtab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
   .chip { font-family: inherit; border: 1px solid var(--border); background: #fff; padding: .4rem .9rem; border-radius: 999px; cursor: pointer; font-size: .85rem; }
   .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
   .stat-row { display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
-  .stat-tile { flex: 1; min-width: 8rem; background: var(--bg-alt); border-radius: 12px; padding: 1rem 1.25rem; }
-  .stat-num { font-family: "Segoe UI", system-ui, sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--accent-dark); }
-  .stat-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: .82rem; color: var(--ink-soft); }
-  .chart { display: flex; align-items: flex-end; gap: 3px; height: 180px; padding: 1rem; background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; }
-  .chart-bar-wrap { display: flex; flex-direction: column; align-items: center; flex: none; width: 22px; height: 100%; justify-content: flex-end; position: relative; }
-  .chart-bar { width: 100%; background: linear-gradient(180deg, var(--accent), var(--accent-dark)); border-radius: 3px 3px 0 0; min-height: 2px; }
+  .stat-tile {
+    flex: 1; min-width: 10rem; background: linear-gradient(135deg, #fff, var(--bg-alt)); border: 1px solid var(--border);
+    border-radius: 14px; padding: 1.1rem 1.3rem; display: flex; align-items: center; gap: .9rem;
+  }
+  .stat-icon {
+    flex: none; width: 2.6rem; height: 2.6rem; border-radius: 10px; background: var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+  }
+  .stat-num { font-family: "Segoe UI", system-ui, sans-serif; font-size: 1.9rem; font-weight: 700; color: var(--ink); line-height: 1.1; }
+  .stat-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: .8rem; color: var(--ink-soft); margin-top: .1rem; }
+  .delta { font-size: .72rem; font-weight: 700; padding: .05rem .4rem; border-radius: 999px; margin-left: .3rem; }
+  .delta.up { background: #dff3e6; color: #1f7a4d; }
+  .delta.down { background: #fbeceb; color: #b3261e; }
+
+  .chart-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.2rem; }
+  .chart { display: flex; align-items: flex-end; gap: 4px; height: 190px; overflow-x: auto; position: relative; }
+  .chart-bar-wrap { display: flex; flex-direction: column; align-items: center; flex: none; width: 24px; height: 100%; justify-content: flex-end; position: relative; }
+  .chart-bar { width: 100%; background: linear-gradient(180deg, var(--accent), var(--accent-dark)); border-radius: 4px 4px 0 0; min-height: 2px; transition: background .15s; }
   .chart-bar-wrap:hover .chart-bar { background: var(--gold); }
-  .chart-tooltip { display: none; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: .7rem; padding: .2rem .4rem; border-radius: 4px; white-space: nowrap; margin-bottom: 4px; font-family: "Segoe UI", system-ui, sans-serif; }
+  .chart-tooltip { display: none; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: .7rem; padding: .25rem .5rem; border-radius: 4px; white-space: nowrap; margin-bottom: 6px; font-family: "Segoe UI", system-ui, sans-serif; z-index: 2; }
   .chart-bar-wrap:hover .chart-tooltip { display: block; }
-  .top-row { display: flex; justify-content: space-between; font-size: .9rem; padding: .4rem 0; border-bottom: 1px solid var(--border); font-family: "Segoe UI", system-ui, sans-serif; }
+  .chart-baseline { height: 1px; background: var(--border); margin-top: 2px; }
+
+  .panel-box { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 1.1rem 1.3rem; }
+  .top-row { display: flex; justify-content: space-between; font-size: .88rem; padding: .45rem 0; border-bottom: 1px solid var(--border); font-family: "Segoe UI", system-ui, sans-serif; }
+  .top-row:last-child { border-bottom: none; }
 
   #publish-form label { display: block; margin-bottom: .9rem; font-weight: 600; font-size: .9rem; }
   #publish-form input, #publish-form textarea, #publish-form select {
@@ -180,6 +272,16 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
   .schedule-status { font-size: .75rem; font-weight: 700; padding: .15rem .55rem; border-radius: 999px; white-space: nowrap; }
   .schedule-status.live { background: #dff3e6; color: #1f7a4d; }
   .schedule-status.scheduled { background: #fdf0d5; color: #92600a; }
+
+  .profile-card { background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; max-width: 32rem; }
+  .profile-avatar-row { display: flex; align-items: flex-start; gap: 1.2rem; }
+  .profile-avatar { width: 4rem; height: 4rem; border-radius: 50%; object-fit: cover; flex: none; }
+  .profile-avatar-fallback { background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.4rem; }
+  .profile-divider { border: none; border-top: 1px solid var(--border); margin: 1.3rem 0; }
+  .profile-card input {
+    width: 100%; margin-top: .3rem; padding: .6rem; border: 1px solid var(--border); border-radius: 8px;
+    font-family: inherit; font-size: .9rem; box-sizing: border-box;
+  }
 </style>
 
 <script>
@@ -197,7 +299,13 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     return d.innerHTML;
   }
 
-  // --- Tabs ---
+  function initials(name: string) {
+    const parts = name.trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return "?";
+    return (parts[0][0] + (parts[1]?.[0] || "")).toUpperCase();
+  }
+
+  // --- Top-level tabs ---
   document.querySelectorAll(".admin-tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       document.querySelectorAll(".admin-tab").forEach((t) => t.classList.remove("active"));
@@ -208,6 +316,19 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       if (panel) (panel as HTMLElement).style.display = "block";
       if (name === "analytics") loadAnalytics(currentRange);
       if (name === "publish") loadPublishList();
+      if (name === "profile") loadProfile();
+    });
+  });
+
+  // --- Publish sub-tabs (Write / Schedule) ---
+  document.querySelectorAll(".admin-subtab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      document.querySelectorAll(".admin-subtab").forEach((t) => t.classList.remove("active"));
+      tab.classList.add("active");
+      const name = (tab as HTMLElement).dataset.subtab;
+      document.getElementById("subtab-write")!.style.display = name === "write" ? "block" : "none";
+      document.getElementById("subtab-schedule")!.style.display = name === "schedule" ? "block" : "none";
+      if (name === "schedule") loadPublishList();
     });
   });
 
@@ -218,11 +339,28 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     if (data.session) {
       loginBox.style.display = "none";
       dashboard.style.display = "block";
+      const email = data.session.user.email || "Signed in";
+      document.getElementById("whoami-email")!.textContent = email;
+      applyAvatar(data.session.user.user_metadata?.avatar_url, email);
       loadComments();
       loadAnalytics("daily");
     } else {
       loginBox.style.display = "block";
       dashboard.style.display = "none";
+    }
+  }
+
+  function applyAvatar(url: string | undefined, email: string) {
+    const img = document.getElementById("whoami-avatar") as HTMLImageElement;
+    const fallback = document.getElementById("whoami-avatar-fallback")!;
+    if (url) {
+      img.src = url;
+      img.style.display = "block";
+      fallback.style.display = "none";
+    } else {
+      img.style.display = "none";
+      fallback.style.display = "flex";
+      fallback.textContent = initials(email.split("@")[0].replace(/[._]/g, " "));
     }
   }
 
@@ -249,12 +387,6 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
   const PAGE_SIZE = 15;
   let commentsPage = 0;
   let commentsFilterDebounce: ReturnType<typeof setTimeout> | undefined;
-
-  function initials(name: string) {
-    const parts = name.trim().split(/\s+/).filter(Boolean);
-    if (!parts.length) return "?";
-    return (parts[0][0] + (parts[1]?.[0] || "")).toUpperCase();
-  }
 
   async function loadComments() {
     if (!supabase) return;
@@ -318,7 +450,6 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       })
     );
 
-    // Pagination controls
     const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
     paginationEl.innerHTML = `
       <button id="page-prev" ${commentsPage === 0 ? "disabled" : ""}>← Prev</button>
@@ -357,11 +488,11 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     if (range === "daily") return date.toISOString().slice(0, 10);
     if (range === "weekly") {
       const d = new Date(date);
-      const day = (d.getUTCDay() + 6) % 7; // Monday = 0
+      const day = (d.getUTCDay() + 6) % 7;
       d.setUTCDate(d.getUTCDate() - day);
       return d.toISOString().slice(0, 10);
     }
-    return date.toISOString().slice(0, 7); // monthly: YYYY-MM
+    return date.toISOString().slice(0, 7);
   }
 
   async function loadAnalytics(range: string) {
@@ -377,34 +508,24 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       .gte("created_at", since.toISOString())
       .limit(20000);
 
-    if (error || !data) {
+    document.getElementById("analytics-updated")!.textContent = `Updated ${new Date().toLocaleTimeString()}`;
+
+    if (error || !data || !data.length) {
       chartEl.innerHTML = "";
       emptyEl.style.display = "block";
       emptyEl.textContent = error
         ? "Traffic data isn't set up yet — the pageviews table needs to be created (see PIPELINE.md)."
-        : "No traffic data yet.";
-      document.getElementById("stat-total")!.textContent = "–";
-      document.getElementById("stat-7d")!.textContent = "–";
-      document.getElementById("stat-today")!.textContent = "–";
-      document.getElementById("top-pages")!.innerHTML = "";
-      document.getElementById("top-referrers")!.innerHTML = "";
-      return;
-    }
-
-    if (!data.length) {
-      chartEl.innerHTML = "";
-      emptyEl.style.display = "block";
-      emptyEl.textContent = "No traffic data yet — this fills in as visitors arrive.";
-      document.getElementById("stat-total")!.textContent = "0";
-      document.getElementById("stat-7d")!.textContent = "0";
-      document.getElementById("stat-today")!.textContent = "0";
+        : "No traffic data yet — this fills in as visitors arrive.";
+      document.getElementById("stat-total")!.textContent = error ? "–" : "0";
+      document.getElementById("stat-7d")!.textContent = error ? "–" : "0";
+      document.getElementById("stat-today")!.textContent = error ? "–" : "0";
+      document.getElementById("stat-7d-delta")!.textContent = "";
       document.getElementById("top-pages")!.innerHTML = "";
       document.getElementById("top-referrers")!.innerHTML = "";
       return;
     }
     emptyEl.style.display = "none";
 
-    // Bucketed chart
     const buckets: Record<string, number> = {};
     for (const row of data) {
       const key = bucketKey(new Date(row.created_at), range);
@@ -415,42 +536,54 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     chartEl.innerHTML = sortedKeys
       .map((k) => {
         const v = buckets[k];
-        const h = Math.max(2, Math.round((v / max) * 150));
-        return `<div class="chart-bar-wrap"><div class="chart-tooltip">${esc(k)}: ${v}</div><div class="chart-bar" style="height:${h}px"></div></div>`;
+        const h = Math.max(2, Math.round((v / max) * 160));
+        return `<div class="chart-bar-wrap"><div class="chart-tooltip">${esc(k)}: ${v} view${v === 1 ? "" : "s"}</div><div class="chart-bar" style="height:${h}px"></div></div>`;
       })
       .join("");
 
-    // Stat tiles
     const now = new Date();
     const todayKey = now.toISOString().slice(0, 10);
     const sevenDaysAgo = new Date(now);
     sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
+    const fourteenDaysAgo = new Date(now);
+    fourteenDaysAgo.setDate(fourteenDaysAgo.getDate() - 14);
+
     const last7 = data.filter((r: any) => new Date(r.created_at) >= sevenDaysAgo).length;
+    const prev7 = data.filter((r: any) => new Date(r.created_at) >= fourteenDaysAgo && new Date(r.created_at) < sevenDaysAgo).length;
     const today = data.filter((r: any) => r.created_at.slice(0, 10) === todayKey).length;
+
     document.getElementById("stat-total")!.textContent = String(data.length);
     document.getElementById("stat-7d")!.textContent = String(last7);
     document.getElementById("stat-today")!.textContent = String(today);
 
-    // Top pages / referrers
+    const deltaEl = document.getElementById("stat-7d-delta")!;
+    if (prev7 > 0) {
+      const pct = Math.round(((last7 - prev7) / prev7) * 100);
+      deltaEl.textContent = `${pct >= 0 ? "+" : ""}${pct}%`;
+      deltaEl.className = `delta ${pct >= 0 ? "up" : "down"}`;
+    } else {
+      deltaEl.textContent = "";
+    }
+
     const pageCounts: Record<string, number> = {};
     const refCounts: Record<string, number> = {};
     for (const row of data) {
       pageCounts[row.path] = (pageCounts[row.path] || 0) + 1;
-      const ref = row.referrer ? new URL(row.referrer).hostname : "Direct / none";
+      const ref = row.referrer ? (() => { try { return new URL(row.referrer).hostname; } catch { return "Direct / none"; } })() : "Direct / none";
       refCounts[ref] = (refCounts[ref] || 0) + 1;
     }
     const topN = (obj: Record<string, number>, n: number) =>
       Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, n);
 
     document.getElementById("top-pages")!.innerHTML = topN(pageCounts, 8)
-      .map(([p, c]) => `<div class="top-row"><span>${esc(p)}</span><span>${c}</span></div>`)
+      .map(([p, c]) => `<div class="top-row"><span>${esc(p)}</span><strong>${c}</strong></div>`)
       .join("") || `<p class="muted">No data</p>`;
     document.getElementById("top-referrers")!.innerHTML = topN(refCounts, 8)
-      .map(([r, c]) => `<div class="top-row"><span>${esc(r)}</span><span>${c}</span></div>`)
+      .map(([r, c]) => `<div class="top-row"><span>${esc(r)}</span><strong>${c}</strong></div>`)
       .join("") || `<p class="muted">No data</p>`;
   }
 
-  // --- Publish (new article) ---
+  // --- Publish (write new article) ---
   const titleInput = document.getElementById("p-title") as HTMLInputElement;
   const slugInput = document.getElementById("p-slug") as HTMLInputElement;
   titleInput?.addEventListener("input", () => {
@@ -520,7 +653,7 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
       }
       listBody.innerHTML = items
         .map((it: any) => {
-          const date = it.pubDate ? new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "–";
+          const date = it.pubDate ? new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) : "–";
           return `
           <div class="schedule-row sans">
             <div>
@@ -536,6 +669,69 @@ import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config
     }
   }
   document.getElementById("refresh-publish-list")?.addEventListener("click", loadPublishList);
+
+  // --- Profile ---
+  async function loadProfile() {
+    if (!supabase) return;
+    const { data } = await supabase.auth.getUser();
+    const user = data.user;
+    if (!user) return;
+    (document.getElementById("pr-email") as HTMLInputElement).value = user.email || "";
+    const avatarUrl = user.user_metadata?.avatar_url || "";
+    (document.getElementById("pr-avatar") as HTMLInputElement).value = avatarUrl;
+    updateProfileAvatarPreview(avatarUrl, user.email || "");
+  }
+
+  function updateProfileAvatarPreview(url: string, email: string) {
+    const img = document.getElementById("profile-avatar-preview") as HTMLImageElement;
+    const fallback = document.getElementById("profile-avatar-fallback")!;
+    if (url) {
+      img.src = url;
+      img.style.display = "block";
+      fallback.style.display = "none";
+    } else {
+      img.style.display = "none";
+      fallback.style.display = "flex";
+      fallback.textContent = initials(email.split("@")[0].replace(/[._]/g, " "));
+    }
+  }
+
+  document.getElementById("pr-save-avatar")?.addEventListener("click", async () => {
+    if (!supabase) return;
+    const url = (document.getElementById("pr-avatar") as HTMLInputElement).value.trim();
+    const statusP = document.getElementById("pr-status")!;
+    statusP.textContent = "Saving avatar…";
+    const { error } = await supabase.auth.updateUser({ data: { avatar_url: url } });
+    statusP.textContent = error ? error.message : "Avatar updated.";
+    if (!error) {
+      const { data } = await supabase.auth.getUser();
+      updateProfileAvatarPreview(url, data.user?.email || "");
+      applyAvatar(url, data.user?.email || "");
+    }
+  });
+
+  document.getElementById("pr-save-email")?.addEventListener("click", async () => {
+    if (!supabase) return;
+    const email = (document.getElementById("pr-email") as HTMLInputElement).value.trim();
+    const statusP = document.getElementById("pr-status")!;
+    statusP.textContent = "Updating email…";
+    const { error } = await supabase.auth.updateUser({ email });
+    statusP.textContent = error ? error.message : "Confirmation email sent — check your inbox to finish the change.";
+  });
+
+  document.getElementById("pr-save-password")?.addEventListener("click", async () => {
+    if (!supabase) return;
+    const password = (document.getElementById("pr-password") as HTMLInputElement).value;
+    const statusP = document.getElementById("pr-status")!;
+    if (!password || password.length < 6) {
+      statusP.textContent = "Password must be at least 6 characters.";
+      return;
+    }
+    statusP.textContent = "Updating password…";
+    const { error } = await supabase.auth.updateUser({ password });
+    statusP.textContent = error ? error.message : "Password updated.";
+    if (!error) (document.getElementById("pr-password") as HTMLInputElement).value = "";
+  });
 
   checkSession();
 </script>

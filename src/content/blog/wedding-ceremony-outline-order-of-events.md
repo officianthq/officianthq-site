@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline: The Full Order of Events"
 description: "A complete wedding ceremony outline from processional to recessional, so officiants and couples know exactly what happens when."
-pubDate: 2026-08-10
+pubDate: 2026-07-16T00:00:00.000Z
 category: ceremony-planning
 product: checklist
 ---

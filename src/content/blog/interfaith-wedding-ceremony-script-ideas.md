@@ -1,7 +1,7 @@
 ---
 title: "Interfaith Wedding Ceremony Script Ideas"
 description: "How to write an interfaith wedding ceremony that honors both partners' traditions without feeling disjointed, with example wording."
-pubDate: 2026-08-24
+pubDate: 2026-07-16T08:00:00.000Z
 category: scripts-wording
 product: scripts
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Elopement Ceremony Script for Two People"
 description: "A complete ceremony script for officiating an elopement with just the couple present, no guests required."
-pubDate: 2026-08-31
+pubDate: 2026-07-16T12:00:00.000Z
 category: scripts-wording
 product: scripts
 ---

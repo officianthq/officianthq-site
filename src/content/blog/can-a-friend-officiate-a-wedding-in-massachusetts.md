@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Massachusetts?"
 description: "Yes — a complete guide to Massachusetts requirements for a friend or family member officiating a wedding, including the state's mandatory waiting period."
-pubDate: 2027-05-03
+pubDate: 2026-07-19T00:00:00.000Z
 category: legal-ordination
 product: checklist
 ---

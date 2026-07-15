@@ -1,7 +1,7 @@
 ---
 title: "How Early Should the Officiant Arrive at the Wedding?"
 description: "A practical guide to officiant arrival timing, including what to do in the window before the ceremony starts."
-pubDate: 2026-09-14
+pubDate: 2026-07-16T20:00:00.000Z
 category: ceremony-planning
 product: checklist
 ---

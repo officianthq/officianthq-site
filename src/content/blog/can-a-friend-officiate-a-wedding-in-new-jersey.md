@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in New Jersey?"
 description: "Yes — everything a friend or family member needs to know about New Jersey's officiant requirements, including the state's mandatory waiting period."
-pubDate: 2026-12-14
+pubDate: 2026-07-18T04:00:00.000Z
 category: legal-ordination
 product: checklist
 faq:
