@@ -1,5 +1,6 @@
 ---
 import { SITE_URL, SITE_NAME, CATEGORIES } from "../config";
+import Analytics from "../components/Analytics.astro";
 interface Props {
   title: string;
   description: string;
@@ -146,5 +147,6 @@ const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ""), SITE_URL).h
         © {new Date().getFullYear()} {SITE_NAME}. Not legal advice — always confirm officiant requirements with your county clerk.
       </div>
     </footer>
+    <Analytics />
   </body>
 </html>

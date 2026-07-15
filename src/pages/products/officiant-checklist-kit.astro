@@ -1,6 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
+import { getImage } from "../../lib/images";
+const heroImage = getImage("officiant-checklist-kit");
 const jsonLd = [{
   "@context": "https://schema.org",
   "@type": "Product",
@@ -8,6 +10,7 @@ const jsonLd = [{
   description: "A 12-week countdown timeline, legal to-do checklist, rehearsal guide, and day-of run sheet for first-time wedding officiants.",
   brand: { "@type": "Brand", name: SITE_NAME },
   url: `${SITE_URL}/products/officiant-checklist-kit`,
+  image: heroImage?.url,
   offers: { "@type": "Offer", price: "9.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_CHECKLIST },
 }];
 ---
@@ -18,6 +21,7 @@ const jsonLd = [{
   ogType="product"
 >
   <div class="narrow" style="margin:0 auto;">
+    {heroImage && <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;" />}
     <div class="eyebrow">Digital download · Printable PDF</div>
     <h1>The First-Time Officiant Checklist &amp; Timeline Kit</h1>
     <p style="font-size:1.15rem;">

@@ -1,6 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_BUNDLE } from "../../config";
+import { getImage } from "../../lib/images";
+const heroImage = getImage("complete-officiant-bundle");
 const jsonLd = [{
   "@context": "https://schema.org",
   "@type": "Product",
@@ -8,6 +10,7 @@ const jsonLd = [{
   description: "Everything a first-time wedding officiant needs: 6 complete ceremony scripts, mix-and-match section library, 12-week timeline, legal checklist, rehearsal guide, and day-of run sheet.",
   brand: { "@type": "Brand", name: SITE_NAME },
   url: `${SITE_URL}/products/complete-officiant-bundle`,
+  image: heroImage?.url,
   offers: { "@type": "Offer", price: "24.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_BUNDLE },
 }];
 ---
@@ -18,6 +21,7 @@ const jsonLd = [{
   ogType="product"
 >
   <div class="narrow" style="margin:0 auto;">
+    {heroImage && <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;" />}
     <div class="eyebrow">Digital download · Best value</div>
     <h1>The Complete Officiant Bundle</h1>
     <p style="font-size:1.15rem;">

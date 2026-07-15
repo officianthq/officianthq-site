@@ -6,6 +6,7 @@ import PostCard from "../../components/PostCard.astro";
 import Comments from "../../components/Comments.astro";
 import { CATEGORIES, SITE_URL, SITE_NAME } from "../../config";
 import { getPublishedPosts, formatDate } from "../../utils";
+import { getImage } from "../../lib/images";
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -20,6 +21,8 @@ const related = (await getPublishedPosts())
   .filter((p) => p.id !== post.id && p.data.category === post.data.category)
   .slice(0, 3);
 
+const heroImage = getImage(post.id);
+
 const jsonLd: object[] = [
   {
     "@context": "https://schema.org",
@@ -27,6 +30,7 @@ const jsonLd: object[] = [
     headline: post.data.title,
     description: post.data.description,
     datePublished: post.data.pubDate.toISOString(),
+    image: heroImage?.url,
     mainEntityOfPage: url,
     author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
     publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
@@ -61,6 +65,14 @@ if (post.data.faq?.length) {
     <article>
       <h1>{post.data.title}</h1>
       <p class="postmeta">Published {formatDate(post.data.pubDate)} · {catName}</p>
+      {heroImage && (
+        <figure style="margin:1.5rem 0;">
+          <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; display:block;" />
+          <figcaption class="muted" style="font-size:.8rem; margin-top:.4rem; font-family:'Segoe UI',system-ui,sans-serif;">
+            Photo by <a href={heroImage.photographerUrl} rel="nofollow noopener" target="_blank">{heroImage.photographer}</a> on <a href="https://www.pexels.com" rel="nofollow noopener" target="_blank">Pexels</a>
+          </figcaption>
+        </figure>
+      )}
       <Content />
     </article>
     <ProductCta product={post.data.product} />

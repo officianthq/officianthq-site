@@ -2,26 +2,93 @@
 interface Props { slug: string }
 const { slug } = Astro.props;
 ---
-<section id="comments" data-slug={slug}>
-  <h2 class="sans">Comments</h2>
-  <div id="comments-list" class="muted">Loading comments…</div>
+<section id="comments" data-slug={slug} class="comments-section">
+  <h2 class="sans comments-heading">Comments <span id="comments-count" class="comments-count"></span></h2>
+  <div id="comments-list">
+    <div class="comment-skeleton"></div>
+    <div class="comment-skeleton"></div>
+  </div>
 
-  <form id="comment-form" class="sans" style="margin-top:1.5rem;">
-    <div style="display:flex; gap:.75rem; flex-wrap:wrap;">
-      <input type="text" id="c-name" placeholder="Your name" required style="flex:1; min-width:160px; padding:.6rem; border:1px solid var(--border); border-radius:6px;" />
-    </div>
-    <textarea id="c-body" placeholder="Ask a question or share your experience…" required rows="4" style="width:100%; margin-top:.75rem; padding:.6rem; border:1px solid var(--border); border-radius:6px; font-family:inherit;"></textarea>
-    <button type="submit" class="btn" style="margin-top:.75rem;">Post comment</button>
-    <span id="c-status" class="muted" style="margin-left:.75rem;"></span>
-  </form>
+  <div class="comment-form-wrap">
+    <h3 class="sans comment-form-title">Leave a comment</h3>
+    <form id="comment-form" class="sans">
+      <div class="form-row">
+        <div class="form-avatar" id="form-avatar" aria-hidden="true">?</div>
+        <input type="text" id="c-name" placeholder="Your name" required maxlength="60" />
+      </div>
+      <textarea id="c-body" placeholder="Ask a question or share your experience…" required rows="4" maxlength="2000"></textarea>
+      <div class="form-footer">
+        <button type="submit" class="btn">Post comment</button>
+        <span id="c-status" class="muted"></span>
+      </div>
+    </form>
+  </div>
 </section>
 
-<style>
-  .comment { border-bottom: 1px solid var(--border); padding: 1rem 0; }
-  .comment.reply { margin-left: 2rem; border-left: 3px solid var(--accent); padding-left: 1rem; border-bottom: none; }
-  .comment-author { font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; }
-  .comment-author.author-badge::after { content: " · Officiant HQ"; color: var(--accent-dark); font-weight: 400; font-size: .8em; }
+<style is:global>
+  .comments-section { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--border); }
+  .comments-heading { display: flex; align-items: baseline; gap: .5rem; margin-bottom: 1.5rem; }
+  .comments-count { font-size: .95rem; font-weight: 400; color: var(--ink-soft); }
+
+  .comment-skeleton {
+    height: 4.5rem; border-radius: 10px; margin-bottom: .9rem;
+    background: linear-gradient(90deg, var(--bg-alt) 25%, #efe9dd 37%, var(--bg-alt) 63%);
+    background-size: 400% 100%; animation: shimmer 1.4s ease infinite;
+  }
+  @keyframes shimmer { 0% { background-position: 100% 50%; } 100% { background-position: 0 50%; } }
+
+  .comment-thread { margin-bottom: 1rem; }
+  .comment-card {
+    display: flex; gap: .85rem; padding: 1rem; border-radius: 12px;
+    background: #fff; border: 1px solid var(--border);
+  }
+  .comment-card.is-author { background: linear-gradient(135deg, #f3edff, #faf6ec); border-color: #ddd0f7; }
+  .comment-card.is-reply { margin-left: 2.75rem; margin-top: .6rem; }
+
+  .avatar {
+    flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", system-ui, sans-serif; font-weight: 700; font-size: .95rem; color: #fff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  }
+  .avatar.avatar-author { background: linear-gradient(135deg, var(--gold), #a8801d); }
+
+  .comment-body { flex: 1; min-width: 0; }
+  .comment-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; margin-bottom: .25rem; }
+  .comment-author { font-family: "Segoe UI", system-ui, sans-serif; font-weight: 600; font-size: .95rem; color: var(--ink); }
+  .author-pill {
+    font-family: "Segoe UI", system-ui, sans-serif; font-size: .7rem; font-weight: 700; letter-spacing: .03em;
+    text-transform: uppercase; color: #fff; background: var(--gold); border-radius: 999px; padding: .1rem .55rem;
+  }
   .comment-date { font-size: .8rem; color: var(--ink-soft); font-family: "Segoe UI", system-ui, sans-serif; }
+  .comment-text { margin: 0; line-height: 1.6; word-wrap: break-word; }
+
+  .comment-empty { text-align: center; padding: 2.5rem 1rem; background: var(--bg-alt); border-radius: 12px; }
+  .comment-empty p { margin: 0; }
+
+  .comment-form-wrap { margin-top: 2rem; background: var(--bg-alt); border-radius: 14px; padding: 1.5rem; }
+  .comment-form-title { margin: 0 0 1rem; font-size: 1.05rem; }
+  .form-row { display: flex; align-items: center; gap: .75rem; margin-bottom: .75rem; }
+  .form-avatar {
+    flex: none; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--border);
+    display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--ink-soft);
+    font-family: "Segoe UI", system-ui, sans-serif; transition: background .2s, color .2s;
+  }
+  #c-name, #c-body {
+    font-family: inherit; border: 1px solid var(--border); border-radius: 8px; padding: .65rem .8rem;
+    background: #fff; font-size: .95rem;
+  }
+  #c-name { flex: 1; min-width: 0; }
+  #c-body { width: 100%; resize: vertical; }
+  #c-name:focus, #c-body:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124,92,191,.15); }
+  .form-footer { display: flex; align-items: center; gap: 1rem; margin-top: .85rem; }
+  #c-status { font-size: .9rem; }
+  #c-status.error { color: #b3261e; }
+  #c-status.ok { color: #1f7a4d; }
+
+  @media (max-width: 480px) {
+    .comment-card.is-reply { margin-left: 1.25rem; }
+  }
 </style>
 
 <script>
@@ -30,8 +97,13 @@ const { slug } = Astro.props;
   const section = document.getElementById("comments")!;
   const slug = section.dataset.slug!;
   const listEl = document.getElementById("comments-list")!;
+  const countEl = document.getElementById("comments-count")!;
   const form = document.getElementById("comment-form") as HTMLFormElement;
   const statusEl = document.getElementById("c-status")!;
+  const nameInput = document.getElementById("c-name") as HTMLInputElement;
+  const formAvatar = document.getElementById("form-avatar")!;
+
+  const AVATAR_COLORS = ["#7c5cbf", "#c9a227", "#4d7ea8", "#a8574d", "#5c9e6f", "#a8574d"];
 
   function esc(s: string) {
     const d = document.createElement("div");
@@ -39,9 +111,46 @@ const { slug } = Astro.props;
     return d.innerHTML;
   }
 
+  function initials(name: string) {
+    const parts = name.trim().split(/\s+/).filter(Boolean);
+    if (!parts.length) return "?";
+    return (parts[0][0] + (parts[1]?.[0] || "")).toUpperCase();
+  }
+
+  function colorFor(name: string) {
+    let hash = 0;
+    for (let i = 0; i < name.length; i++) hash = name.charCodeAt(i) + ((hash << 5) - hash);
+    return AVATAR_COLORS[Math.abs(hash) % AVATAR_COLORS.length];
+  }
+
+  nameInput?.addEventListener("input", () => {
+    const v = nameInput.value.trim();
+    formAvatar.textContent = v ? initials(v) : "?";
+    (formAvatar as HTMLElement).style.background = v ? colorFor(v) : "";
+    (formAvatar as HTMLElement).style.color = v ? "#fff" : "";
+  });
+
+  function commentCard(c: any, isReply: boolean) {
+    const avatarStyle = c.is_author ? "" : ` style="background:${colorFor(c.author_name)}"`;
+    return `
+      <div class="comment-card${c.is_author ? " is-author" : ""}${isReply ? " is-reply" : ""}">
+        <div class="avatar${c.is_author ? " avatar-author" : ""}"${avatarStyle}>${c.is_author ? "★" : esc(initials(c.author_name))}</div>
+        <div class="comment-body">
+          <div class="comment-head">
+            ${c.is_author ? '<span class="author-pill">Officiant HQ Team</span>' : `<span class="comment-author">${esc(c.author_name)}</span>`}
+            <span class="comment-date">${date(c.created_at)}</span>
+          </div>
+          <p class="comment-text">${esc(c.body)}</p>
+        </div>
+      </div>`;
+  }
+
+  const date = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+
   function render(comments: any[]) {
+    countEl.textContent = comments.length ? `(${comments.length})` : "";
     if (!comments.length) {
-      listEl.innerHTML = "<p class='muted'>No comments yet — be the first to ask a question.</p>";
+      listEl.innerHTML = `<div class="comment-empty"><p class="muted">No comments yet — be the first to ask a question or share your experience.</p></div>`;
       return;
     }
     const top = comments.filter((c) => !c.parent_id);
@@ -49,30 +158,20 @@ const { slug } = Astro.props;
     comments.filter((c) => c.parent_id).forEach((c) => {
       (byParent[c.parent_id] ||= []).push(c);
     });
-    const date = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
     listEl.innerHTML = top
-      .map((c) => `
-        <div class="comment">
-          <div class="comment-author${c.is_author ? " author-badge" : ""}">${esc(c.author_name)}</div>
-          <div class="comment-date">${date(c.created_at)}</div>
-          <p>${esc(c.body)}</p>
-          ${(byParent[c.id] || [])
-            .map(
-              (r) => `
-            <div class="comment reply">
-              <div class="comment-author${r.is_author ? " author-badge" : ""}">${esc(r.author_name)}</div>
-              <div class="comment-date">${date(r.created_at)}</div>
-              <p>${esc(r.body)}</p>
-            </div>`
-            )
-            .join("")}
-        </div>`)
+      .map(
+        (c) => `
+        <div class="comment-thread">
+          ${commentCard(c, false)}
+          ${(byParent[c.id] || []).map((r) => commentCard(r, true)).join("")}
+        </div>`
+      )
       .join("");
   }
 
   async function load() {
     if (!supabase) {
-      listEl.innerHTML = "<p class='muted'>Comments are temporarily unavailable.</p>";
+      listEl.innerHTML = `<div class="comment-empty"><p class="muted">Comments are temporarily unavailable.</p></div>`;
       return;
     }
     const { data, error } = await supabase
@@ -82,7 +181,7 @@ const { slug } = Astro.props;
       .eq("approved", true)
       .order("created_at", { ascending: true });
     if (error) {
-      listEl.innerHTML = "<p class='muted'>Comments are temporarily unavailable.</p>";
+      listEl.innerHTML = `<div class="comment-empty"><p class="muted">Comments are temporarily unavailable.</p></div>`;
       return;
     }
     render(data || []);
@@ -91,17 +190,22 @@ const { slug } = Astro.props;
   form?.addEventListener("submit", async (e) => {
     e.preventDefault();
     if (!supabase) return;
-    const name = (document.getElementById("c-name") as HTMLInputElement).value.trim();
+    const name = nameInput.value.trim();
     const body = (document.getElementById("c-body") as HTMLTextAreaElement).value.trim();
     if (!name || !body) return;
+    statusEl.className = "muted";
     statusEl.textContent = "Posting…";
     const { error } = await supabase.from("comments").insert({ post_slug: slug, author_name: name, body });
     if (error) {
+      statusEl.className = "error";
       statusEl.textContent = "Something went wrong — please try again.";
       return;
     }
+    statusEl.className = "ok";
     statusEl.textContent = "Posted!";
     form.reset();
+    formAvatar.textContent = "?";
+    (formAvatar as HTMLElement).style.background = "";
     load();
   });
 

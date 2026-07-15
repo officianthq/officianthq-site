@@ -3,6 +3,10 @@ dist/
 .astro/
 .DS_Store
 .env
+Info.txt
+Propic.png
 products-src/node_modules/
 products-src/*.pdf
 .claude/launch.json
+.env.db
+.vercel/

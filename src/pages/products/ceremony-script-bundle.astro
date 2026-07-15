@@ -1,6 +1,8 @@
 ---
 import Base from "../../layouts/Base.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE } from "../../config";
+import { getImage } from "../../lib/images";
+const heroImage = getImage("ceremony-script-bundle");
 const jsonLd = [{
   "@context": "https://schema.org",
   "@type": "Product",
@@ -8,6 +10,7 @@ const jsonLd = [{
   description: "6 complete, editable wedding ceremony scripts plus mix-and-match openings, vows, ring exchanges, and pronouncements for first-time officiants.",
   brand: { "@type": "Brand", name: SITE_NAME },
   url: `${SITE_URL}/products/ceremony-script-bundle`,
+  image: heroImage?.url,
   offers: { "@type": "Offer", price: "19.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_SCRIPTS },
 }];
 ---
@@ -18,6 +21,7 @@ const jsonLd = [{
   ogType="product"
 >
   <div class="narrow" style="margin:0 auto;">
+    {heroImage && <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;" />}
     <div class="eyebrow">Digital download · Word + PDF</div>
     <h1>The Wedding Ceremony Script Bundle</h1>
     <p style="font-size:1.15rem;">

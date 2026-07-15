@@ -2,12 +2,19 @@
 import type { CollectionEntry } from "astro:content";
 import { CATEGORIES } from "../config";
 import { formatDate } from "../utils";
+import { getImage } from "../lib/images";
 interface Props { post: CollectionEntry<"blog"> }
 const { post } = Astro.props;
+const image = getImage(post.id);
 ---
-<div class="card">
-  <div class="eyebrow">{CATEGORIES[post.data.category]}</div>
-  <h3 style="margin:.4em 0;"><a href={`/blog/${post.id}`} style="text-decoration:none;">{post.data.title}</a></h3>
-  <p class="muted" style="margin:.3em 0;">{post.data.description}</p>
-  <div class="postmeta">{formatDate(post.data.pubDate)}</div>
+<div class="card" style="padding:0; overflow:hidden;">
+  {image && (
+    <img src={image.url} alt={image.alt} loading="lazy" width="600" height="338" style="width:100%; aspect-ratio:16/9; object-fit:cover; display:block;" />
+  )}
+  <div style="padding:1.5rem;">
+    <div class="eyebrow">{CATEGORIES[post.data.category]}</div>
+    <h3 style="margin:.4em 0;"><a href={`/blog/${post.id}`} style="text-decoration:none;">{post.data.title}</a></h3>
+    <p class="muted" style="margin:.3em 0;">{post.data.description}</p>
+    <div class="postmeta">{formatDate(post.data.pubDate)}</div>
+  </div>
 </div>

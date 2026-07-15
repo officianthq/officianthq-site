@@ -3,7 +3,9 @@ import Base from "../layouts/Base.astro";
 import PostCard from "../components/PostCard.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE, CATEGORIES } from "../config";
 import { getPublishedPosts } from "../utils";
+import { getImage } from "../lib/images";
 const posts = (await getPublishedPosts()).slice(0, 6);
+const heroImage = getImage("home");
 const jsonLd = [
   {
     "@context": "https://schema.org",
@@ -36,6 +38,9 @@ const jsonLd = [
       &nbsp; <a class="btn gold" href={GUMROAD_BUNDLE}>Complete Bundle — $24</a>
     </p>
     <p class="muted">Instant download · Editable Word + PDF · Written for real first-timers</p>
+    {heroImage && (
+      <img src={heroImage.url} alt={heroImage.alt} width="1000" height="450" style="width:100%; max-width:50rem; aspect-ratio:20/9; object-fit:cover; border-radius:16px; margin:2rem auto 0;" />
+    )}
   </section>
 
   <section>

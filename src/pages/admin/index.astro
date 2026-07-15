@@ -1,12 +1,13 @@
 ---
 import Base from "../../layouts/Base.astro";
+import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
 ---
 <Base title="Admin — Officiant HQ" description="Admin dashboard." noindex={true}>
-  <div class="narrow" style="margin:0 auto;">
+  <div class="narrow" style="margin:0 auto; max-width:64rem;">
     <h1>Admin</h1>
 
     <div id="login-box" class="card" style="max-width:24rem;">
-      <p class="muted">Sign in with the admin account to moderate comments.</p>
+      <p class="muted">Sign in with the admin account.</p>
       <input type="email" id="a-email" placeholder="Email" style="width:100%; padding:.6rem; margin-bottom:.6rem; border:1px solid var(--border); border-radius:6px;" />
       <input type="password" id="a-pass" placeholder="Password" style="width:100%; padding:.6rem; margin-bottom:.6rem; border:1px solid var(--border); border-radius:6px;" />
       <button id="a-login" class="btn">Sign in</button>
@@ -19,17 +20,130 @@ import Base from "../../layouts/Base.astro";
         <button id="a-logout" class="btn" style="background:var(--ink);">Sign out</button>
       </div>
 
-      <h2 class="sans">Product links</h2>
-      <p class="muted">Edit these in <code>src/config.ts</code> and redeploy — they're not stored in the database. Current values are shown here for reference only.</p>
-
-      <h2 class="sans">All comments</h2>
-      <div style="margin-bottom:1rem;">
-        <input type="text" id="filter-slug" placeholder="Filter by article slug…" class="sans" style="padding:.5rem; border:1px solid var(--border); border-radius:6px; width:100%; max-width:26rem;" />
+      <div class="sans admin-tabs">
+        <button class="admin-tab active" data-tab="analytics">Traffic</button>
+        <button class="admin-tab" data-tab="publish">Publish</button>
+        <button class="admin-tab" data-tab="comments">Comments</button>
+        <button class="admin-tab" data-tab="seo">SEO</button>
       </div>
-      <div id="admin-comments"></div>
+
+      <!-- ANALYTICS TAB -->
+      <section id="tab-analytics" class="admin-panel">
+        <div class="sans" style="display:flex; gap:.5rem; margin-bottom:1rem; flex-wrap:wrap;">
+          <button class="chip active" data-range="daily">Daily (30d)</button>
+          <button class="chip" data-range="weekly">Weekly (12mo)</button>
+          <button class="chip" data-range="monthly">Monthly (12mo)</button>
+        </div>
+        <div class="stat-row">
+          <div class="stat-tile"><div class="stat-num" id="stat-total">–</div><div class="stat-label">Total pageviews</div></div>
+          <div class="stat-tile"><div class="stat-num" id="stat-7d">–</div><div class="stat-label">Last 7 days</div></div>
+          <div class="stat-tile"><div class="stat-num" id="stat-today">–</div><div class="stat-label">Today</div></div>
+        </div>
+        <div id="chart" class="chart"></div>
+        <div class="grid cols2" style="margin-top:1.5rem;">
+          <div>
+            <h3 class="sans">Top pages</h3>
+            <div id="top-pages"></div>
+          </div>
+          <div>
+            <h3 class="sans">Top referrers</h3>
+            <div id="top-referrers"></div>
+          </div>
+        </div>
+        <p id="analytics-empty" class="muted" style="display:none;">No traffic data yet — this fills in as visitors arrive.</p>
+      </section>
+
+      <!-- PUBLISH TAB -->
+      <section id="tab-publish" class="admin-panel" style="display:none;">
+        <p class="muted">Write a new article and schedule it — this commits straight to the site's content repo and triggers a deploy. No other tools needed.</p>
+        <form id="publish-form" class="sans">
+          <label class="sans">Title<input type="text" id="p-title" required /></label>
+          <label class="sans">Slug (URL, auto-filled)<input type="text" id="p-slug" required /></label>
+          <label class="sans">Meta description<textarea id="p-description" rows="2" required></textarea></label>
+          <div class="form-row-2">
+            <label class="sans">Category
+              <select id="p-category">
+                <option value="scripts-wording">Scripts & Wording</option>
+                <option value="legal-ordination">Legal & Ordination</option>
+                <option value="ceremony-planning">Ceremony Planning</option>
+                <option value="nerves-delivery">Nerves & Delivery</option>
+              </select>
+            </label>
+            <label class="sans">Product CTA
+              <select id="p-product">
+                <option value="scripts">Ceremony Scripts</option>
+                <option value="checklist">Checklist Kit</option>
+                <option value="bundle">Complete Bundle</option>
+              </select>
+            </label>
+          </div>
+          <label class="sans">Publish date<input type="datetime-local" id="p-date" required /></label>
+          <label class="sans">Body (Markdown)<textarea id="p-body" rows="14" required placeholder="## Heading&#10;&#10;Write the article body in Markdown..."></textarea></label>
+          <button type="submit" class="btn">Publish / Schedule</button>
+          <span id="p-status" class="muted"></span>
+        </form>
+        <div id="publish-list" style="margin-top:2rem;">
+          <h3 class="sans">Recently scheduled</h3>
+          <p class="muted">Loads once the publish API is configured with a GitHub token (see <code>PIPELINE.md</code>).</p>
+        </div>
+      </section>
+
+      <!-- COMMENTS TAB -->
+      <section id="tab-comments" class="admin-panel" style="display:none;">
+        <div style="margin-bottom:1rem;">
+          <input type="text" id="filter-slug" placeholder="Filter by article slug…" class="sans" style="padding:.5rem; border:1px solid var(--border); border-radius:6px; width:100%; max-width:26rem;" />
+        </div>
+        <div id="admin-comments"></div>
+      </section>
+
+      <!-- SEO TAB -->
+      <section id="tab-seo" class="admin-panel" style="display:none;">
+        <h3 class="sans">Product links (edit in <code>src/config.ts</code>)</h3>
+        <table class="sans" style="width:100%; border-collapse:collapse; margin-bottom:1.5rem;">
+          <tr><td class="muted">Script Bundle</td><td>{GUMROAD_SCRIPTS}</td></tr>
+          <tr><td class="muted">Checklist Kit</td><td>{GUMROAD_CHECKLIST}</td></tr>
+          <tr><td class="muted">Complete Bundle</td><td>{GUMROAD_BUNDLE}</td></tr>
+        </table>
+        <h3 class="sans">Technical SEO checklist</h3>
+        <ul class="sans">
+          <li>✅ Sitemap: <a href="/sitemap-index.xml">/sitemap-index.xml</a></li>
+          <li>✅ Robots.txt: <a href="/robots.txt">/robots.txt</a></li>
+          <li>✅ Canonical URLs on every page</li>
+          <li>✅ Article / Product / FAQ / Breadcrumb structured data</li>
+          <li>✅ OpenGraph + Twitter card meta tags</li>
+          <li>✅ Hero images with descriptive alt text on every article</li>
+          <li>⬜ Submit sitemap to Google Search Console (manual, one-time)</li>
+        </ul>
+      </section>
     </div>
   </div>
 </Base>
+
+<style is:global>
+  .admin-tabs { display: flex; gap: .5rem; border-bottom: 1px solid var(--border); margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .admin-tab { background: none; border: none; padding: .7rem 1rem; cursor: pointer; font-weight: 600; color: var(--ink-soft); border-bottom: 3px solid transparent; }
+  .admin-tab.active { color: var(--accent-dark); border-bottom-color: var(--accent); }
+  .chip { font-family: inherit; border: 1px solid var(--border); background: #fff; padding: .4rem .9rem; border-radius: 999px; cursor: pointer; font-size: .85rem; }
+  .chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .stat-row { display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .stat-tile { flex: 1; min-width: 8rem; background: var(--bg-alt); border-radius: 12px; padding: 1rem 1.25rem; }
+  .stat-num { font-family: "Segoe UI", system-ui, sans-serif; font-size: 1.8rem; font-weight: 700; color: var(--accent-dark); }
+  .stat-label { font-family: "Segoe UI", system-ui, sans-serif; font-size: .82rem; color: var(--ink-soft); }
+  .chart { display: flex; align-items: flex-end; gap: 3px; height: 180px; padding: 1rem; background: #fff; border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; }
+  .chart-bar-wrap { display: flex; flex-direction: column; align-items: center; flex: none; width: 22px; height: 100%; justify-content: flex-end; position: relative; }
+  .chart-bar { width: 100%; background: linear-gradient(180deg, var(--accent), var(--accent-dark)); border-radius: 3px 3px 0 0; min-height: 2px; }
+  .chart-bar-wrap:hover .chart-bar { background: var(--gold); }
+  .chart-tooltip { display: none; position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; font-size: .7rem; padding: .2rem .4rem; border-radius: 4px; white-space: nowrap; margin-bottom: 4px; font-family: "Segoe UI", system-ui, sans-serif; }
+  .chart-bar-wrap:hover .chart-tooltip { display: block; }
+  .top-row { display: flex; justify-content: space-between; font-size: .9rem; padding: .4rem 0; border-bottom: 1px solid var(--border); font-family: "Segoe UI", system-ui, sans-serif; }
+
+  #publish-form label { display: block; margin-bottom: .9rem; font-weight: 600; font-size: .9rem; }
+  #publish-form input, #publish-form textarea, #publish-form select {
+    display: block; width: 100%; margin-top: .3rem; padding: .6rem; border: 1px solid var(--border);
+    border-radius: 8px; font-family: inherit; font-size: .95rem; box-sizing: border-box;
+  }
+  .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+</style>
 
 <script>
   import { supabase } from "../../lib/supabase";
@@ -46,6 +160,20 @@ import Base from "../../layouts/Base.astro";
     return d.innerHTML;
   }
 
+  // --- Tabs ---
+  document.querySelectorAll(".admin-tab").forEach((tab) => {
+    tab.addEventListener("click", () => {
+      document.querySelectorAll(".admin-tab").forEach((t) => t.classList.remove("active"));
+      document.querySelectorAll(".admin-panel").forEach((p) => ((p as HTMLElement).style.display = "none"));
+      tab.classList.add("active");
+      const name = (tab as HTMLElement).dataset.tab;
+      const panel = document.getElementById(`tab-${name}`);
+      if (panel) (panel as HTMLElement).style.display = "block";
+      if (name === "analytics") loadAnalytics(currentRange);
+    });
+  });
+
+  // --- Auth ---
   async function checkSession() {
     if (!supabase) return;
     const { data } = await supabase.auth.getSession();
@@ -53,6 +181,7 @@ import Base from "../../layouts/Base.astro";
       loginBox.style.display = "none";
       dashboard.style.display = "block";
       loadComments();
+      loadAnalytics("daily");
     } else {
       loginBox.style.display = "block";
       dashboard.style.display = "none";
@@ -78,9 +207,10 @@ import Base from "../../layouts/Base.astro";
     checkSession();
   });
 
+  // --- Comments ---
   async function loadComments() {
     if (!supabase) return;
-    const filter = filterInput.value.trim();
+    const filter = filterInput?.value.trim();
     let query = supabase.from("comments").select("*").order("created_at", { ascending: false });
     if (filter) query = query.eq("post_slug", filter);
     const { data, error } = await query;
@@ -113,8 +243,166 @@ import Base from "../../layouts/Base.astro";
       })
     );
   }
-
   filterInput?.addEventListener("input", () => loadComments());
+
+  // --- Analytics ---
+  let currentRange = "daily";
+  document.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      currentRange = (chip as HTMLElement).dataset.range || "daily";
+      loadAnalytics(currentRange);
+    });
+  });
+
+  function bucketKey(date: Date, range: string) {
+    if (range === "daily") return date.toISOString().slice(0, 10);
+    if (range === "weekly") {
+      const d = new Date(date);
+      const day = (d.getUTCDay() + 6) % 7; // Monday = 0
+      d.setUTCDate(d.getUTCDate() - day);
+      return d.toISOString().slice(0, 10);
+    }
+    return date.toISOString().slice(0, 7); // monthly: YYYY-MM
+  }
+
+  async function loadAnalytics(range: string) {
+    if (!supabase) return;
+    const chartEl = document.getElementById("chart")!;
+    const emptyEl = document.getElementById("analytics-empty")!;
+    const since = new Date();
+    since.setDate(since.getDate() - (range === "daily" ? 30 : 365));
+
+    const { data, error } = await supabase
+      .from("pageviews")
+      .select("path, referrer, created_at")
+      .gte("created_at", since.toISOString())
+      .limit(20000);
+
+    if (error || !data) {
+      chartEl.innerHTML = "";
+      emptyEl.style.display = "block";
+      emptyEl.textContent = error
+        ? "Traffic data isn't set up yet — the pageviews table needs to be created (see PIPELINE.md)."
+        : "No traffic data yet.";
+      document.getElementById("stat-total")!.textContent = "–";
+      document.getElementById("stat-7d")!.textContent = "–";
+      document.getElementById("stat-today")!.textContent = "–";
+      document.getElementById("top-pages")!.innerHTML = "";
+      document.getElementById("top-referrers")!.innerHTML = "";
+      return;
+    }
+
+    if (!data.length) {
+      chartEl.innerHTML = "";
+      emptyEl.style.display = "block";
+      emptyEl.textContent = "No traffic data yet — this fills in as visitors arrive.";
+      document.getElementById("stat-total")!.textContent = "0";
+      document.getElementById("stat-7d")!.textContent = "0";
+      document.getElementById("stat-today")!.textContent = "0";
+      document.getElementById("top-pages")!.innerHTML = "";
+      document.getElementById("top-referrers")!.innerHTML = "";
+      return;
+    }
+    emptyEl.style.display = "none";
+
+    // Bucketed chart
+    const buckets: Record<string, number> = {};
+    for (const row of data) {
+      const key = bucketKey(new Date(row.created_at), range);
+      buckets[key] = (buckets[key] || 0) + 1;
+    }
+    const sortedKeys = Object.keys(buckets).sort();
+    const max = Math.max(...Object.values(buckets), 1);
+    chartEl.innerHTML = sortedKeys
+      .map((k) => {
+        const v = buckets[k];
+        const h = Math.max(2, Math.round((v / max) * 150));
+        return `<div class="chart-bar-wrap"><div class="chart-tooltip">${esc(k)}: ${v}</div><div class="chart-bar" style="height:${h}px"></div></div>`;
+      })
+      .join("");
+
+    // Stat tiles
+    const now = new Date();
+    const todayKey = now.toISOString().slice(0, 10);
+    const sevenDaysAgo = new Date(now);
+    sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
+    const last7 = data.filter((r: any) => new Date(r.created_at) >= sevenDaysAgo).length;
+    const today = data.filter((r: any) => r.created_at.slice(0, 10) === todayKey).length;
+    document.getElementById("stat-total")!.textContent = String(data.length);
+    document.getElementById("stat-7d")!.textContent = String(last7);
+    document.getElementById("stat-today")!.textContent = String(today);
+
+    // Top pages / referrers
+    const pageCounts: Record<string, number> = {};
+    const refCounts: Record<string, number> = {};
+    for (const row of data) {
+      pageCounts[row.path] = (pageCounts[row.path] || 0) + 1;
+      const ref = row.referrer ? new URL(row.referrer).hostname : "Direct / none";
+      refCounts[ref] = (refCounts[ref] || 0) + 1;
+    }
+    const topN = (obj: Record<string, number>, n: number) =>
+      Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, n);
+
+    document.getElementById("top-pages")!.innerHTML = topN(pageCounts, 8)
+      .map(([p, c]) => `<div class="top-row"><span>${esc(p)}</span><span>${c}</span></div>`)
+      .join("") || `<p class="muted">No data</p>`;
+    document.getElementById("top-referrers")!.innerHTML = topN(refCounts, 8)
+      .map(([r, c]) => `<div class="top-row"><span>${esc(r)}</span><span>${c}</span></div>`)
+      .join("") || `<p class="muted">No data</p>`;
+  }
+
+  // --- Publish (new article) ---
+  const titleInput = document.getElementById("p-title") as HTMLInputElement;
+  const slugInput = document.getElementById("p-slug") as HTMLInputElement;
+  titleInput?.addEventListener("input", () => {
+    if (slugInput.dataset.touched === "true") return;
+    slugInput.value = titleInput.value
+      .toLowerCase()
+      .replace(/[^a-z0-9\s-]/g, "")
+      .trim()
+      .replace(/\s+/g, "-");
+  });
+  slugInput?.addEventListener("input", () => {
+    slugInput.dataset.touched = "true";
+  });
+
+  document.getElementById("publish-form")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const statusP = document.getElementById("p-status")!;
+    if (!supabase) return;
+    const { data: sessionData } = await supabase.auth.getSession();
+    const token = sessionData.session?.access_token;
+    if (!token) {
+      statusP.textContent = "Not signed in.";
+      return;
+    }
+    const payload = {
+      title: titleInput.value.trim(),
+      slug: slugInput.value.trim(),
+      description: (document.getElementById("p-description") as HTMLTextAreaElement).value.trim(),
+      category: (document.getElementById("p-category") as HTMLSelectElement).value,
+      product: (document.getElementById("p-product") as HTMLSelectElement).value,
+      pubDate: (document.getElementById("p-date") as HTMLInputElement).value,
+      body: (document.getElementById("p-body") as HTMLTextAreaElement).value,
+    };
+    statusP.textContent = "Publishing…";
+    try {
+      const res = await fetch("/api/publish", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}` },
+        body: JSON.stringify(payload),
+      });
+      const json = await res.json();
+      if (!res.ok) throw new Error(json.error || "Failed");
+      statusP.textContent = "Published! It will go live at the scheduled time.";
+      (document.getElementById("publish-form") as HTMLFormElement).reset();
+      slugInput.dataset.touched = "false";
+    } catch (err: any) {
+      statusP.textContent = `Error: ${err.message}. (The Publish tool needs a GitHub token configured — see PIPELINE.md.)`;
+    }
+  });
 
   checkSession();
 </script>

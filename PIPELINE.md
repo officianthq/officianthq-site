@@ -1,43 +1,35 @@
 # Officiant HQ — Status & Pipeline
 
-## Live now
-- Site: https://officianthq.space (Vercel, auto-deploys on push to `main`)
-- GitHub: https://github.com/officianthq/officianthq-site (private)
-- Supabase project: `officianthq's Project` (id `ohowojdrzhusefoyacnt`) — comments table live, 86 seed comments across all 22 published articles
-- Gumroad products created (name/price/description done, **file upload still needed manually** — see below):
-  - Wedding Ceremony Script Bundle — $19 — https://gumroad.com/products/hafmam/edit/content
-  - First-Time Officiant Checklist & Timeline Kit — $9 — https://gumroad.com/products/lcmprp/edit/content
-  - Complete Officiant Bundle — $24 — https://gumroad.com/products/uhhsg/edit/content
+## Live now ✅
+- Site: https://officianthq.space — live, clean URLs working
+- GitHub / Vercel: auto-deploy pipeline working
+- Gumroad products created (name/price/description); Script Bundle's real buy link is wired in
+- Comments: Supabase-backed, redesigned UI, 86 seed comments live
+- **New this batch (committed locally as `8a71e45`, needs your copy+push):**
+  - **Article & product images** — every article and product page now has a relevant Pexels photo (hero image + card thumbnails), with photo credit. Cached in `src/data/images.json` so it doesn't re-fetch on every build. To fetch images for new articles later: `PEXELS_API_KEY=<key> node scripts/fetch-images.mjs` (key is also stored in Vercel env vars now).
+  - **Traffic analytics** — a first-party pageview tracker fires on every page load, and `/admin` has a new "Traffic" tab with Daily(30d)/Weekly(12mo)/Monthly(12mo) bar charts, total/7-day/today stat tiles, and top pages/referrers. Starts collecting data the moment this deploys — there's no historical data before that.
+  - **Admin "Publish" tab (real CMS)** — a form in `/admin` to write a new article and schedule it, which commits directly to GitHub and triggers a deploy. **Needs one more setup step from you** (below) before it will actually work.
+  - **Admin "SEO" tab** — shows the technical SEO checklist and current Gumroad links at a glance.
 
-## Known bug — fix committed locally, needs push
-`vercel.json` (cleanUrls) was added to fix a 404 on all article URLs (pages only resolved at `.html`). Committed locally as `619feb3`; **run `git push origin main` from `E:\Claude\Projects\officianthq`** to ship it, then Vercel will auto-redeploy in ~20s.
+## ⚠️ Blocked on Supabase's own outage
+Supabase's dashboard had a live platform incident while I was working (their own status banner confirmed it) — I could not reliably run the analytics table SQL through their web editor; it kept truncating/losing my input. **The table hasn't been created yet.** Once Supabase is stable, run this once in their SQL Editor (Project → SQL Editor → New query), paste and run `supabase/schema-analytics.sql`. Until that table exists, the Traffic tab will show "not set up yet."
 
-## Immediate to-do (you)
-1. **Push the pending fix above.**
-2. **Upload the 2 product files to Gumroad** (docx files are in `products-src/`), then set the 3 real Gumroad URLs in `src/config.ts` (`GUMROAD_SCRIPTS`, `GUMROAD_CHECKLIST`, `GUMROAD_BUNDLE`), commit, push.
-3. **Publish the 3 Gumroad products** (currently drafts — "not currently for sale").
-4. Submit `https://officianthq.space/sitemap-index.xml` to Google Search Console.
+## Remaining to-do (you)
 
-## Admin panel — what exists
-`/admin` on the live site: password-gated (Supabase Auth email/password) dashboard to view and delete comments across all articles. **You need to create the admin login yourself**: Supabase dashboard → Authentication → Users → Add user (use your email + a password), then log in at officianthq.space/admin with those credentials.
+1. **Copy the updated project folder and push** (same as before — copy fresh from `E:\Claude\Projects\officianthq`, then `git pull origin main --no-rebase` and `git push origin main`).
+2. **Run the analytics table SQL** once Supabase is stable (see above).
+3. **Set up the admin Publish tab fully** — it needs a `GITHUB_TOKEN` env var in Vercel with repo write access, which I deliberately did not create myself (handling a live write-access token isn't something I do without you directly generating and entering it):
+   - GitHub → Settings → Developer settings → Personal access tokens → Generate new token (classic), scope: `repo`
+   - Vercel → officianthq project → Settings → Environment Variables → Add: Key `GITHUB_TOKEN`, paste the token, save
+   - Redeploy — after that, the Publish tab in `/admin` works end-to-end with no other tools needed
+4. **Upload the 2 remaining product files to Gumroad** (docx files in `products-src/`) and publish all 3 products (still drafts).
+5. **Create your admin login**: Supabase → Authentication → Users → Add user (your email + password) → log in at officianthq.space/admin.
+6. Submit `https://officianthq.space/sitemap-index.xml` to Google Search Console.
 
-What it does NOT do (by design, to keep the site static/fast/cheap):
-- No article CRUD — articles are edited via git (markdown files in `src/content/blog/`), not a web UI. This is normal for a static site and keeps zero hosting cost beyond Supabase's free tier.
-- No Gumroad price/URL editing from the admin — those live in `src/config.ts`.
-
-If you want true no-code article editing later, the realistic upgrade path is a headless CMS with git-based publishing (e.g. Decap CMS) wired to the GitHub repo — a separate, scoped project.
+## Article length — in progress
+You're right that the current articles (~600-900 words) are too thin to rank for competitive terms. I'm expanding the target to **1,800-2,500+ words** (deeper examples, FAQs, sub-sections) for new articles going forward, and will work through rewriting the existing 22 in the same pass as writing the remaining ~118 keywords. This is the single biggest remaining piece of work — realistically spans multiple sessions, not one sitting.
 
 ## Content pipeline
-- 150 keyword plan: `content-plan/keyword-map.csv`
-- 27 articles written so far (22 published, 5 future-dated/scheduled: Jul 20 – Aug 17, 2026)
-- ~123 keywords remain unwritten
-- Scheduling mechanism: `.github/workflows/daily-redeploy.yml` needs a `VERCEL_DEPLOY_HOOK_URL` GitHub secret to auto-publish future-dated posts daily. **Not yet set up** — create a Deploy Hook in Vercel (Project Settings → Git → Deploy Hooks) and add it as a repo secret.
-
-## Comments system
-- Real, working: Supabase-backed, public read/insert, admin-only update/delete (RLS enforced)
-- Comment form is live on every article page
-- 86 seed comments (3-5 per published article + 1-2 in-character "Officiant HQ" author replies) already inserted
-- Schema: `supabase/schema.sql` — already applied to the live project
-
-## Next content batch (recommended order, ~15-20 articles at a time)
-State law guides are the fastest to rank (low competition, clear search intent) — prioritize the remaining ~40 states before moving to the rest of the ceremony-planning/nerves-delivery keywords in `content-plan/keyword-map.csv`.
+- 150-keyword plan: `content-plan/keyword-map.csv`
+- 27 articles written (22 published, 5 scheduled)
+- Scheduling: `.github/workflows/daily-redeploy.yml` + Vercel Deploy Hook — publishes future-dated posts automatically

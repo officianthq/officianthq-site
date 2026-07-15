@@ -3,7 +3,7 @@ export const SITE_URL = "https://officianthq.space";
 export const SITE_NAME = "Officiant HQ";
 export const SITE_TAGLINE = "Scripts, checklists, and calm guidance for first-time wedding officiants";
 
-// Gumroad product URLs — replace with your real Gumroad links after uploading.
+// Gumroad product URLs.
 export const GUMROAD_SCRIPTS = "https://authorityaid.gumroad.com/l/hafmam";
 export const GUMROAD_CHECKLIST = "https://authorityaid.gumroad.com/l/lcmprp";
 export const GUMROAD_BUNDLE = "https://authorityaid.gumroad.com/l/uhhsg";

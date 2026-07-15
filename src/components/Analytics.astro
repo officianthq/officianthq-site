@@ -1,0 +1,31 @@
+---
+// Lightweight first-party pageview tracker. Fires once per page load.
+---
+<script>
+  import { supabase } from "../lib/supabase";
+
+  function getUtmSource() {
+    try {
+      return new URLSearchParams(window.location.search).get("utm_source");
+    } catch {
+      return null;
+    }
+  }
+
+  async function track() {
+    if (!supabase) return;
+    // Skip admin pages from public traffic stats.
+    if (window.location.pathname.startsWith("/admin")) return;
+    try {
+      await supabase.from("pageviews").insert({
+        path: window.location.pathname,
+        referrer: document.referrer || null,
+        utm_source: getUtmSource(),
+      });
+    } catch {
+      // Silently ignore — analytics should never break the page.
+    }
+  }
+
+  track();
+</script>
