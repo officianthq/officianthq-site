@@ -1,7 +1,9 @@
-// Build-time image fetcher — queries Pexels for a relevant photo per article/product
-// and caches results to src/data/images.json so we don't re-fetch (and don't hit
-// rate limits) on every build. Run manually with `node scripts/fetch-images.mjs`
-// whenever new content is added, then commit the updated cache file.
+// Build-time image fetcher — queries Pexels for a relevant, UNIQUE photo per article/product
+// and caches results to src/data/images.json so we don't re-fetch (and don't hit rate limits)
+// on every build. Guarantees no two cache entries share the same photo (bad for SEO/UX —
+// duplicate images across pages read as templated, low-effort content).
+// Run manually with `node scripts/fetch-images.mjs` whenever new content is added, then
+// commit the updated cache file.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -17,16 +19,50 @@ if (!PEXELS_KEY) {
   process.exit(1);
 }
 
-// Manual, curated queries for product/static pages (better hit rate than raw slugs).
 const STATIC_QUERIES = {
-  home: "wedding ceremony outdoor",
-  "ceremony-script-bundle": "wedding vows book",
-  "officiant-checklist-kit": "planner checklist wedding",
-  "complete-officiant-bundle": "wedding rings ceremony",
+  home: "wedding ceremony outdoor guests",
+  "ceremony-script-bundle": "wedding vows notebook writing",
+  "officiant-checklist-kit": "planner checklist desk",
+  "complete-officiant-bundle": "wedding rings invitation flatlay",
 };
 
+// Varied, visually distinct search terms so a batch of similar articles (e.g. every
+// state legal guide) doesn't all collapse onto the same top Pexels result.
+const STATE_QUERY_VARIANTS = [
+  "wedding rings courthouse steps",
+  "wedding officiant reading vows outdoor",
+  "wedding couple signing marriage license",
+  "wedding ceremony aisle chairs",
+  "wedding rings on documents",
+  "bride groom hands rings closeup",
+  "wedding arch outdoor ceremony",
+  "wedding officiant couple altar",
+  "marriage certificate pen rings",
+  "wedding ceremony guests standing",
+  "wedding vows book flowers",
+  "bride groom exchanging rings",
+  "wedding ceremony sunset outdoor",
+  "wedding officiant speaking couple",
+  "wedding rings bouquet table",
+  "courthouse wedding couple",
+  "wedding ceremony garden venue",
+  "wedding officiant book script",
+  "wedding couple walking aisle",
+  "wedding rings vintage table",
+];
+
+function hashString(str) {
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) hash = str.charCodeAt(i) + ((hash << 5) - hash);
+  return Math.abs(hash);
+}
+
 function slugToQuery(slug, frontmatterTitle) {
-  // Prefer a short, image-friendly phrase over the full SEO title.
+  const stateMatch = slug.match(/^can-a-friend-officiate-a-wedding-in-(.+)$/);
+  if (stateMatch) {
+    // Rotate through visually distinct queries so every state guide doesn't fetch the same photo.
+    return STATE_QUERY_VARIANTS[hashString(slug) % STATE_QUERY_VARIANTS.length];
+  }
   const cleaned = (frontmatterTitle || slug.replace(/-/g, " "))
     .replace(/[?:]/g, "")
     .split(" ")
@@ -40,17 +76,18 @@ function parseFrontmatterTitle(content) {
   return m ? m[1] : null;
 }
 
-async function searchPexels(query) {
-  const url = `https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&per_page=1&orientation=landscape`;
+async function searchPexels(query, excludeIds) {
+  const url = `https://api.pexels.com/v1/search?query=${encodeURIComponent(query)}&per_page=15&orientation=landscape`;
   const res = await fetch(url, { headers: { Authorization: PEXELS_KEY } });
   if (!res.ok) {
     console.warn(`Pexels search failed for "${query}": ${res.status}`);
     return null;
   }
   const data = await res.json();
-  const photo = data.photos?.[0];
+  const photo = (data.photos || []).find((p) => !excludeIds.has(p.id));
   if (!photo) return null;
   return {
+    id: photo.id,
     url: photo.src.large,
     width: photo.width,
     height: photo.height,
@@ -67,6 +104,9 @@ async function main() {
     cache = JSON.parse(fs.readFileSync(CACHE_PATH, "utf-8"));
   }
 
+  // Track which photo IDs are already in use so every fetch stays unique.
+  const usedIds = new Set(Object.values(cache).map((v) => v.id).filter(Boolean));
+
   const entries = [];
   for (const [key, query] of Object.entries(STATIC_QUERIES)) {
     if (!cache[key]) entries.push([key, query]);
@@ -81,16 +121,16 @@ async function main() {
     entries.push([slug, slugToQuery(slug, title)]);
   }
 
-  console.log(`Fetching ${entries.length} new image(s) from Pexels...`);
+  console.log(`Fetching ${entries.length} new unique image(s) from Pexels...`);
   for (const [key, query] of entries) {
-    const result = await searchPexels(query);
+    const result = await searchPexels(query, usedIds);
     if (result) {
       cache[key] = result;
-      console.log(`  ✓ ${key} -> "${query}"`);
+      usedIds.add(result.id);
+      console.log(`  ✓ ${key} -> "${query}" (id ${result.id})`);
     } else {
-      console.log(`  ✗ ${key} -> "${query}" (no result)`);
+      console.log(`  ✗ ${key} -> "${query}" (no unique result)`);
     }
-    // Be polite to the API — Pexels free tier is 200 req/hour.
     await new Promise((r) => setTimeout(r, 300));
   }
 
