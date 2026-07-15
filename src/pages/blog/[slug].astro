@@ -17,9 +17,18 @@ const { Content } = await render(post);
 const catName = CATEGORIES[post.data.category];
 const url = `${SITE_URL}/blog/${post.id}`;
 
-const related = (await getPublishedPosts())
-  .filter((p) => p.id !== post.id && p.data.category === post.data.category)
-  .slice(0, 3);
+// Every article in a category links to the next 3 in a fixed round-robin cycle
+// (wrapping at the end). This guarantees every article receives exactly 3 inbound
+// "Keep reading" links — from the 3 articles before it in the cycle — with zero
+// orphans, unlike a hash/random pick which inevitably misses a few by chance.
+const cycle = (await getPublishedPosts())
+  .filter((p) => p.data.category === post.data.category)
+  .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+const selfIndex = cycle.findIndex((p) => p.id === post.id);
+const related =
+  cycle.length >= 4
+    ? [1, 2, 3].map((offset) => cycle[(selfIndex + offset) % cycle.length])
+    : cycle.filter((p) => p.id !== post.id);
 
 const heroImage = getImage(post.id);
 
