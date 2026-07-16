@@ -148,6 +148,18 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
       }
       .cta-box h3 { margin-top: 0; }
     </style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6RS3FVCN8M"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-6RS3FVCN8M');
+</script>
+
+
   </head>
   <body>
     <header class="site">
@@ -202,7 +214,7 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
         </div>
       </div>
       <div class="wrap" style="margin-top:1.5rem; opacity:.7;">
-        © {new Date().getFullYear()} {SITE_NAME}. Not legal advice — always confirm officiant requirements with your county clerk.
+       Copyright © {new Date().getFullYear()} {SITE_NAME}. Not legal advice — always confirm officiant requirements with your county clerk.
       </div>
     </footer>
     <Analytics />
