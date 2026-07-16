@@ -154,14 +154,11 @@ const { slug } = Astro.props;
         <div class="comment-body">
           <div class="comment-head">
             ${c.is_author ? '<span class="author-pill">Officiant HQ Team</span>' : `<span class="comment-author">${esc(c.author_name)}</span>`}
-            <span class="comment-date">${date(c.created_at)}</span>
           </div>
           <p class="comment-text">${esc(c.body)}</p>
         </div>
       </div>`;
   }
-
-  const date = (d: string) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
 
   function render(comments: any[]) {
     countEl.textContent = comments.length ? `(${comments.length})` : "";
