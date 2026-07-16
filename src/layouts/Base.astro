@@ -3,6 +3,7 @@ import { SITE_URL, SITE_NAME, CATEGORIES } from "../config";
 import Analytics from "../components/Analytics.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getImage } from "../lib/images";
+import { getSiteSetting } from "../lib/siteSettings";
 interface Props {
   title: string;
   description: string;
@@ -14,6 +15,7 @@ interface Props {
 const { title, description, jsonLd = [], ogType = "website", noindex = false, ogImage } = Astro.props;
 const canonical = new URL(Astro.url.pathname.replace(/\.html$/, ""), SITE_URL).href;
 const resolvedOgImage = ogImage || getImage("home")?.url;
+const pinterestVerification = await getSiteSetting("pinterest_verification_code");
 ---
 <html lang="en">
   <head>
@@ -34,6 +36,7 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
+    {pinterestVerification && <meta name="p:domain_verify" content={pinterestVerification} />}
     <link rel="sitemap" href="/sitemap-index.xml" />
     {jsonLd.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />

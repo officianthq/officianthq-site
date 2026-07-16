@@ -316,6 +316,22 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
           <button type="submit" class="sans" style="margin-top:.6rem; background:none; border:1px solid var(--border); border-radius:6px; padding:.5rem 1rem; cursor:pointer;">Save</button>
           <span id="ga-status" class="muted" style="margin-left:.6rem; font-size:.85rem;"></span>
         </form>
+
+        <h3 class="sans" style="margin-top:2rem;">Pinterest verification</h3>
+        <p class="muted">
+          Paste the verification code Pinterest gives you (Settings → Claim → Claim website →
+          "Add HTML tag" method — just the code inside <code>content="..."</code>, not the whole
+          tag). Unlike GA above, this one bakes into the page HTML at build time, so it takes
+          effect on the next deploy (automatic within 4 hours, or trigger a manual redeploy in
+          Vercel for it to apply immediately).
+        </p>
+        <form id="pinterest-form" class="sans" style="max-width:24rem;">
+          <label class="sans">Verification code
+            <input type="text" id="pinterest-id" placeholder="abcdef1234567890abcdef1234567890" class="sans" />
+          </label>
+          <button type="submit" class="sans" style="margin-top:.6rem; background:none; border:1px solid var(--border); border-radius:6px; padding:.5rem 1rem; cursor:pointer;">Save</button>
+          <span id="pinterest-status" class="muted" style="margin-left:.6rem; font-size:.85rem;"></span>
+        </form>
       </section>
 
       <!-- PROFILE TAB -->
@@ -515,7 +531,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       if (name === "analytics") loadAnalytics(currentRange);
       if (name === "publish") loadPublishList();
       if (name === "profile") loadProfile();
-      if (name === "seo") loadGaSetting();
+      if (name === "seo") { loadGaSetting(); loadPinterestSetting(); }
     });
   });
 
@@ -1017,6 +1033,29 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       .from("site_settings")
       .upsert({ key: "ga_measurement_id", value: id }, { onConflict: "key" });
     statusEl.textContent = error ? error.message : "Saved.";
+  });
+
+  // --- SEO tab: Pinterest verification setting ---
+  async function loadPinterestSetting() {
+    if (!supabase) return;
+    const { data } = await supabase
+      .from("site_settings")
+      .select("value")
+      .eq("key", "pinterest_verification_code")
+      .maybeSingle();
+    (document.getElementById("pinterest-id") as HTMLInputElement).value = data?.value || "";
+  }
+
+  document.getElementById("pinterest-form")?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!supabase) return;
+    const statusEl = document.getElementById("pinterest-status")!;
+    const code = (document.getElementById("pinterest-id") as HTMLInputElement).value.trim();
+    statusEl.textContent = "Saving…";
+    const { error } = await supabase
+      .from("site_settings")
+      .upsert({ key: "pinterest_verification_code", value: code }, { onConflict: "key" });
+    statusEl.textContent = error ? error.message : "Saved — takes effect on the next deploy.";
   });
 
   // --- Profile ---
