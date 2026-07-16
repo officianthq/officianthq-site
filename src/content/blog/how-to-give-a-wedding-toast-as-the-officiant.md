@@ -1,7 +1,7 @@
 ---
 title: "Should the Officiant Give a Toast at the Reception?"
 description: "A guide for officiants on whether and how to give a reception toast, including how it should differ from the ceremony remarks."
-pubDate: 2026-07-28T10:09:09.450Z
+pubDate: 2026-07-16T02:32:55.563Z
 category: nerves-delivery
 product: checklist
 ---

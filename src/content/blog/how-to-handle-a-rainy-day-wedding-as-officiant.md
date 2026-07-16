@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Rainy Day Wedding as Officiant"
 description: "Practical guidance for officiants when rain disrupts an outdoor wedding, from staying calm to adjusting your delivery for a last-minute indoor move."
-pubDate: 2026-08-02T18:09:09.450Z
+pubDate: 2026-07-16T03:04:55.563Z
 category: ceremony-planning
 product: checklist
 ---

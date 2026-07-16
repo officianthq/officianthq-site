@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Colorado?"
 description: "Yes — a complete guide to Colorado's requirements for a friend or family member officiating a wedding, including its self-solemnization option."
-pubDate: 2026-08-05T18:09:09.450Z
+pubDate: 2026-07-16T03:22:55.563Z
 category: legal-ordination
 product: checklist
 ---

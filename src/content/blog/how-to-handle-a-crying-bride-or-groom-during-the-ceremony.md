@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Crying Bride or Groom During the Ceremony"
 description: "A calm, practical guide for wedding officiants on supporting an emotional couple mid-ceremony without derailing the flow or making it awkward."
-pubDate: 2026-07-23T06:09:09.450Z
+pubDate: 2026-07-16T02:01:55.563Z
 category: nerves-delivery
 product: checklist
 faq:

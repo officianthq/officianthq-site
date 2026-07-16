@@ -1,7 +1,7 @@
 ---
 title: "How to Project Your Voice Outdoors as a Wedding Officiant"
 description: "Practical techniques for officiants to be heard clearly at outdoor weddings, with or without a microphone, including wind and crowd-noise strategies."
-pubDate: 2026-07-22T14:09:09.450Z
+pubDate: 2026-07-16T01:57:55.563Z
 category: nerves-delivery
 product: checklist
 faq:

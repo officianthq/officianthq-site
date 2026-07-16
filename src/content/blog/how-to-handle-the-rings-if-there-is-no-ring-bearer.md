@@ -1,7 +1,7 @@
 ---
 title: "How to Handle the Rings If There's No Ring Bearer"
 description: "Practical options for wedding officiants when a couple has no ring bearer, from holding the rings yourself to alternative ring-exchange logistics."
-pubDate: 2026-07-23T10:09:09.450Z
+pubDate: 2026-07-16T02:02:55.563Z
 category: ceremony-planning
 product: checklist
 ---

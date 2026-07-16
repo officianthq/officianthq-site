@@ -5,7 +5,7 @@ import ProductCta from "../../components/ProductCta.astro";
 import PostCard from "../../components/PostCard.astro";
 import Comments from "../../components/Comments.astro";
 import { CATEGORIES, SITE_URL, SITE_NAME } from "../../config";
-import { getPublishedPosts, formatDate } from "../../utils";
+import { getPublishedPosts } from "../../utils";
 import { getImage } from "../../lib/images";
 
 export async function getStaticPaths() {
@@ -73,7 +73,7 @@ if (post.data.faq?.length) {
     </div>
     <article>
       <h1>{post.data.title}</h1>
-      <p class="postmeta">Published {formatDate(post.data.pubDate)} · {catName}</p>
+      <p class="postmeta">{catName}</p>
       {heroImage && (
         <figure style="margin:1.5rem 0;">
           <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; display:block;" />

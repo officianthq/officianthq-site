@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Utah?"
 description: "Yes — a complete guide to Utah's requirements for a friend or family member officiating a wedding, including its notably generous license validity window."
-pubDate: 2026-07-21T14:09:09.450Z
+pubDate: 2026-07-16T01:51:55.563Z
 category: legal-ordination
 product: checklist
 ---

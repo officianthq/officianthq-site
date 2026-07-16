@@ -1,7 +1,7 @@
 ---
 title: "How to Feel Confident Officiating a Wedding for the First Time"
 description: "A practical mindset and preparation guide for building genuine confidence before your first time officiating a wedding."
-pubDate: 2026-08-04T02:09:09.450Z
+pubDate: 2026-07-16T03:12:55.563Z
 category: nerves-delivery
 product: checklist
 ---

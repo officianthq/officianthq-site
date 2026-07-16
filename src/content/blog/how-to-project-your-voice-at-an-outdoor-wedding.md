@@ -1,7 +1,7 @@
 ---
 title: "How to Project Your Voice at an Outdoor Wedding (Without a Microphone)"
 description: "Practical vocal techniques for wedding officiants speaking outdoors without amplification, covering breathing, projection, and pacing for windy or open-air venues."
-pubDate: 2026-07-20T10:09:09.450Z
+pubDate: 2026-07-16T01:44:55.563Z
 category: nerves-delivery
 product: scripts
 faq:

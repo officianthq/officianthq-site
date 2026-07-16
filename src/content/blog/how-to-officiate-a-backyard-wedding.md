@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Backyard Wedding"
 description: "A practical guide for officiants handling the specific logistics of backyard weddings, from sound and seating to weather backup plans."
-pubDate: 2026-07-29T14:09:09.450Z
+pubDate: 2026-07-16T02:39:55.563Z
 category: ceremony-planning
 product: checklist
 ---

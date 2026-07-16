@@ -71,16 +71,43 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
         border-bottom: 1px solid var(--border);
         font-family: "Segoe UI", system-ui, sans-serif;
       }
-      header.site .wrap { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; padding-top: .9rem; padding-bottom: .9rem; }
+      header.site .wrap { display: flex; align-items: center; gap: 1.5rem; padding-top: .9rem; padding-bottom: .9rem; position: relative; }
       .logo { font-weight: 700; font-size: 1.25rem; color: var(--ink); text-decoration: none; }
       .logo span { color: var(--accent); }
-      nav.main { display: flex; gap: 1.1rem; flex-wrap: wrap; margin-left: auto; }
+      .nav-toggle {
+        display: none; margin-left: auto; background: none; border: 1px solid var(--border);
+        border-radius: 8px; width: 2.4rem; height: 2.4rem; cursor: pointer; padding: 0;
+        align-items: center; justify-content: center;
+      }
+      .nav-toggle span, .nav-toggle span::before, .nav-toggle span::after {
+        display: block; width: 1.2rem; height: 2px; background: var(--ink); position: relative;
+        transition: transform .2s, opacity .2s;
+      }
+      .nav-toggle span::before, .nav-toggle span::after { content: ""; position: absolute; left: 0; }
+      .nav-toggle span::before { top: -6px; }
+      .nav-toggle span::after { top: 6px; }
+      .nav-toggle[aria-expanded="true"] span { background: transparent; }
+      .nav-toggle[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+      .nav-toggle[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+      nav.main { display: flex; gap: 1.1rem; flex-wrap: wrap; margin-left: auto; align-items: center; }
       nav.main a { text-decoration: none; color: var(--ink-soft); font-size: .95rem; }
       nav.main a:hover { color: var(--accent-dark); }
       nav.main a.cta {
         background: var(--accent); color: #fff; padding: .35rem .9rem; border-radius: 999px;
       }
       nav.main a.cta:hover { background: var(--accent-dark); color: #fff; }
+      @media (max-width: 720px) {
+        .nav-toggle { display: flex; }
+        nav.main {
+          display: none; position: absolute; top: 100%; left: 0; right: 0; margin: 0;
+          background: #fff; border-bottom: 1px solid var(--border); flex-direction: column;
+          align-items: stretch; gap: 0; padding: .5rem 1.25rem 1rem; box-shadow: 0 8px 16px rgba(43,37,64,.08);
+          z-index: 20;
+        }
+        nav.main.open { display: flex; }
+        nav.main a { padding: .7rem 0; border-bottom: 1px solid var(--border); font-size: 1rem; }
+        nav.main a.cta { text-align: center; margin-top: .6rem; border-bottom: none; }
+      }
       main { padding: 2.5rem 0 4rem; }
       .btn {
         display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
@@ -106,7 +133,10 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
       .postmeta { color: var(--ink-soft); font-size: .9rem; font-family: "Segoe UI", system-ui, sans-serif; }
       article h2 { border-bottom: 2px solid var(--bg-alt); padding-bottom: .25em; }
       blockquote { border-left: 4px solid var(--accent); margin: 1.5em 0; padding: .5em 1.2em; background: var(--bg-alt); font-style: italic; }
-      table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+      table {
+        border-collapse: collapse; width: 100%; font-size: .95rem;
+        display: block; overflow-x: auto; -webkit-overflow-scrolling: touch;
+      }
       th, td { border: 1px solid var(--border); padding: .5rem .7rem; text-align: left; }
       th { background: var(--bg-alt); font-family: "Segoe UI", system-ui, sans-serif; }
       .cta-box {
@@ -120,7 +150,10 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
     <header class="site">
       <div class="wrap">
         <a class="logo" href="/">Officiant<span>HQ</span></a>
-        <nav class="main">
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+        </button>
+        <nav class="main" id="main-nav">
           <a href="/blog">Guides</a>
           {Object.entries(CATEGORIES).map(([slug, name]) => (
             <a href={`/${slug}`}>{name}</a>
@@ -129,6 +162,20 @@ const resolvedOgImage = ogImage || getImage("home")?.url;
         </nav>
       </div>
     </header>
+    <script>
+      const navToggle = document.getElementById("nav-toggle");
+      const mainNav = document.getElementById("main-nav");
+      navToggle?.addEventListener("click", () => {
+        const isOpen = mainNav?.classList.toggle("open");
+        navToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      });
+      mainNav?.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mainNav.classList.remove("open");
+          navToggle?.setAttribute("aria-expanded", "false");
+        });
+      });
+    </script>
     <main>
       <div class="wrap">
         <slot />

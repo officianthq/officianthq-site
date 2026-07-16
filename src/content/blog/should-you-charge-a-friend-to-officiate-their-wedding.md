@@ -1,7 +1,7 @@
 ---
 title: "Should You Charge a Friend to Officiate Their Wedding?"
 description: "A guide for first-time officiants on whether to accept payment from a friend or family member, including etiquette around honorariums and gifts."
-pubDate: 2026-08-01T06:09:09.450Z
+pubDate: 2026-07-16T02:55:55.563Z
 category: legal-ordination
 product: checklist
 faq:

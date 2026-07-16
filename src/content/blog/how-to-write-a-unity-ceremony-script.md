@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Unity Ceremony Script (Sand, Candle, and More)"
 description: "A practical guide for officiants on scripting unity rituals — sand ceremonies, unity candles, and other symbolic moments — with example wording."
-pubDate: 2026-07-27T06:09:09.450Z
+pubDate: 2026-07-16T02:25:55.563Z
 category: scripts-wording
 product: scripts
 faq:

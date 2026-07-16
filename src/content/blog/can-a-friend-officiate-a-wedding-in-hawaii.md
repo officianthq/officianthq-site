@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Hawaii?"
 description: "Yes — a complete guide to Hawaii's requirements for a friend or family member officiating a wedding, including its unique marriage license process."
-pubDate: 2026-07-27T02:09:09.450Z
+pubDate: 2026-07-16T02:24:55.563Z
 category: legal-ordination
 product: checklist
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Public Speaking Tips for Wedding Officiants"
 description: "A complete public speaking guide for wedding officiants — pacing, eye contact, vocal variety, body language, and rehearsal techniques, even with zero speaking experience."
-pubDate: 2026-07-16T06:09:09.450Z
+pubDate: 2026-07-16T01:19:55.563Z
 category: nerves-delivery
 product: scripts
 faq:

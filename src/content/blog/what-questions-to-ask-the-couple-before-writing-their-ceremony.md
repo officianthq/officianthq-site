@@ -1,7 +1,7 @@
 ---
 title: "What Questions to Ask the Couple Before Writing Their Ceremony"
 description: "A complete question list for officiants to use in a pre-ceremony interview with the couple, covering tone, story, and structure preferences."
-pubDate: 2026-07-29T22:09:09.450Z
+pubDate: 2026-07-16T02:41:55.563Z
 category: scripts-wording
 product: scripts
 ---

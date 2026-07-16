@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in North Carolina?"
 description: "Yes — here's what North Carolina requires for a friend or family member to legally officiate a wedding."
-pubDate: 2026-07-17T22:09:09.450Z
+pubDate: 2026-07-16T01:29:55.563Z
 category: legal-ordination
 product: checklist
 ---

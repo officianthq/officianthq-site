@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Destination Wedding"
 description: "A practical guide for officiants handling the unique logistics of destination weddings, from travel and legal paperwork to venue-specific challenges."
-pubDate: 2026-07-27T22:09:09.450Z
+pubDate: 2026-07-16T02:29:55.563Z
 category: ceremony-planning
 product: checklist
 faq:

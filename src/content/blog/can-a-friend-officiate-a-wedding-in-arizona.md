@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Arizona?"
 description: "Yes — a full breakdown of Arizona's requirements for a friend or family member officiating a wedding, including its unusually short license window."
-pubDate: 2026-07-18T22:09:09.450Z
+pubDate: 2026-07-16T01:35:55.563Z
 category: legal-ordination
 product: checklist
 faq:

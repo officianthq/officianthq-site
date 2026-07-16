@@ -1,7 +1,7 @@
 ---
 title: "Officiant vs. Minister vs. Celebrant: What's the Difference?"
 description: "A clear explanation of the different titles used for people who perform wedding ceremonies, and what they mean for a friend officiating."
-pubDate: 2026-08-03T02:09:09.450Z
+pubDate: 2026-07-16T03:06:55.563Z
 category: legal-ordination
 product: checklist
 faq:

@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Blended-Family Wedding as the Officiant"
 description: "Practical guidance for officiants on writing and delivering a ceremony that thoughtfully includes children, exes, and blended-family dynamics."
-pubDate: 2026-07-24T18:09:09.450Z
+pubDate: 2026-07-16T02:10:55.563Z
 category: ceremony-planning
 product: scripts
 ---
