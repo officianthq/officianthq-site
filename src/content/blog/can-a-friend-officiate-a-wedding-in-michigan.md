@@ -35,7 +35,7 @@ Michigan has 83 counties, and while the state-level requirements are consistent,
 
 **What if the couple applied for their license in a different county than where the wedding is happening?** Michigan marriage licenses issued by any county clerk in the state are valid for a ceremony anywhere in Michigan, so this isn't usually an issue — just confirm the return address matches the issuing county.
 
-**Is there anything unique about Michigan's declaration of intent wording?** No — Michigan doesn't mandate specific language for the declaration of intent or pronouncement, so you have full flexibility in how you phrase these moments. See our guide on [wedding pronouncement wording](/wedding-pronouncement-wording-examples) for options.
+**Is there anything unique about Michigan's declaration of intent wording?** No — Michigan doesn't mandate specific language for the declaration of intent or pronouncement, so you have full flexibility in how you phrase these moments. See our guide on [wedding pronouncement wording](/blog/wedding-pronouncement-wording-examples) for options.
 
 ## Bottom line
 

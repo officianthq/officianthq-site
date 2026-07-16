@@ -6,7 +6,7 @@ category: scripts-wording
 product: scripts
 ---
 
-If you're looking for the full approach to planning and structuring an interfaith ceremony — the conversation with the couple, researching traditions properly, deciding how much to blend — see our complete guide on [officiating a multi-faith or interfaith wedding](/how-to-handle-a-multi-faith-or-interfaith-wedding). This guide focuses specifically on ready-to-adapt wording once you've settled on your approach.
+If you're looking for the full approach to planning and structuring an interfaith ceremony — the conversation with the couple, researching traditions properly, deciding how much to blend — see our complete guide on [officiating a multi-faith or interfaith wedding](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding). This guide focuses specifically on ready-to-adapt wording once you've settled on your approach.
 
 ## A shared, tradition-neutral opening
 

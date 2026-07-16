@@ -19,7 +19,7 @@ Nervousness before officiating isn't a sign you're unprepared or unsuited for th
 
 **Box breathing.** Inhale for 4 counts, hold for 4, exhale for 4, hold for 4. Repeating this cycle a few times right before the ceremony starts calms your nervous system more effectively than trying to simply "relax" through willpower alone.
 
-**Diaphragmatic breathing.** Slow, deep breaths from your stomach rather than shallow chest breathing both calms nerves and improves the vocal projection covered in our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant).
+**Diaphragmatic breathing.** Slow, deep breaths from your stomach rather than shallow chest breathing both calms nerves and improves the vocal projection covered in our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant).
 
 ## Practical preparation that reduces anxiety
 

@@ -17,13 +17,13 @@ One of the most common planning questions officiants face is simply: how long sh
 
 **Simpler or more casual ceremony**: 15-20 minutes, often trimming down remarks or skipping a formal reading.
 
-**Elopement or courthouse-style ceremony**: 5-15 minutes — see our guides on [elopements](/how-to-officiate-an-elopement) and [courthouse-style weddings](/how-to-officiate-a-city-hall-or-courthouse-wedding) for structure that fits this shorter format.
+**Elopement or courthouse-style ceremony**: 5-15 minutes — see our guides on [elopements](/blog/how-to-officiate-an-elopement) and [courthouse-style weddings](/blog/how-to-officiate-a-city-hall-or-courthouse-wedding) for structure that fits this shorter format.
 
 **Ceremony with multiple rituals** (unity ceremony, cultural or religious elements, interfaith blending): 30-40 minutes, since additional rituals genuinely add time beyond the core structure.
 
 ## Why length matters for guest experience
 
-Guests are typically standing or seated in one position, often outdoors or in formal attire, for the full duration of the ceremony — a ceremony that runs significantly longer than expected can start to lose the room's attention and comfort, regardless of how well-written the content is. This is especially relevant for [mixed-age audiences](/how-to-handle-a-mixed-age-wedding-audience) with young children or elderly guests.
+Guests are typically standing or seated in one position, often outdoors or in formal attire, for the full duration of the ceremony — a ceremony that runs significantly longer than expected can start to lose the room's attention and comfort, regardless of how well-written the content is. This is especially relevant for [mixed-age audiences](/blog/how-to-handle-a-mixed-age-wedding-audience) with young children or elderly guests.
 
 ## Signs a script might be running too long
 
@@ -45,7 +45,7 @@ If the couple hasn't specified a length preference, ask directly — some want a
 
 ## How guest count and venue affect the ideal length
 
-Larger, more formal venues can generally support a slightly longer ceremony without losing energy, since there's often more built-in structure (a longer aisle, more elaborate seating) that gives a longer ceremony room to breathe. Smaller, more intimate settings — see our guides on [micro weddings](/how-to-handle-a-micro-wedding-as-officiant) and [elopements](/how-to-officiate-an-elopement) — tend to feel most natural at the shorter end of the range, since the intimacy of the setting doesn't need an extended structure to feel significant.
+Larger, more formal venues can generally support a slightly longer ceremony without losing energy, since there's often more built-in structure (a longer aisle, more elaborate seating) that gives a longer ceremony room to breathe. Smaller, more intimate settings — see our guides on [micro weddings](/blog/how-to-handle-a-micro-wedding-as-officiant) and [elopements](/blog/how-to-officiate-an-elopement) — tend to feel most natural at the shorter end of the range, since the intimacy of the setting doesn't need an extended structure to feel significant.
 
 ## Length in hot or uncomfortable weather
 
@@ -53,6 +53,6 @@ For outdoor ceremonies in significant heat or cold, err toward the shorter end o
 
 ## Practicing your actual timing, not just estimating it
 
-The only reliable way to know your real ceremony length is a full out-loud read-through with a timer, including pauses — see our guide on [ceremony length and word count](/how-long-should-a-wedding-ceremony-script-be) for a detailed word-budget approach if you're building a script from scratch and want to hit a specific length target.
+The only reliable way to know your real ceremony length is a full out-loud read-through with a timer, including pauses — see our guide on [ceremony length and word count](/blog/how-long-should-a-wedding-ceremony-script-be) for a detailed word-budget approach if you're building a script from scratch and want to hit a specific length target.
 
 For ceremony templates in multiple lengths — short, standard, and extended — see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

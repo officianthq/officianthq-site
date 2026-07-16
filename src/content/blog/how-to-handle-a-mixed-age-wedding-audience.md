@@ -14,11 +14,11 @@ You can't fully control whether young children stay quiet and attentive during a
 
 **Keep the ceremony reasonably paced.** An overly long, slow-moving ceremony gives restless children (and their parents' patience) more time to become a distraction. Aim for a ceremony length that respects everyone's attention span — typically 15-25 minutes for most ceremonies.
 
-**Don't be thrown off by normal kid noise.** As covered in our guide on [handling guest interruptions](/what-to-do-if-a-guest-interrupts-the-ceremony), a crying baby or restless toddler is completely normal and shouldn't derail your composure or pacing.
+**Don't be thrown off by normal kid noise.** As covered in our guide on [handling guest interruptions](/blog/what-to-do-if-a-guest-interrupts-the-ceremony), a crying baby or restless toddler is completely normal and shouldn't derail your composure or pacing.
 
 ## Making sure older relatives can hear and follow along
 
-**Prioritize clear, well-paced projection.** Older guests are more likely to have some hearing difficulty, making clear enunciation and appropriate volume (or microphone use) especially important — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) for technique that applies indoors as well.
+**Prioritize clear, well-paced projection.** Older guests are more likely to have some hearing difficulty, making clear enunciation and appropriate volume (or microphone use) especially important — see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) for technique that applies indoors as well.
 
 **Avoid overly quiet or mumbled transitional moments.** It's easy to let your volume drop during quieter, more personal parts of the ceremony — be mindful that this can leave guests further back (often where older relatives are seated, if mobility affects their seating choice) unable to follow along.
 
@@ -48,6 +48,6 @@ Not every mixed-age situation is perfectly balanced — sometimes a guest list s
 
 ## Length considerations specific to a wide age range
 
-A ceremony that runs notably long can be harder on both very young children and elderly guests specifically — see our guide on [ceremony length](/how-long-should-a-wedding-ceremony-actually-be) and consider trimming toward the more efficient end of the range if you know the guest list spans a particularly wide age range.
+A ceremony that runs notably long can be harder on both very young children and elderly guests specifically — see our guide on [ceremony length](/blog/how-long-should-a-wedding-ceremony-actually-be) and consider trimming toward the more efficient end of the range if you know the guest list spans a particularly wide age range.
 
 For ceremony templates designed to work well across a broad guest audience, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

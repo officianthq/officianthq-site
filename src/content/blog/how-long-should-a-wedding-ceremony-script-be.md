@@ -51,7 +51,7 @@ This isn't a rigid formula — some couples want their remarks section to domina
 
 If your first draft comes in noticeably over your target length, trim in this order rather than cutting evenly across every section:
 
-**1. Remarks about the couple — tighten, don't cut entirely.** This section often accumulates the most "extra" material during drafting (multiple stories instead of one well-chosen one). See our guide on [writing remarks about the couple](/how-to-write-remarks-about-the-couple-as-officiant) for how to select the strongest single story rather than including several good ones.
+**1. Remarks about the couple — tighten, don't cut entirely.** This section often accumulates the most "extra" material during drafting (multiple stories instead of one well-chosen one). See our guide on [writing remarks about the couple](/blog/how-to-write-remarks-about-the-couple-as-officiant) for how to select the strongest single story rather than including several good ones.
 
 **2. Reduce the welcome to its essentials.** A warm two-sentence welcome does the job just as well as an elaborate five-sentence one — this section rarely needs to be long to be effective.
 
@@ -59,11 +59,11 @@ If your first draft comes in noticeably over your target length, trim in this or
 
 ## What to add if your script feels too thin
 
-If a short draft feels rushed or incomplete rather than intentionally brief, the highest-value additions are usually: one more specific, personal detail in your remarks about the couple (see our guide on [pre-ceremony interview questions](/what-questions-to-ask-the-couple-before-writing-their-ceremony) for how to gather this material), a brief reading if none is currently included, or a short blessing before the closing (see our guide on [writing a wedding blessing](/how-to-write-a-wedding-blessing)).
+If a short draft feels rushed or incomplete rather than intentionally brief, the highest-value additions are usually: one more specific, personal detail in your remarks about the couple (see our guide on [pre-ceremony interview questions](/blog/what-questions-to-ask-the-couple-before-writing-their-ceremony) for how to gather this material), a brief reading if none is currently included, or a short blessing before the closing (see our guide on [writing a wedding blessing](/blog/how-to-write-a-wedding-blessing)).
 
 ## Formatting choices that affect perceived length
 
-Beyond raw word count, how a script is formatted on the page affects how it feels to deliver. Generous line spacing, clear section breaks, and large, easy-to-scan print (see our guide on [memorizing vs. reading your script](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script)) all make a script of any length easier to deliver confidently — a well-formatted 1,500-word script often feels more manageable in the moment than a cramped 1,000-word one.
+Beyond raw word count, how a script is formatted on the page affects how it feels to deliver. Generous line spacing, clear section breaks, and large, easy-to-scan print (see our guide on [memorizing vs. reading your script](/blog/how-to-memorize-or-not-memorize-a-wedding-ceremony-script)) all make a script of any length easier to deliver confidently — a well-formatted 1,500-word script often feels more manageable in the moment than a cramped 1,000-word one.
 
 ## Already have a length in mind?
 

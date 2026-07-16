@@ -32,7 +32,7 @@ The goal is usually warmth and gentle remembrance, not sorrow that overtakes the
 
 ## Be prepared for an emotional reaction
 
-Even a brief mention of a deceased loved one can bring real emotion to the surface for the couple or guests — see our guide on [handling a crying bride or groom](/how-to-handle-a-crying-bride-or-groom-during-the-ceremony) for general guidance on staying calm and supportive if this moment brings tears.
+Even a brief mention of a deceased loved one can bring real emotion to the surface for the couple or guests — see our guide on [handling a crying bride or groom](/blog/how-to-handle-a-crying-bride-or-groom-during-the-ceremony) for general guidance on staying calm and supportive if this moment brings tears.
 
 ## Confirm timing and placement carefully
 

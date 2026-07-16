@@ -14,7 +14,7 @@ Bilingual ceremony needs vary widely — some couples want the entire ceremony d
 
 ## Common structures for bilingual ceremonies
 
-**Full sequential translation.** Each section is delivered first in one language, then repeated in the other. This is the most thorough option but roughly doubles ceremony length — see our guide on [ceremony length](/how-long-should-a-wedding-ceremony-actually-be) when planning for this.
+**Full sequential translation.** Each section is delivered first in one language, then repeated in the other. This is the most thorough option but roughly doubles ceremony length — see our guide on [ceremony length](/blog/how-long-should-a-wedding-ceremony-actually-be) when planning for this.
 
 **Key moments only.** The welcome, vows, and pronouncement are delivered in both languages, while explanatory or transitional content stays in one primary language — a good middle ground that keeps the ceremony from running too long while still honoring both languages at the most meaningful points.
 
@@ -30,7 +30,7 @@ If a couple wants extensive dual-language delivery and you're not comfortable ha
 
 ## Written materials can help too
 
-If a full bilingual delivery isn't practical, consider whether a bilingual printed program (see our guide on [ceremony order of service](/how-to-write-a-wedding-ceremony-order-of-service)) could help non-native-language-speaking guests follow along, even if the spoken ceremony is primarily in one language.
+If a full bilingual delivery isn't practical, consider whether a bilingual printed program (see our guide on [ceremony order of service](/blog/how-to-write-a-wedding-ceremony-order-of-service)) could help non-native-language-speaking guests follow along, even if the spoken ceremony is primarily in one language.
 
 ## The goal: genuine inclusion, not just translation
 
@@ -42,10 +42,10 @@ If you're delivering a second-language phrase phonetically, don't just glance at
 
 ## Written translation as a supplement, not a replacement
 
-Even if you're not delivering the full ceremony bilingually, a bilingual printed program (see our guide on [ceremony order of service](/how-to-write-a-wedding-ceremony-order-of-service)) can help non-native-language-speaking guests follow along with at least a summary of what's happening, which adds a layer of inclusion beyond what your spoken delivery alone can achieve.
+Even if you're not delivering the full ceremony bilingually, a bilingual printed program (see our guide on [ceremony order of service](/blog/how-to-write-a-wedding-ceremony-order-of-service)) can help non-native-language-speaking guests follow along with at least a summary of what's happening, which adds a layer of inclusion beyond what your spoken delivery alone can achieve.
 
 ## Interfaith and bilingual overlap
 
-Some ceremonies are both interfaith and bilingual — see our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) if language differences overlap with differing religious or cultural traditions, since the same principles of genuine research and direct conversation with the couple apply to both dimensions simultaneously.
+Some ceremonies are both interfaith and bilingual — see our guide on [interfaith and multi-faith weddings](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding) if language differences overlap with differing religious or cultural traditions, since the same principles of genuine research and direct conversation with the couple apply to both dimensions simultaneously.
 
 For adaptable ceremony templates that work well alongside bilingual customization, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

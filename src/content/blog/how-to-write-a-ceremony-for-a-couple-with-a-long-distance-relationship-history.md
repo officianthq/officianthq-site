@@ -21,7 +21,7 @@ A relationship that survived and grew through physical distance says something s
 
 ## Incorporating this into remarks about the couple
 
-See our general guide on [writing remarks about the couple](/how-to-write-remarks-about-the-couple-as-officiant) for structure — a long-distance history fits naturally into the "specific illustrative story" section of that framework, since it usually has genuinely vivid, specific details (video calls at odd hours, time zone math, a particular reunion moment) that make for compelling ceremony material.
+See our general guide on [writing remarks about the couple](/blog/how-to-write-remarks-about-the-couple-as-officiant) for structure — a long-distance history fits naturally into the "specific illustrative story" section of that framework, since it usually has genuinely vivid, specific details (video calls at odd hours, time zone math, a particular reunion moment) that make for compelling ceremony material.
 
 ## Example remarks language
 
@@ -33,7 +33,7 @@ Sometimes the reason for reunion involves a difficult decision — someone leavi
 
 ## This applies to military and other separations too
 
-Long-distance stories aren't limited to standard relocation situations — deployment, extended work travel, or other circumstances that separated the couple physically can all be incorporated with the same approach. See our guide on [military weddings](/how-to-handle-a-military-wedding-as-officiant) if deployment specifically is part of the story.
+Long-distance stories aren't limited to standard relocation situations — deployment, extended work travel, or other circumstances that separated the couple physically can all be incorporated with the same approach. See our guide on [military weddings](/blog/how-to-handle-a-military-wedding-as-officiant) if deployment specifically is part of the story.
 
 ## The takeaway: specific hardship overcome together is powerful material
 

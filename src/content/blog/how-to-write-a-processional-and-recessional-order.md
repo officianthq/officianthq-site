@@ -40,15 +40,15 @@ Many couples today skip strict tradition entirely — both partners walking in t
 
 ## Your role during the actual processional and recessional
 
-As officiant, you typically don't have an active role during the processional itself beyond being positioned and ready at the front — but during the recessional, a clear, brief cue (a small gesture or simply beginning your own movement) helps signal to the couple and wedding party that it's time to begin the exit. See our guide on [closing a ceremony memorably](/how-to-close-a-wedding-ceremony-memorably) for more on this transition.
+As officiant, you typically don't have an active role during the processional itself beyond being positioned and ready at the front — but during the recessional, a clear, brief cue (a small gesture or simply beginning your own movement) helps signal to the couple and wedding party that it's time to begin the exit. See our guide on [closing a ceremony memorably](/blog/how-to-close-a-wedding-ceremony-memorably) for more on this transition.
 
 ## Confirm the plan at the rehearsal
 
-Whatever order is decided, walking through it during the rehearsal (see our guide on [running a rehearsal](/how-to-run-a-wedding-rehearsal-as-the-officiant)) is the best way to catch confusion before the actual ceremony — processional and recessional order is one of the most common sources of last-minute mix-ups precisely because it involves the most people coordinating simultaneously.
+Whatever order is decided, walking through it during the rehearsal (see our guide on [running a rehearsal](/blog/how-to-run-a-wedding-rehearsal-as-the-officiant)) is the best way to catch confusion before the actual ceremony — processional and recessional order is one of the most common sources of last-minute mix-ups precisely because it involves the most people coordinating simultaneously.
 
 ## Processional order for blended or non-traditional families
 
-If the couple's family structure doesn't fit the standard template (divorced and remarried parents, a parent who's passed away, no father figure walking anyone down the aisle), work with the couple directly to design an order that reflects their actual family rather than defaulting to tradition — see our guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant) for related considerations that often overlap with processional planning specifically.
+If the couple's family structure doesn't fit the standard template (divorced and remarried parents, a parent who's passed away, no father figure walking anyone down the aisle), work with the couple directly to design an order that reflects their actual family rather than defaulting to tradition — see our guide on [blended-family weddings](/blog/how-to-handle-a-blended-family-wedding-as-officiant) for related considerations that often overlap with processional planning specifically.
 
 ## Signaling transitions clearly during the actual ceremony
 

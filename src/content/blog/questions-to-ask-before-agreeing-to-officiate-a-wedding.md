@@ -26,13 +26,13 @@ Being asked to officiate a friend's or family member's wedding is a genuine hono
 
 ## Questions about your own comfort level
 
-**Are you comfortable with public speaking, even briefly?** If public speaking genuinely terrifies you, it's worth having an honest conversation with yourself (and possibly the couple) before committing — see our guide on [handling stage fright](/how-to-handle-stage-fright-as-a-first-time-officiant) if nerves are your main hesitation rather than a hard no.
+**Are you comfortable with public speaking, even briefly?** If public speaking genuinely terrifies you, it's worth having an honest conversation with yourself (and possibly the couple) before committing — see our guide on [handling stage fright](/blog/how-to-handle-stage-fright-as-a-first-time-officiant) if nerves are your main hesitation rather than a hard no.
 
 **Do you have the time to prepare properly?** Between ordination, writing or customizing a script, and rehearsing, officiating well takes real time — usually several hours spread across the weeks before the wedding, not something to squeeze in at the last minute.
 
 ## Questions specific to the couple's situation
 
-**Is this a blended family, interfaith, or second-marriage ceremony with specific considerations?** See our guides on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant), [interfaith ceremonies](/how-to-handle-a-multi-faith-or-interfaith-wedding), and [second marriages](/how-to-handle-a-second-marriage-ceremony-as-officiant) if any of these apply — knowing upfront helps you prepare thoughtfully.
+**Is this a blended family, interfaith, or second-marriage ceremony with specific considerations?** See our guides on [blended-family weddings](/blog/how-to-handle-a-blended-family-wedding-as-officiant), [interfaith ceremonies](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding), and [second marriages](/blog/how-to-handle-a-second-marriage-ceremony-as-officiant) if any of these apply — knowing upfront helps you prepare thoughtfully.
 
 **Are there any sensitive topics I should be aware of or avoid mentioning?** Family dynamics, past relationships, or other sensitivities are much easier to navigate if you know about them in advance rather than discovering them mid-planning.
 
@@ -42,7 +42,7 @@ If you're unsure whether you can commit the necessary time and effort, it's comp
 
 ## If you decide it's not the right fit
 
-If, after reflecting on these questions, you realize officiating isn't something you can commit to fully, see our guide on [politely declining an invitation to officiate](/how-to-say-no-to-officiating-a-wedding) for how to handle that conversation gracefully — declining thoughtfully is far better for the friendship than agreeing reluctantly and struggling through the preparation.
+If, after reflecting on these questions, you realize officiating isn't something you can commit to fully, see our guide on [politely declining an invitation to officiate](/blog/how-to-say-no-to-officiating-a-wedding) for how to handle that conversation gracefully — declining thoughtfully is far better for the friendship than agreeing reluctantly and struggling through the preparation.
 
 ## Questions worth asking yourself, not just the couple
 
@@ -50,6 +50,6 @@ Beyond the practical questions to ask the couple, a few worth privately reflecti
 
 ## What happens after you say yes
 
-Once you've accepted, the next steps typically involve getting ordained (see our guide on [getting ordained online](/how-to-get-ordained-online-to-officiate-a-wedding)), confirming the specific state's legal requirements, and beginning the broader planning conversation covered in our guide on [logistics questions to ask the couple](/questions-to-ask-the-couple-before-officiating-their-wedding).
+Once you've accepted, the next steps typically involve getting ordained (see our guide on [getting ordained online](/blog/how-to-get-ordained-online-to-officiate-a-wedding)), confirming the specific state's legal requirements, and beginning the broader planning conversation covered in our guide on [logistics questions to ask the couple](/blog/questions-to-ask-the-couple-before-officiating-their-wedding).
 
 For a complete officiant preparation checklist covering every step from acceptance to ceremony day, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

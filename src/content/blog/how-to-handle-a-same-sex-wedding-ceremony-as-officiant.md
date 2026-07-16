@@ -48,6 +48,6 @@ Same-sex marriage is legally recognized nationwide in the US, so the same [state
 
 ## A note on terminology preferences
 
-Beyond the ceremony's structural language, some couples have specific preferences about terms used to describe them individually or as a couple — confirm directly rather than assuming, the same way you would for any couple's naming and introduction preferences (see our guide on [pre-ceremony interview questions](/what-questions-to-ask-the-couple-before-writing-their-ceremony)).
+Beyond the ceremony's structural language, some couples have specific preferences about terms used to describe them individually or as a couple — confirm directly rather than assuming, the same way you would for any couple's naming and introduction preferences (see our guide on [pre-ceremony interview questions](/blog/what-questions-to-ask-the-couple-before-writing-their-ceremony)).
 
 For fully inclusive script templates ready to customize for any couple, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

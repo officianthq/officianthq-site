@@ -39,7 +39,7 @@ Not every couple wants a 20-minute ceremony with three readings and a unity cand
 
 This script is ideal for elopements, courthouse-style ceremonies, backyard weddings, or any couple who's told you directly "keep it short." It hits every essential beat — welcome, a personal note, declaration, rings, pronouncement — without dragging, which makes it a strong fit whenever the couple's priority is efficiency and sincerity over elaborate ceremony.
 
-See our dedicated guides on [officiating an elopement](/how-to-officiate-an-elopement) and [courthouse-style weddings](/how-to-officiate-a-city-hall-or-courthouse-wedding) for more on the specific logistics that pair well with a script this length.
+See our dedicated guides on [officiating an elopement](/blog/how-to-officiate-an-elopement) and [courthouse-style weddings](/blog/how-to-officiate-a-city-hall-or-courthouse-wedding) for more on the specific logistics that pair well with a script this length.
 
 ## How to customize it without losing the brevity
 
@@ -53,15 +53,15 @@ See our dedicated guides on [officiating an elopement](/how-to-officiate-an-elop
 
 Some couples want brevity but still want one or two additional touches. The most common additions that don't significantly extend a short ceremony:
 
-**A single short reading** (30-45 seconds) — adds warmth without turning into a full traditional-length ceremony. See our guide on [choosing and coordinating ceremony readings](/how-to-write-a-reading-request-for-guests).
+**A single short reading** (30-45 seconds) — adds warmth without turning into a full traditional-length ceremony. See our guide on [choosing and coordinating ceremony readings](/blog/how-to-write-a-reading-request-for-guests).
 
-**A brief nod to family or a deceased loved one**, if relevant — even one sentence acknowledging someone significant can matter enormously to the couple without disrupting the ceremony's pace. See our guide on [honoring a deceased loved one](/how-to-write-a-ceremony-honoring-a-deceased-parent-or-loved-one).
+**A brief nod to family or a deceased loved one**, if relevant — even one sentence acknowledging someone significant can matter enormously to the couple without disrupting the ceremony's pace. See our guide on [honoring a deceased loved one](/blog/how-to-write-a-ceremony-honoring-a-deceased-parent-or-loved-one).
 
-**A short blessing before the pronouncement** — see our guide on [writing a wedding blessing](/how-to-write-a-wedding-blessing) for options that run just a few sentences.
+**A short blessing before the pronouncement** — see our guide on [writing a wedding blessing](/blog/how-to-write-a-wedding-blessing) for options that run just a few sentences.
 
 ## Delivery tips specific to a short script
 
-**Don't rush just because the script is short.** A common mistake is treating "short script" as permission to speed through — the pacing should still include natural pauses, especially before the declaration and pronouncement, even though the overall ceremony is brief. See our guide on [ceremony length and pacing](/how-long-should-a-wedding-ceremony-actually-be) for more on this distinction.
+**Don't rush just because the script is short.** A common mistake is treating "short script" as permission to speed through — the pacing should still include natural pauses, especially before the declaration and pronouncement, even though the overall ceremony is brief. See our guide on [ceremony length and pacing](/blog/how-long-should-a-wedding-ceremony-actually-be) for more on this distinction.
 
 **Practice it enough that it doesn't feel clipped.** Ironically, a short script sometimes takes as much (or more) practice as a longer one to deliver naturally, since there's less room to recover if a line feels awkward — every sentence carries proportionally more weight.
 

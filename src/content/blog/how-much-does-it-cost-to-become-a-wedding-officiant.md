@@ -33,13 +33,13 @@ Both Universal Life Church and American Marriage Ministries offer free basic ord
 
 **Ceremony script resources**, if you'd rather use a professionally written template than write entirely from scratch — see our [Ceremony Script Bundle](/products/ceremony-script-bundle) for a low-cost option.
 
-**Attire**, if you don't already own something appropriate for the wedding's formality level — see our guide on [what to wear as an officiant](/what-to-wear-as-a-wedding-officiant).
+**Attire**, if you don't already own something appropriate for the wedding's formality level — see our guide on [what to wear as an officiant](/blog/what-to-wear-as-a-wedding-officiant).
 
-**Travel costs**, if the wedding is a destination event — see our guide on [officiating a destination wedding](/how-to-officiate-a-destination-wedding).
+**Travel costs**, if the wedding is a destination event — see our guide on [officiating a destination wedding](/blog/how-to-officiate-a-destination-wedding).
 
 ## Comparing the cost to hiring a professional officiant
 
-Professional wedding officiants in the US typically charge anywhere from $150 to $600+ depending on location and experience. A friend officiating, by comparison, usually costs the couple nothing beyond an optional thank-you gift (see our guide on [whether to charge a friend to officiate](/should-you-charge-a-friend-to-officiate-their-wedding)) — a meaningful cost savings that's part of why couples increasingly ask a friend or family member instead of hiring a stranger.
+Professional wedding officiants in the US typically charge anywhere from $150 to $600+ depending on location and experience. A friend officiating, by comparison, usually costs the couple nothing beyond an optional thank-you gift (see our guide on [whether to charge a friend to officiate](/blog/should-you-charge-a-friend-to-officiate-their-wedding)) — a meaningful cost savings that's part of why couples increasingly ask a friend or family member instead of hiring a stranger.
 
 ## A realistic total-cost estimate for a friend officiant
 

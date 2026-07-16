@@ -10,7 +10,7 @@ For many couples, pets are genuinely considered family — and a growing number 
 
 ## Common ways couples include pets
 
-**As a ring bearer.** A dog (most commonly) walks down the aisle, often with a small pouch or ring holder attached to a harness, carrying the rings partway before a handler retrieves them. See our guide on [ring logistics](/how-to-handle-the-rings-if-there-is-no-ring-bearer) for coordination tips.
+**As a ring bearer.** A dog (most commonly) walks down the aisle, often with a small pouch or ring holder attached to a harness, carrying the rings partway before a handler retrieves them. See our guide on [ring logistics](/blog/how-to-handle-the-rings-if-there-is-no-ring-bearer) for coordination tips.
 
 **As part of the processional.** Simply walking down the aisle alongside the couple or a wedding party member, without any specific "job," purely for the emotional and visual moment of having them present.
 
@@ -32,7 +32,7 @@ For many couples, pets are genuinely considered family — and a growing number 
 
 ## Keep your composure if something goes off-script
 
-Pets, unlike trained wedding party members, don't fully understand ceremony etiquette — a bark, an unexpected wander, or general excitement is a real possibility. Treating any pet-related moment with the same calm humor you'd bring to [any other unexpected interruption](/what-to-do-if-a-guest-interrupts-the-ceremony) keeps the moment charming rather than stressful.
+Pets, unlike trained wedding party members, don't fully understand ceremony etiquette — a bark, an unexpected wander, or general excitement is a real possibility. Treating any pet-related moment with the same calm humor you'd bring to [any other unexpected interruption](/blog/what-to-do-if-a-guest-interrupts-the-ceremony) keeps the moment charming rather than stressful.
 
 ## A detail worth appreciating
 

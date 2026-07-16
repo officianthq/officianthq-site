@@ -14,7 +14,7 @@ It's worth remembering, and occasionally reminding yourself, that your primary r
 
 ## When family conflict directly involves ceremony content
 
-Sometimes family tension is specifically about what happens during the ceremony — who's acknowledged, whether a specific family member is mentioned, or how blended-family dynamics are handled (see our guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant)). In these cases, defer to the couple's wishes directly rather than trying to broker a compromise between family members yourself — ultimately, it's their ceremony, and their decision about what's included takes priority over any individual family member's preference.
+Sometimes family tension is specifically about what happens during the ceremony — who's acknowledged, whether a specific family member is mentioned, or how blended-family dynamics are handled (see our guide on [blended-family weddings](/blog/how-to-handle-a-blended-family-wedding-as-officiant)). In these cases, defer to the couple's wishes directly rather than trying to broker a compromise between family members yourself — ultimately, it's their ceremony, and their decision about what's included takes priority over any individual family member's preference.
 
 ## If a family member pressures you directly
 

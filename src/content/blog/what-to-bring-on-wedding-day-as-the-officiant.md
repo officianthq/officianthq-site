@@ -10,7 +10,7 @@ Wedding day has enough moving parts without also scrambling to remember what you
 
 ## The essentials
 
-**Your ceremony script**, printed in large, easy-to-read text — plus a backup digital copy on your phone in case anything happens to the physical copy. See our guide on [memorizing vs. reading your script](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for formatting tips.
+**Your ceremony script**, printed in large, easy-to-read text — plus a backup digital copy on your phone in case anything happens to the physical copy. See our guide on [memorizing vs. reading your script](/blog/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for formatting tips.
 
 **The marriage license**, if you're responsible for having it on hand during the ceremony (confirm with the couple who's holding it beforehand — sometimes it's the officiant, sometimes a parent or wedding planner).
 
@@ -20,11 +20,11 @@ Wedding day has enough moving parts without also scrambling to remember what you
 
 ## Ceremony-specific items
 
-**Rings**, if you're the one holding them rather than the best man or maid of honor (see our guide on [ring logistics without a ring bearer](/how-to-handle-the-rings-if-there-is-no-ring-bearer)).
+**Rings**, if you're the one holding them rather than the best man or maid of honor (see our guide on [ring logistics without a ring bearer](/blog/how-to-handle-the-rings-if-there-is-no-ring-bearer)).
 
-**Any unity ceremony materials**, if you're responsible for them — sand, candles, or other props for a [unity ritual](/how-to-write-a-unity-ceremony-script), unless the couple or a planner is handling this.
+**Any unity ceremony materials**, if you're responsible for them — sand, candles, or other props for a [unity ritual](/blog/how-to-write-a-unity-ceremony-script), unless the couple or a planner is handling this.
 
-**Tissues**, tucked in a pocket — useful for an emotional couple mid-ceremony (see our guide on [handling a crying bride or groom](/how-to-handle-a-crying-bride-or-groom-during-the-ceremony)).
+**Tissues**, tucked in a pocket — useful for an emotional couple mid-ceremony (see our guide on [handling a crying bride or groom](/blog/how-to-handle-a-crying-bride-or-groom-during-the-ceremony)).
 
 ## Practical day-of items
 
@@ -48,7 +48,7 @@ The evening before the wedding, lay out everything from this list in one place s
 
 ## What to bring for a destination or travel wedding
 
-If you're flying or traveling a significant distance, see our guide on [officiating a destination wedding](/how-to-officiate-a-destination-wedding) for additional considerations — but specifically for packing, a printed script matters even more here, since you're less able to quickly print a replacement if something goes wrong with a digital-only copy.
+If you're flying or traveling a significant distance, see our guide on [officiating a destination wedding](/blog/how-to-officiate-a-destination-wedding) for additional considerations — but specifically for packing, a printed script matters even more here, since you're less able to quickly print a replacement if something goes wrong with a digital-only copy.
 
 ## What to leave at home
 

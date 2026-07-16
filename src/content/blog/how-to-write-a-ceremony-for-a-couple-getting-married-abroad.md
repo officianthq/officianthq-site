@@ -6,7 +6,7 @@ category: ceremony-planning
 product: scripts
 ---
 
-Some couples legally marry in another country — sometimes for family, cultural, or logistical reasons — and then hold a symbolic ceremony back in the US for friends and family who couldn't attend or weren't part of the original legal event. If you're asked to officiate this kind of ceremony, it works similarly to a [post-elopement symbolic ceremony](/how-to-write-a-ceremony-for-a-couple-who-eloped-then-had-a-reception), with a few additional considerations.
+Some couples legally marry in another country — sometimes for family, cultural, or logistical reasons — and then hold a symbolic ceremony back in the US for friends and family who couldn't attend or weren't part of the original legal event. If you're asked to officiate this kind of ceremony, it works similarly to a [post-elopement symbolic ceremony](/blog/how-to-write-a-ceremony-for-a-couple-who-eloped-then-had-a-reception), with a few additional considerations.
 
 ## No legal requirements apply
 
@@ -18,7 +18,7 @@ Some couples like their ceremony to reference where and how they legally married
 
 ## Incorporating cultural elements from the country of marriage
 
-If the couple's legal wedding abroad included specific cultural or religious traditions, some like to incorporate a version of those elements into the US symbolic ceremony as well — see our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) for guidance on researching and respectfully incorporating unfamiliar traditions.
+If the couple's legal wedding abroad included specific cultural or religious traditions, some like to incorporate a version of those elements into the US symbolic ceremony as well — see our guide on [interfaith and multi-faith weddings](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding) for guidance on researching and respectfully incorporating unfamiliar traditions.
 
 ## Example framing language
 
@@ -46,6 +46,6 @@ Some guests may not realize the couple is already legally married and could be c
 
 ## Comparing this to a vow renewal
 
-This situation is functionally similar to a [vow renewal ceremony](/how-to-officiate-a-vow-renewal-ceremony) in that both lack a legal component — the key difference is timing and framing: a vow renewal typically reflects back on years of marriage, while this kind of ceremony is closer in spirit to a couple's "real" wedding celebration, just without the legal paperwork attached to this specific moment.
+This situation is functionally similar to a [vow renewal ceremony](/blog/how-to-officiate-a-vow-renewal-ceremony) in that both lack a legal component — the key difference is timing and framing: a vow renewal typically reflects back on years of marriage, while this kind of ceremony is closer in spirit to a couple's "real" wedding celebration, just without the legal paperwork attached to this specific moment.
 
 For adaptable symbolic-ceremony templates suited to this exact situation, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

@@ -18,7 +18,7 @@ Officiating a wedding for the first time comes with a learning curve — but mos
 
 ## Preparation mistakes
 
-**Writing the ceremony too close to the wedding date.** Starting the script the week before doesn't leave room for the couple to review it, request changes, or for you to practice reading it aloud. See our guide on [questions to ask before writing the ceremony](/what-questions-to-ask-the-couple-before-writing-their-ceremony) for a proper planning timeline.
+**Writing the ceremony too close to the wedding date.** Starting the script the week before doesn't leave room for the couple to review it, request changes, or for you to practice reading it aloud. See our guide on [questions to ask before writing the ceremony](/blog/what-questions-to-ask-the-couple-before-writing-their-ceremony) for a proper planning timeline.
 
 **Never practicing the script out loud.** Reading silently feels completely different from speaking aloud — skipping this step is one of the most common reasons officiants stumble unexpectedly during the actual ceremony.
 
@@ -26,7 +26,7 @@ Officiating a wedding for the first time comes with a learning curve — but mos
 
 ## Delivery mistakes
 
-**Speaking too quietly, especially outdoors.** New officiants often underestimate how much volume outdoor ceremonies actually require — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant).
+**Speaking too quietly, especially outdoors.** New officiants often underestimate how much volume outdoor ceremonies actually require — see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant).
 
 **Rushing through the ceremony out of nervousness.** Nervous energy often causes people to speed up without realizing it, which can make an otherwise well-written ceremony feel rushed and less emotionally impactful.
 
@@ -34,7 +34,7 @@ Officiating a wedding for the first time comes with a learning curve — but mos
 
 ## Content mistakes
 
-**Using generic, one-size-fits-all language.** A ceremony that could apply to literally any couple misses the opportunity to feel specifically meaningful — see our guide on [writing remarks about the couple](/how-to-write-remarks-about-the-couple-as-officiant) for how to avoid this.
+**Using generic, one-size-fits-all language.** A ceremony that could apply to literally any couple misses the opportunity to feel specifically meaningful — see our guide on [writing remarks about the couple](/blog/how-to-write-remarks-about-the-couple-as-officiant) for how to avoid this.
 
 **Including an inside joke without context.** A reference that's meaningful to the couple but confusing to most guests can fall flat without a sentence of explanation.
 

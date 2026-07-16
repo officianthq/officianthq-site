@@ -58,7 +58,7 @@ Most ring-exchange wording follows a simple three-part shape: a brief symbolic f
 
 ## Handling the physical logistics smoothly
 
-**Confirm who's holding the rings before this moment arrives.** See our guide on [handling rings without a dedicated ring bearer](/how-to-handle-the-rings-if-there-is-no-ring-bearer) if this hasn't been settled.
+**Confirm who's holding the rings before this moment arrives.** See our guide on [handling rings without a dedicated ring bearer](/blog/how-to-handle-the-rings-if-there-is-no-ring-bearer) if this hasn't been settled.
 
 **Give a clear verbal cue.** A simple "may I have the rings" or "the rings, please" signals clearly to whoever's holding them that it's time, without an awkward pause while everyone figures out the moment has arrived.
 

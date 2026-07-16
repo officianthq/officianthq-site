@@ -40,11 +40,11 @@ Some couples choosing this route still want it to feel meaningful, just condense
 
 ## Witnesses
 
-Confirm ahead of time who's serving as the required witness(es) for the marriage license — for a very small ceremony, this is sometimes just you and one other person, so make sure everyone understands their role in signing the license afterward. See our guide on [how many witnesses you need](/how-many-witnesses-do-you-need-for-a-wedding) for state-by-state context.
+Confirm ahead of time who's serving as the required witness(es) for the marriage license — for a very small ceremony, this is sometimes just you and one other person, so make sure everyone understands their role in signing the license afterward. See our guide on [how many witnesses you need](/blog/how-many-witnesses-do-you-need-for-a-wedding) for state-by-state context.
 
 ## Choosing a script for this format
 
-A [short and simple ceremony script](/how-to-write-a-short-simple-wedding-ceremony-script) or our dedicated [elopement ceremony script](/elopement-ceremony-script-for-two-people) both work well here — the key is picking something that matches the brief, efficient tone the couple is going for rather than trying to stretch a full-length traditional script to fit a 10-minute format.
+A [short and simple ceremony script](/blog/how-to-write-a-short-simple-wedding-ceremony-script) or our dedicated [elopement ceremony script](/blog/elopement-ceremony-script-for-two-people) both work well here — the key is picking something that matches the brief, efficient tone the couple is going for rather than trying to stretch a full-length traditional script to fit a 10-minute format.
 
 ## What if the couple wants photos afterward?
 
@@ -52,6 +52,6 @@ Many couples choosing this format still want meaningful photos, even without a f
 
 ## Making a brief ceremony still feel significant
 
-Even at 5-10 minutes, small touches make a real difference: genuine eye contact, a brief pause before the pronouncement, and one or two words specific to the couple rather than a fully generic script. See our guide on [personalizing a wedding ceremony script](/how-to-personalize-a-wedding-ceremony-script) for how to add this in a way that doesn't add meaningful length.
+Even at 5-10 minutes, small touches make a real difference: genuine eye contact, a brief pause before the pronouncement, and one or two words specific to the couple rather than a fully generic script. See our guide on [personalizing a wedding ceremony script](/blog/how-to-personalize-a-wedding-ceremony-script) for how to add this in a way that doesn't add meaningful length.
 
 For simple, efficient ceremony templates suited to shorter ceremonies, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

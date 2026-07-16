@@ -43,7 +43,7 @@ When you speak using diaphragmatic breath support, your voice carries further wi
 
 ## If a microphone becomes available
 
-Many outdoor venues do offer at least a basic PA system or lapel microphone, even for smaller ceremonies. If there's any possibility one is available, it's worth asking — see our guide on [using a microphone when officiating](/how-to-use-a-microphone-when-officiating-a-wedding) for tips once you have one. But if you know in advance you'll be speaking unamplified, the techniques above are what will actually make the difference between guests hearing every word and guests missing half the ceremony.
+Many outdoor venues do offer at least a basic PA system or lapel microphone, even for smaller ceremonies. If there's any possibility one is available, it's worth asking — see our guide on [using a microphone when officiating](/blog/how-to-use-a-microphone-when-officiating-a-wedding) for tips once you have one. But if you know in advance you'll be speaking unamplified, the techniques above are what will actually make the difference between guests hearing every word and guests missing half the ceremony.
 
 ## Practice before the day
 

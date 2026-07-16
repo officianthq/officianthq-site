@@ -17,7 +17,7 @@ Online ordination through organizations like Universal Life Church (ULC) or Amer
 
 ## The quick version of the process
 
-Choose an organization (ULC or AMM), fill out a short form with your basic contact information, and you'll typically get confirmation by email within minutes — no interview, background check, or religious test involved. For the complete step-by-step walkthrough, including what to do after ordination and state-specific considerations, see our full guide on [getting ordained online to officiate a wedding](/how-to-get-ordained-online-to-officiate-a-wedding).
+Choose an organization (ULC or AMM), fill out a short form with your basic contact information, and you'll typically get confirmation by email within minutes — no interview, background check, or religious test involved. For the complete step-by-step walkthrough, including what to do after ordination and state-specific considerations, see our full guide on [getting ordained online to officiate a wedding](/blog/how-to-get-ordained-online-to-officiate-a-wedding).
 
 ## Why the speed specifically matters for last-minute requests
 
@@ -41,6 +41,6 @@ No — because online ordination doesn't involve manual review or approval (it's
 
 ## If you need proof of ordination faster than email confirmation
 
-In the rare case you need to show physical proof sooner than a printed certificate could arrive by mail, most organizations' digital confirmation email (or an account login showing your ordination status) is generally sufficient — very few situations actually require a physical document, and those that do (some specific county requirements) usually allow enough notice to order one. See our guide on [getting ordained online](/how-to-get-ordained-online-to-officiate-a-wedding) for what documentation different situations typically call for.
+In the rare case you need to show physical proof sooner than a printed certificate could arrive by mail, most organizations' digital confirmation email (or an account login showing your ordination status) is generally sufficient — very few situations actually require a physical document, and those that do (some specific county requirements) usually allow enough notice to order one. See our guide on [getting ordained online](/blog/how-to-get-ordained-online-to-officiate-a-wedding) for what documentation different situations typically call for.
 
 For a complete step-by-step first-time officiant checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

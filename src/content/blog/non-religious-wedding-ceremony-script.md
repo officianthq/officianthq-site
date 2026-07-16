@@ -42,7 +42,7 @@ Not every couple identifies with a religious tradition, and a secular script let
 
 ## Using this script as-is versus writing your own
 
-This script works well delivered close to word-for-word if you want a reliable, ready-to-go option — every section is written to flow naturally into the next, and the bracketed placeholders are the only parts that need filling in. If you'd rather build a fully custom secular ceremony from scratch — choosing your own structure, tone, and level of personalization — see our complete guide on [writing a fully secular civil ceremony script](/how-to-write-a-civil-ceremony-script), which walks through the process section by section.
+This script works well delivered close to word-for-word if you want a reliable, ready-to-go option — every section is written to flow naturally into the next, and the bracketed placeholders are the only parts that need filling in. If you'd rather build a fully custom secular ceremony from scratch — choosing your own structure, tone, and level of personalization — see our complete guide on [writing a fully secular civil ceremony script](/blog/how-to-write-a-civil-ceremony-script), which walks through the process section by section.
 
 ## Customizing this script without a full rewrite
 

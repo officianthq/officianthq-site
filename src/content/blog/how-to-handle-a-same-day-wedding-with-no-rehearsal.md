@@ -10,7 +10,7 @@ Not every wedding includes a formal rehearsal — small ceremonies, elopements, 
 
 ## Why some weddings skip the rehearsal
 
-Smaller guest counts mean fewer moving parts to coordinate (see our guide on [micro weddings](/how-to-handle-a-micro-wedding-as-officiant)), and elopements or courthouse ceremonies often involve just the couple and one or two witnesses — situations where a formal walkthrough the day before isn't really necessary. Some couples also simply run out of planning time and skip it even for a slightly larger ceremony.
+Smaller guest counts mean fewer moving parts to coordinate (see our guide on [micro weddings](/blog/how-to-handle-a-micro-wedding-as-officiant)), and elopements or courthouse ceremonies often involve just the couple and one or two witnesses — situations where a formal walkthrough the day before isn't really necessary. Some couples also simply run out of planning time and skip it even for a slightly larger ceremony.
 
 ## Do a mini walkthrough right before the ceremony instead
 
@@ -18,7 +18,7 @@ Even without a formal rehearsal the day before, arriving 15-20 minutes early on 
 
 ## What to prioritize covering in a short pre-ceremony walkthrough
 
-**Where the couple should stand**, and where you'll stand relative to them — see our guide on [officiant positioning](/where-does-the-officiant-stand-during-the-ceremony) for standard placement.
+**Where the couple should stand**, and where you'll stand relative to them — see our guide on [officiant positioning](/blog/where-does-the-officiant-stand-during-the-ceremony) for standard placement.
 
 **The basic structure of what's about to happen**, in plain terms — "I'll say a few words, then we'll do vows, then rings if you have them, then I'll pronounce you married."
 
@@ -38,7 +38,7 @@ If a couple asks you to officiate without a rehearsal, it doesn't mean anything 
 
 ## Building extra buffer time into your own arrival
 
-Since there's no separate rehearsal to iron out logistics in advance, arrive with more buffer than you might for a rehearsed wedding — see our guide on [officiant arrival timing](/how-early-should-the-officiant-arrive-at-the-wedding) and lean toward the longer end of the suggested range, since you'll be doing your walkthrough and settling in during the same window.
+Since there's no separate rehearsal to iron out logistics in advance, arrive with more buffer than you might for a rehearsed wedding — see our guide on [officiant arrival timing](/blog/how-early-should-the-officiant-arrive-at-the-wedding) and lean toward the longer end of the suggested range, since you'll be doing your walkthrough and settling in during the same window.
 
 ## Communicating more explicitly during the ceremony itself
 
@@ -46,6 +46,6 @@ Without a rehearsal, participants (readers, anyone with a specific role) haven't
 
 ## When a no-rehearsal wedding pairs with a small guest count
 
-This situation often overlaps with [elopements](/how-to-officiate-an-elopement) and [micro weddings](/how-to-handle-a-micro-wedding-as-officiant), where the smaller scale makes a formal rehearsal feel unnecessary — if that's the case here, the reduced complexity of a small ceremony also makes the lack of rehearsal much less consequential than it would be for a large, complex one.
+This situation often overlaps with [elopements](/blog/how-to-officiate-an-elopement) and [micro weddings](/blog/how-to-handle-a-micro-wedding-as-officiant), where the smaller scale makes a formal rehearsal feel unnecessary — if that's the case here, the reduced complexity of a small ceremony also makes the lack of rehearsal much less consequential than it would be for a large, complex one.
 
 For a complete no-rehearsal ceremony flow guide and quick-reference checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

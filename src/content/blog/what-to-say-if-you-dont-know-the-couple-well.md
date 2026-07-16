@@ -10,7 +10,7 @@ Not every officiant request comes from a close lifelong friend — sometimes you
 
 ## Lean harder into direct interview questions
 
-When you already know a couple deeply, some material for the ceremony comes naturally from shared history. When you don't, a thorough, direct set of interview questions becomes even more essential — see our complete [pre-ceremony interview question list](/what-questions-to-ask-the-couple-before-writing-their-ceremony) as a starting point, and don't hesitate to ask more follow-up questions than you might with a closer friend.
+When you already know a couple deeply, some material for the ceremony comes naturally from shared history. When you don't, a thorough, direct set of interview questions becomes even more essential — see our complete [pre-ceremony interview question list](/blog/what-questions-to-ask-the-couple-before-writing-their-ceremony) as a starting point, and don't hesitate to ask more follow-up questions than you might with a closer friend.
 
 ## Ask other people who know them well for material
 

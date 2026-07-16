@@ -26,7 +26,7 @@ Before you write a single word of a couple's ceremony, sitting down with them fo
 
 - Do you want traditional vows, vows you'll write yourselves, or a mix (officiant-guided prompts you'll personalize)?
 - Would you like a ring exchange included?
-- Are you interested in any unity ritual (sand, candle, handfasting)? See our guide on [unity ceremony scripts](/how-to-write-a-unity-ceremony-script) for options.
+- Are you interested in any unity ritual (sand, candle, handfasting)? See our guide on [unity ceremony scripts](/blog/how-to-write-a-unity-ceremony-script) for options.
 - How would you like to be introduced at the end of the ceremony (last names, hyphenated, first names only)?
 
 ## Questions about family and guests
@@ -34,13 +34,13 @@ Before you write a single word of a couple's ceremony, sitting down with them fo
 - Are there family members or specific relationships you'd like acknowledged during the ceremony?
 - Do either of you have children you'd like included or mentioned?
 - Is this a second marriage for either of you, and if so, is there anything specific you'd like (or wouldn't like) referenced?
-- Are there cultural or religious traditions from your families you'd like incorporated? See our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) if this applies.
+- Are there cultural or religious traditions from your families you'd like incorporated? See our guide on [interfaith and multi-faith weddings](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding) if this applies.
 
 ## Questions about practical preferences
 
 - How long would you like the overall ceremony to run?
 - Is there anything you specifically don't want mentioned (past relationships, sensitive family topics, inside jokes only a few people would understand)?
-- Do you want the officiant to give a toast at the reception, or is that being handled by someone else? See our guide on [officiant reception toasts](/how-to-give-a-wedding-toast-as-the-officiant).
+- Do you want the officiant to give a toast at the reception, or is that being handled by someone else? See our guide on [officiant reception toasts](/blog/how-to-give-a-wedding-toast-as-the-officiant).
 
 ## Why this interview matters so much
 

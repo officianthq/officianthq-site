@@ -63,13 +63,13 @@ This script is written to work word-for-word, but a few small swaps make it feel
 
 ## What this script doesn't include (and where to find it)
 
-This sample intentionally keeps vows as a placeholder, since vows are the part most couples want to personalize themselves or have written specifically for them — see our guide on [helping a couple write their own vows](/how-to-write-vows-for-someone-elses-wedding-as-the-officiant) if they'd like support with that section.
+This sample intentionally keeps vows as a placeholder, since vows are the part most couples want to personalize themselves or have written specifically for them — see our guide on [helping a couple write their own vows](/blog/how-to-write-vows-for-someone-elses-wedding-as-the-officiant) if they'd like support with that section.
 
-It also doesn't include a unity ritual, reading, or blessing — all optional additions. See our guides on [unity ceremony scripts](/how-to-write-a-unity-ceremony-script), [choosing a reading](/how-to-write-a-reading-request-for-guests), and [writing a closing blessing](/how-to-write-a-wedding-blessing) if the couple wants to add any of these.
+It also doesn't include a unity ritual, reading, or blessing — all optional additions. See our guides on [unity ceremony scripts](/blog/how-to-write-a-unity-ceremony-script), [choosing a reading](/blog/how-to-write-a-reading-request-for-guests), and [writing a closing blessing](/blog/how-to-write-a-wedding-blessing) if the couple wants to add any of these.
 
 ## Practicing this script before the wedding
 
-Read it aloud at least 2-3 times before the ceremony, ideally once in front of another person — see our guide on [public speaking tips for officiants](/public-speaking-tips-for-wedding-officiants) for pacing and delivery technique that applies directly to a script this length.
+Read it aloud at least 2-3 times before the ceremony, ideally once in front of another person — see our guide on [public speaking tips for officiants](/blog/public-speaking-tips-for-wedding-officiants) for pacing and delivery technique that applies directly to a script this length.
 
 ## Want more options?
 

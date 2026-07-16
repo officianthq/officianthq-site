@@ -53,6 +53,6 @@ Don't assume a small elopement is a "lesser" ceremony to officiate — many coup
 
 ## A ready-made script for this exact format
 
-If you're looking for a complete elopement ceremony written out and ready to use, see our [elopement ceremony script for two people](/elopement-ceremony-script-for-two-people) — a finished template built specifically for this intimate format.
+If you're looking for a complete elopement ceremony written out and ready to use, see our [elopement ceremony script for two people](/blog/elopement-ceremony-script-for-two-people) — a finished template built specifically for this intimate format.
 
 For elopement-specific scripts and shorter-format ceremony templates, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

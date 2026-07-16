@@ -28,7 +28,7 @@ Some couples specifically chose a holiday-adjacent date because the season means
 
 ## Weather considerations for winter holiday weddings
 
-If the wedding is outdoors during a winter holiday season, see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) and consider that cold weather affects guest comfort (and your own) differently than a summer outdoor ceremony — shorter ceremony length may be worth suggesting if conditions are genuinely cold.
+If the wedding is outdoors during a winter holiday season, see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) and consider that cold weather affects guest comfort (and your own) differently than a summer outdoor ceremony — shorter ceremony length may be worth suggesting if conditions are genuinely cold.
 
 ## Avoid overdoing holiday references if the couple hasn't asked for them
 

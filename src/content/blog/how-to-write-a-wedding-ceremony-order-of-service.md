@@ -58,10 +58,10 @@ Some couples opt for a digital version instead — a QR code linking to a simple
 
 ## Including the officiant's name and role
 
-If the couple wants your name and role listed, confirm with them exactly how they'd like you introduced (your full name, your relationship to them, your title — see our guide on [officiant vs. minister vs. celebrant](/officiant-vs-minister-vs-celebrant-whats-the-difference) if terminology comes up).
+If the couple wants your name and role listed, confirm with them exactly how they'd like you introduced (your full name, your relationship to them, your title — see our guide on [officiant vs. minister vs. celebrant](/blog/officiant-vs-minister-vs-celebrant-whats-the-difference) if terminology comes up).
 
 ## A note on programs for larger ceremonies
 
-For larger, more traditional ceremonies, a printed order of service does more functional work than at a small wedding — it helps a bigger, less familiar guest list understand the flow, know when to expect standing/sitting cues (if applicable), and generally feel oriented in an event with more moving parts. See our guide on [managing a ceremony with a large wedding party](/how-to-officiate-a-wedding-with-a-large-wedding-party) for related large-scale coordination.
+For larger, more traditional ceremonies, a printed order of service does more functional work than at a small wedding — it helps a bigger, less familiar guest list understand the flow, know when to expect standing/sitting cues (if applicable), and generally feel oriented in an event with more moving parts. See our guide on [managing a ceremony with a large wedding party](/blog/how-to-officiate-a-wedding-with-a-large-wedding-party) for related large-scale coordination.
 
 For a printable order of service template and full ceremony planning tools, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

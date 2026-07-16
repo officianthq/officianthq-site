@@ -39,11 +39,11 @@ This varies by wedding — some couples have a dedicated wedding planner or coor
 
 ## Handling a large or distracted wedding party
 
-Bigger wedding parties (see our guide on [managing a ceremony with a large wedding party](/how-to-officiate-a-wedding-with-a-large-wedding-party)) take more time and patience to walk through cleanly — budget closer to 45 minutes rather than 30, and expect to repeat instructions more than once. A clear, slightly more directive tone (without being stern) helps keep a larger, more easily distracted group focused and moving efficiently.
+Bigger wedding parties (see our guide on [managing a ceremony with a large wedding party](/blog/how-to-officiate-a-wedding-with-a-large-wedding-party)) take more time and patience to walk through cleanly — budget closer to 45 minutes rather than 30, and expect to repeat instructions more than once. A clear, slightly more directive tone (without being stern) helps keep a larger, more easily distracted group focused and moving efficiently.
 
 ## What if there's no rehearsal at all?
 
-Some weddings — particularly smaller or more casual ones — skip a formal rehearsal entirely. See our guide on [officiating a wedding with no rehearsal](/how-to-handle-a-same-day-wedding-with-no-rehearsal) for how to handle a quick, informal walkthrough right before the ceremony instead.
+Some weddings — particularly smaller or more casual ones — skip a formal rehearsal entirely. See our guide on [officiating a wedding with no rehearsal](/blog/how-to-handle-a-same-day-wedding-with-no-rehearsal) for how to handle a quick, informal walkthrough right before the ceremony instead.
 
 ## Rehearsal dinner versus rehearsal itself
 

@@ -45,6 +45,6 @@ Pause, take a breath, glance at your printed script (you should always have one,
 
 ## For a broader mindset shift, not just in-the-moment techniques
 
-If your nerves feel like more than a pre-ceremony jitter — genuine dread, or persistent anxiety through the preparation process — see our companion guides on [handling stage fright as a first-time officiant](/how-to-handle-stage-fright-as-a-first-time-officiant) and [building genuine confidence before officiating](/how-to-give-yourself-a-confidence-boost-before-officiating), which go deeper into the preparation process and mental reframing that reduce nerves at the source, rather than just managing them in the moment.
+If your nerves feel like more than a pre-ceremony jitter — genuine dread, or persistent anxiety through the preparation process — see our companion guides on [handling stage fright as a first-time officiant](/blog/how-to-handle-stage-fright-as-a-first-time-officiant) and [building genuine confidence before officiating](/blog/how-to-give-yourself-a-confidence-boost-before-officiating), which go deeper into the preparation process and mental reframing that reduce nerves at the source, rather than just managing them in the moment.
 
 Want more delivery tips like these? Explore our full [Nerves & Delivery guide collection](/nerves-delivery).

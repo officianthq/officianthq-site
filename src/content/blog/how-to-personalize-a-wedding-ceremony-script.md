@@ -50,7 +50,7 @@ Some couples, especially if put on the spot, default to broad answers ("we just 
 
 ## Personalizing when you don't know the couple as well
 
-If you're officiating for a couple you're not extremely close to, see our guide on [officiating for a couple you don't know very well](/what-to-say-if-you-dont-know-the-couple-well) — the same personalization process works, just relying more heavily on input from friends and family who know them well.
+If you're officiating for a couple you're not extremely close to, see our guide on [officiating for a couple you don't know very well](/blog/what-to-say-if-you-dont-know-the-couple-well) — the same personalization process works, just relying more heavily on input from friends and family who know them well.
 
 ## How much personalization is too much?
 

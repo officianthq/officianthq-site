@@ -42,6 +42,6 @@ Blended-family weddings, done thoughtfully, are often some of the most meaningfu
 
 ## If a co-parent or ex-spouse is present for the children's sake
 
-Approach this the same way you would any complex family dynamic — stay warm and focused on the couple, and avoid language that could feel pointed given who else may be in the room. See our guide on [handling family conflict during wedding planning](/how-to-handle-family-conflict-during-wedding-planning-as-officiant) for related guidance.
+Approach this the same way you would any complex family dynamic — stay warm and focused on the couple, and avoid language that could feel pointed given who else may be in the room. See our guide on [handling family conflict during wedding planning](/blog/how-to-handle-family-conflict-during-wedding-planning-as-officiant) for related guidance.
 
 For blended-family ceremony language, family-vow templates, and more, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

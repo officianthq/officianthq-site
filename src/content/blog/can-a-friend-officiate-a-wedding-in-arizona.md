@@ -27,7 +27,7 @@ Arizona marriage licenses are valid for one year from the date of issuance — a
 
 ## Officiating outdoors in Arizona
 
-Arizona weddings frequently happen outdoors, given the state's climate and popular desert or canyon venues. If you're officiating outside, especially in warmer months, plan for the practical realities: bring water, keep your ceremony on the shorter side if it's during peak heat, and confirm with the couple whether there's shade available for guests. None of this is a legal requirement, but it affects how your ceremony should be paced and structured — see our guide on [how long a wedding ceremony should be](/how-long-should-a-wedding-ceremony-script-be) for specific length guidance by setting.
+Arizona weddings frequently happen outdoors, given the state's climate and popular desert or canyon venues. If you're officiating outside, especially in warmer months, plan for the practical realities: bring water, keep your ceremony on the shorter side if it's during peak heat, and confirm with the couple whether there's shade available for guests. None of this is a legal requirement, but it affects how your ceremony should be paced and structured — see our guide on [how long a wedding ceremony should be](/blog/how-long-should-a-wedding-ceremony-script-be) for specific length guidance by setting.
 
 ## Bottom line
 

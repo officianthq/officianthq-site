@@ -34,7 +34,7 @@ Writing an officiant speech from a blank page is the hardest part for most first
 
 **For a deeply sentimental couple.** The reflection section can run slightly longer here — this is where you connect the couple's specific story to something bigger about love and commitment, and a couple that values sentimentality often wants this section to breathe rather than move quickly.
 
-**For a couple you don't know as well.** See our guide on [officiating for a couple you don't know very well](/what-to-say-if-you-dont-know-the-couple-well) — the same 4-part framework still works, but the story section may lean more on secondhand material gathered from friends and family rather than firsthand memories.
+**For a couple you don't know as well.** See our guide on [officiating for a couple you don't know very well](/blog/what-to-say-if-you-dont-know-the-couple-well) — the same 4-part framework still works, but the story section may lean more on secondhand material gathered from friends and family rather than firsthand memories.
 
 ## A second full worked example
 
@@ -60,6 +60,6 @@ Most first drafts of an officiant speech run longer than they should. A useful r
 
 ## Where this speech fits in the ceremony
 
-This speech typically comes after the welcome and any readings, and directly before the declaration of intent and vows — see our guide on [the full ceremony order of events](/wedding-ceremony-outline-order-of-events) for how this section fits into the broader structure.
+This speech typically comes after the welcome and any readings, and directly before the declaration of intent and vows — see our guide on [the full ceremony order of events](/blog/wedding-ceremony-outline-order-of-events) for how this section fits into the broader structure.
 
 Want a full script built around a similar structure, ready to personalize? See our [Ceremony Script Bundle](/products/ceremony-script-bundle).

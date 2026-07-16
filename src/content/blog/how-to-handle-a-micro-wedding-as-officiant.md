@@ -26,7 +26,7 @@ Most of the same ceremony elements apply — welcome, remarks about the couple, 
 
 **Positioning is more flexible.** With fewer guests, you have more freedom in ceremony layout — a circle, a smaller arc, or non-traditional seating arrangements are easier to accommodate than at a large wedding, and can create a more intimate feel.
 
-**Sound is usually simpler.** Depending on the guest count and venue, a micro wedding may not require amplification at all, especially indoors — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) if the ceremony is outside regardless.
+**Sound is usually simpler.** Depending on the guest count and venue, a micro wedding may not require amplification at all, especially indoors — see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) if the ceremony is outside regardless.
 
 ## Don't assume "smaller" means "less formal"
 
@@ -38,7 +38,7 @@ Officiants who've done both large and micro weddings often note that smaller cer
 
 ## Content choices that work especially well at this scale
 
-With fewer guests, you can afford to include more specific, personal detail throughout the ceremony without losing anyone's attention — inside references that would need extra context for a large, less-connected guest list often land immediately with a smaller, closer group who already know the backstory. See our guide on [personalizing a wedding ceremony script](/how-to-personalize-a-wedding-ceremony-script) for how to find and use this material.
+With fewer guests, you can afford to include more specific, personal detail throughout the ceremony without losing anyone's attention — inside references that would need extra context for a large, less-connected guest list often land immediately with a smaller, closer group who already know the backstory. See our guide on [personalizing a wedding ceremony script](/blog/how-to-personalize-a-wedding-ceremony-script) for how to find and use this material.
 
 ## Handling a slightly awkward small-group silence
 
@@ -46,6 +46,6 @@ Occasionally, a very small group creates moments of quiet that would go unnotice
 
 ## Micro weddings versus elopements: knowing the difference
 
-A micro wedding (roughly 10-50 guests) still has a genuine guest list and often retains most traditional ceremony elements, just at a smaller scale — this is different from an [elopement](/how-to-officiate-an-elopement), which typically involves just the couple and minimal or no additional guests. Confirm with the couple which category their event actually falls into, since the right ceremony structure differs meaningfully between the two.
+A micro wedding (roughly 10-50 guests) still has a genuine guest list and often retains most traditional ceremony elements, just at a smaller scale — this is different from an [elopement](/blog/how-to-officiate-an-elopement), which typically involves just the couple and minimal or no additional guests. Confirm with the couple which category their event actually falls into, since the right ceremony structure differs meaningfully between the two.
 
 For ceremony templates adaptable to any guest count, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

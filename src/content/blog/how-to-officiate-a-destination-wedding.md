@@ -25,7 +25,7 @@ Since the couple will likely need to handle their marriage license application i
 
 ## Scout the venue, even virtually, before the day
 
-If possible, get photos, a venue walkthrough video, or a virtual tour ahead of time so you have a mental picture of the space, sound considerations, and likely weather before you arrive. This helps you prepare your projection and pacing (see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant)) without needing to improvise entirely on-site.
+If possible, get photos, a venue walkthrough video, or a virtual tour ahead of time so you have a mental picture of the space, sound considerations, and likely weather before you arrive. This helps you prepare your projection and pacing (see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant)) without needing to improvise entirely on-site.
 
 ## Weather and outdoor considerations
 

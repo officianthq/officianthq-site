@@ -1538,5 +1538,25 @@
     "photographer": "Manny Rodriguez",
     "photographerUrl": "https://www.pexels.com/@manny-rodriguez-184413994",
     "pexelsUrl": "https://www.pexels.com/photo/close-up-of-rings-in-a-box-lying-on-a-piece-of-wood-23465056/"
+  },
+  "states-with-no-marriage-license-waiting-period": {
+    "id": 5902754,
+    "url": "https://images.pexels.com/photos/5902754/pexels-photo-5902754.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "width": 6240,
+    "height": 4160,
+    "alt": "Smiling Indonesian Muslim couple in traditional attire during their joyful wedding celebration.",
+    "photographer": "Ahmad Zakaria",
+    "photographerUrl": "https://www.pexels.com/@azgphotography",
+    "pexelsUrl": "https://www.pexels.com/photo/a-happy-newlywed-couple-5902754/"
+  },
+  "states-that-require-officiant-registration": {
+    "id": 11296101,
+    "url": "https://images.pexels.com/photos/11296101/pexels-photo-11296101.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "width": 5472,
+    "height": 3648,
+    "alt": "Close-up view of a person signing an important document with a pen on a wooden table.",
+    "photographer": "Vidal Balielo Jr.",
+    "photographerUrl": "https://www.pexels.com/@vidalbalielojrfotografia",
+    "pexelsUrl": "https://www.pexels.com/photo/a-person-writing-on-white-paper-11296101/"
   }
 }

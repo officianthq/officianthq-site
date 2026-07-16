@@ -41,7 +41,7 @@ For most friend-officiated, secular or lightly personalized weddings, "officiant
 
 ## Does the couple care which term you use?
 
-Generally, no — most couples are focused on who's performing their ceremony and how it feels, not the specific title used to describe that role on any paperwork. If it comes up in conversation or on a wedding program, use whichever term feels most natural and accurately reflects the ceremony's tone (see our guide on [writing a wedding ceremony order of service](/how-to-write-a-wedding-ceremony-order-of-service) if you're listing your role in print).
+Generally, no — most couples are focused on who's performing their ceremony and how it feels, not the specific title used to describe that role on any paperwork. If it comes up in conversation or on a wedding program, use whichever term feels most natural and accurately reflects the ceremony's tone (see our guide on [writing a wedding ceremony order of service](/blog/how-to-write-a-wedding-ceremony-order-of-service) if you're listing your role in print).
 
 ## What to put on the marriage license itself
 

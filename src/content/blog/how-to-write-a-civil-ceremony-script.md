@@ -14,11 +14,11 @@ Religious ceremonies often draw structure and emotional weight from shared spiri
 
 ## Structure for a secular ceremony
 
-**1. Welcome.** A warm, simple opening — see our guide on [writing a personalized welcome](/how-to-write-a-personalized-welcome-for-a-wedding-ceremony) for structure that works well here without any adjustment needed for secular content.
+**1. Welcome.** A warm, simple opening — see our guide on [writing a personalized welcome](/blog/how-to-write-a-personalized-welcome-for-a-wedding-ceremony) for structure that works well here without any adjustment needed for secular content.
 
 **2. Reflection on love and commitment (non-religious framing).** Rather than religious concepts of marriage, focus on universal, humanistic ideas — partnership, chosen commitment, mutual growth, and building a life together through choice rather than through religious or divine framework.
 
-**3. Remarks about the couple.** See our guide on [writing meaningful remarks](/how-to-write-remarks-about-the-couple-as-officiant) — this section works identically whether the ceremony is religious or secular, since it's about the couple's specific story.
+**3. Remarks about the couple.** See our guide on [writing meaningful remarks](/blog/how-to-write-remarks-about-the-couple-as-officiant) — this section works identically whether the ceremony is religious or secular, since it's about the couple's specific story.
 
 **4. Vows.** Whether traditional-style or personally written, vows in a secular ceremony simply omit any religious language ("before God," etc.) in favor of direct promises between the couple.
 
@@ -32,7 +32,7 @@ Religious ceremonies often draw structure and emotional weight from shared spiri
 
 ## Sourcing non-religious readings and quotes
 
-If the couple wants a reading, look toward poetry, literature, or philosophy focused on love and partnership rather than religious texts — see our guide on [choosing and coordinating ceremony readings](/how-to-write-a-reading-request-for-guests) for more on this process generally.
+If the couple wants a reading, look toward poetry, literature, or philosophy focused on love and partnership rather than religious texts — see our guide on [choosing and coordinating ceremony readings](/blog/how-to-write-a-reading-request-for-guests) for more on this process generally.
 
 ## A note on "civil ceremony" terminology
 
@@ -44,6 +44,6 @@ A well-written secular ceremony doesn't feel like something is "missing" — it 
 
 ## If one partner is religious and one isn't
 
-A fully secular script can still work for a couple where only one partner holds religious beliefs, as long as both are comfortable with the approach — but confirm this directly rather than assuming. If one partner would prefer at least a light acknowledgment of faith, see our guide on [interfaith and multi-faith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) for a blended approach instead.
+A fully secular script can still work for a couple where only one partner holds religious beliefs, as long as both are comfortable with the approach — but confirm this directly rather than assuming. If one partner would prefer at least a light acknowledgment of faith, see our guide on [interfaith and multi-faith weddings](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding) for a blended approach instead.
 
 For fully secular ceremony script templates ready to customize, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

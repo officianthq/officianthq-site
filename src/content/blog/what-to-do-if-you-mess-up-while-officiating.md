@@ -41,17 +41,17 @@ If you realize mid-ceremony that you jumped ahead of something (forgot a reading
 
 ## The microphone or sound system fails
 
-Stay calm and project your voice as if speaking without amplification — see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) for technique that applies here too, and our guide on [using a microphone](/how-to-use-a-microphone-when-officiating-a-wedding) for what to do if it's a technical fix rather than a full outage.
+Stay calm and project your voice as if speaking without amplification — see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) for technique that applies here too, and our guide on [using a microphone](/blog/how-to-use-a-microphone-when-officiating-a-wedding) for what to do if it's a technical fix rather than a full outage.
 
 ## Weather interrupts the ceremony
 
-If rain or wind disrupts an outdoor ceremony mid-flow, see our complete guide on [handling a rainy day wedding](/how-to-handle-a-rainy-day-wedding-as-officiant) for how to adjust your pacing and composure specifically for this scenario.
+If rain or wind disrupts an outdoor ceremony mid-flow, see our complete guide on [handling a rainy day wedding](/blog/how-to-handle-a-rainy-day-wedding-as-officiant) for how to adjust your pacing and composure specifically for this scenario.
 
 ## Prevention: reducing how often mistakes happen in the first place
 
 While recovery matters most, a few preparation habits reduce how often you'll need it:
 
-**Practice your script aloud multiple times**, not just read it silently — see our guide on [memorizing vs. reading your script](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for a practical approach that reduces the odds of losing your place.
+**Practice your script aloud multiple times**, not just read it silently — see our guide on [memorizing vs. reading your script](/blog/how-to-memorize-or-not-memorize-a-wedding-ceremony-script) for a practical approach that reduces the odds of losing your place.
 
 **Confirm pronunciation of any unfamiliar names in advance** — ask the couple directly if you're unsure how to say a name correctly, rather than guessing in the moment.
 

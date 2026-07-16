@@ -18,7 +18,7 @@ Reading your script silently in your head feels completely different from speaki
 
 ## Know your material well enough that you're not just reading
 
-You don't need to fully memorize your script (see our guide on [memorizing vs. reading](/how-to-memorize-or-not-memorize-a-wedding-ceremony-script)), but knowing it well enough that you're not seeing each line for the first time as you read it aloud makes an enormous difference in how confident and natural your delivery feels.
+You don't need to fully memorize your script (see our guide on [memorizing vs. reading](/blog/how-to-memorize-or-not-memorize-a-wedding-ceremony-script)), but knowing it well enough that you're not seeing each line for the first time as you read it aloud makes an enormous difference in how confident and natural your delivery feels.
 
 ## Build familiarity with the physical space
 
@@ -26,11 +26,11 @@ If possible, visit the ceremony venue beforehand, or at least see photos, so the
 
 ## Have a plan for things that might go wrong
 
-Confidence often comes less from assuming everything will go perfectly and more from knowing you have a plan if something doesn't — see our guides on [handling interruptions](/what-to-do-if-a-guest-interrupts-the-ceremony) and [losing your place](/blog). Knowing you can handle a hiccup calmly removes a significant source of underlying anxiety.
+Confidence often comes less from assuming everything will go perfectly and more from knowing you have a plan if something doesn't — see our guides on [handling interruptions](/blog/what-to-do-if-a-guest-interrupts-the-ceremony) and [losing your place](/blog). Knowing you can handle a hiccup calmly removes a significant source of underlying anxiety.
 
 ## Reframe the nerves themselves
 
-As covered in our guide on [handling stage fright](/how-to-handle-stage-fright-as-a-first-time-officiant), pre-ceremony nervous energy is completely normal, even for experienced speakers — reframing it as excitement rather than fear, and accepting that some nervousness doesn't undermine your ability to deliver a wonderful ceremony, is itself a confidence-building mindset shift.
+As covered in our guide on [handling stage fright](/blog/how-to-handle-stage-fright-as-a-first-time-officiant), pre-ceremony nervous energy is completely normal, even for experienced speakers — reframing it as excitement rather than fear, and accepting that some nervousness doesn't undermine your ability to deliver a wonderful ceremony, is itself a confidence-building mindset shift.
 
 ## Remember why you were asked
 

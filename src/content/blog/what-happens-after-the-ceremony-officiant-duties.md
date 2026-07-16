@@ -22,7 +22,7 @@ Before the celebration fully takes over, take a moment to confirm the license is
 
 ## If you're expected to give a reception toast
 
-If you agreed to give a brief toast at the reception, this typically comes later in the evening — see our guide on [officiant reception toasts](/how-to-give-a-wedding-toast-as-the-officiant) for how to approach this differently from your ceremony remarks.
+If you agreed to give a brief toast at the reception, this typically comes later in the evening — see our guide on [officiant reception toasts](/blog/how-to-give-a-wedding-toast-as-the-officiant) for how to approach this differently from your ceremony remarks.
 
 ## Returning any borrowed or shared materials
 

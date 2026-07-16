@@ -28,7 +28,7 @@ Ask whoever's running audio (DJ, venue coordinator, or a friend) for a quick sou
 
 ## What to do if the mic cuts out mid-ceremony
 
-Stay calm — project your voice as if you were speaking to the back row without amplification, and continue. Most guests are focused on the couple, not on audio quality, and a brief mic issue is rarely as noticeable to the audience as it feels to you in the moment. See our guide on [projecting your voice outdoors](/how-to-project-your-voice-outdoors-as-an-officiant) for technique that transfers directly to this situation.
+Stay calm — project your voice as if you were speaking to the back row without amplification, and continue. Most guests are focused on the couple, not on audio quality, and a brief mic issue is rarely as noticeable to the audience as it feels to you in the moment. See our guide on [projecting your voice outdoors](/blog/how-to-project-your-voice-outdoors-as-an-officiant) for technique that transfers directly to this situation.
 
 ## Should you even use a microphone?
 
@@ -36,7 +36,7 @@ For guest counts above roughly 30-40 people, or any venue with ambient noise (wi
 
 ## Clothing considerations for lavalier mics specifically
 
-If you'll be using a clip-on lavalier mic, avoid clothing with heavy jewelry, scarves, or loose fabric near the collar — these commonly brush against the mic and create distracting rustling noise. See our guide on [what to wear as an officiant](/what-to-wear-as-a-wedding-officiant) for broader attire guidance, but specifically for mic compatibility, simpler is better near the chest and collar area.
+If you'll be using a clip-on lavalier mic, avoid clothing with heavy jewelry, scarves, or loose fabric near the collar — these commonly brush against the mic and create distracting rustling noise. See our guide on [what to wear as an officiant](/blog/what-to-wear-as-a-wedding-officiant) for broader attire guidance, but specifically for mic compatibility, simpler is better near the chest and collar area.
 
 ## Working with a DJ or sound technician
 
@@ -48,6 +48,6 @@ If a DJ or dedicated sound technician is running audio, introduce yourself and c
 
 **Moving too far from a stationary mic.** If using a stand-mounted or fixed mic rather than handheld, moving your head away to look at guests can cause your volume to drop noticeably — practice staying within range while still making natural eye contact.
 
-**Assuming the mic will fix all volume issues.** A microphone amplifies your voice, but it doesn't fix poor enunciation or rushed pacing — the fundamentals covered in our guide on [public speaking tips for officiants](/public-speaking-tips-for-wedding-officiants) still matter even with amplification.
+**Assuming the mic will fix all volume issues.** A microphone amplifies your voice, but it doesn't fix poor enunciation or rushed pacing — the fundamentals covered in our guide on [public speaking tips for officiants](/blog/public-speaking-tips-for-wedding-officiants) still matter even with amplification.
 
 For more on managing the physical and mental side of officiating, browse our [Nerves & Delivery guides](/nerves-delivery).

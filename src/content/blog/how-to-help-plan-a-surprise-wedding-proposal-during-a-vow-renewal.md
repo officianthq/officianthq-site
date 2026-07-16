@@ -34,7 +34,7 @@ Surprises inherently carry more risk than a standard ceremony flow — a person 
 
 ## Keep your composure regardless of outcome
 
-If a planned surprise doesn't go perfectly, staying calm and adapting smoothly (rather than visibly flustered) keeps the ceremony feeling intentional rather than chaotic — much like handling any other [unexpected ceremony moment](/what-to-do-if-a-guest-interrupts-the-ceremony).
+If a planned surprise doesn't go perfectly, staying calm and adapting smoothly (rather than visibly flustered) keeps the ceremony feeling intentional rather than chaotic — much like handling any other [unexpected ceremony moment](/blog/what-to-do-if-a-guest-interrupts-the-ceremony).
 
 ## Confidentiality matters
 

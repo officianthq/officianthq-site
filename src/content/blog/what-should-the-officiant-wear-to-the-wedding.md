@@ -6,7 +6,7 @@ category: ceremony-planning
 product: checklist
 ---
 
-Officiant attire has one job: look put-together without pulling focus from the couple. This is a quick-reference guide organized by formality level and venue — for a fuller discussion of colors, fabric, and general principles, see our companion guide on [what to wear as a wedding officiant](/what-to-wear-as-a-wedding-officiant).
+Officiant attire has one job: look put-together without pulling focus from the couple. This is a quick-reference guide organized by formality level and venue — for a fuller discussion of colors, fabric, and general principles, see our companion guide on [what to wear as a wedding officiant](/blog/what-to-wear-as-a-wedding-officiant).
 
 ## Quick reference by formality level
 
@@ -35,10 +35,10 @@ Officiant attire has one job: look put-together without pulling focus from the c
 
 - **Pockets matter.** You'll want somewhere to keep your script or notes if you're not holding a folder.
 - **Comfortable shoes.** You may be standing for 20-30 minutes without moving much.
-- **A microphone-friendly outfit** if you're using a clip-on mic — avoid noisy fabrics or statement necklaces that could interfere. See our guide on [using a microphone when officiating](/how-to-use-a-microphone-when-officiating-a-wedding).
+- **A microphone-friendly outfit** if you're using a clip-on mic — avoid noisy fabrics or statement necklaces that could interfere. See our guide on [using a microphone when officiating](/blog/how-to-use-a-microphone-when-officiating-a-wedding).
 
 ## When in doubt, ask the couple directly
 
-Most couples are happy to give a direct answer if you simply ask, "What would you like me to wear?" It removes the guesswork entirely — see our [full attire guide](/what-to-wear-as-a-wedding-officiant) for more on why this conversation is worth having early.
+Most couples are happy to give a direct answer if you simply ask, "What would you like me to wear?" It removes the guesswork entirely — see our [full attire guide](/blog/what-to-wear-as-a-wedding-officiant) for more on why this conversation is worth having early.
 
 For everything else to prepare before the big day, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

@@ -6,7 +6,7 @@ category: ceremony-planning
 product: checklist
 ---
 
-This is a planning-stage checklist for confirming a rain backup plan before the wedding day. If you're looking for how to actually stay composed and adjust your delivery if rain hits during the ceremony itself, see our complete guide on [handling a rainy day wedding](/how-to-handle-a-rainy-day-wedding-as-officiant) — this guide focuses specifically on the advance-planning and coordination side.
+This is a planning-stage checklist for confirming a rain backup plan before the wedding day. If you're looking for how to actually stay composed and adjust your delivery if rain hits during the ceremony itself, see our complete guide on [handling a rainy day wedding](/blog/how-to-handle-a-rainy-day-wedding-as-officiant) — this guide focuses specifically on the advance-planning and coordination side.
 
 ## Before the wedding: know the plan
 
@@ -34,14 +34,14 @@ Use this as a quick reference during your planning conversation with the couple,
 
 ## Equipment worth having on hand
 
-A small umbrella (or knowing who's responsible for holding one over you, if needed) and a backup digital copy of your script on your phone are the two most useful physical preparations — see our [complete day-of packing checklist](/what-to-bring-on-wedding-day-as-the-officiant) for the full list of what to bring regardless of weather.
+A small umbrella (or knowing who's responsible for holding one over you, if needed) and a backup digital copy of your script on your phone are the two most useful physical preparations — see our [complete day-of packing checklist](/blog/what-to-bring-on-wedding-day-as-the-officiant) for the full list of what to bring regardless of weather.
 
 ## Coordinating with the photographer on a weather call
 
-If a rain-plan decision affects lighting or shot composition significantly, the photographer often has useful input — see our guide on [coordinating with the wedding photographer](/how-to-coordinate-with-the-wedding-photographer-as-officiant) for general coordination practices that apply here too.
+If a rain-plan decision affects lighting or shot composition significantly, the photographer often has useful input — see our guide on [coordinating with the wedding photographer](/blog/how-to-coordinate-with-the-wedding-photographer-as-officiant) for general coordination practices that apply here too.
 
 ## What if the plan changes mid-ceremony?
 
-For guidance on staying composed and adjusting your actual delivery if rain hits once the ceremony has already started, see our complete guide on [handling a rainy day wedding](/how-to-handle-a-rainy-day-wedding-as-officiant).
+For guidance on staying composed and adjusting your actual delivery if rain hits once the ceremony has already started, see our complete guide on [handling a rainy day wedding](/blog/how-to-handle-a-rainy-day-wedding-as-officiant).
 
 For more logistics planning, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

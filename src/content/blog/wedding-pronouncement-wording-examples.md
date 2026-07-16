@@ -47,7 +47,7 @@ The pronouncement is the last thing you say as an officiant, and arguably the mo
 
 ## Why "husband and wife" has fallen out of favor
 
-Many modern officiants avoid "husband and wife" by default, not because it's wrong for every couple, but because it assumes a specific configuration that doesn't fit all couples. "I now pronounce you married" or "I now pronounce you spouses" works universally without needing to know anything about the couple's preferred terms in advance — see our guide on [writing inclusive ceremony scripts](/how-to-handle-a-same-sex-wedding-ceremony-as-officiant) for more on this choice.
+Many modern officiants avoid "husband and wife" by default, not because it's wrong for every couple, but because it assumes a specific configuration that doesn't fit all couples. "I now pronounce you married" or "I now pronounce you spouses" works universally without needing to know anything about the couple's preferred terms in advance — see our guide on [writing inclusive ceremony scripts](/blog/how-to-handle-a-same-sex-wedding-ceremony-as-officiant) for more on this choice.
 
 ## Is the pronouncement actually legally required?
 
@@ -63,7 +63,7 @@ Pause slightly before the word "married" (or whatever your closing word is) — 
 
 ## What comes right after
 
-The pronouncement is almost always immediately followed by inviting the couple to kiss, then a closing statement before the recessional — see our guide on [closing a ceremony memorably](/how-to-close-a-wedding-ceremony-memorably) for the full sequence and example closing lines that build on whichever pronouncement style you choose.
+The pronouncement is almost always immediately followed by inviting the couple to kiss, then a closing statement before the recessional — see our guide on [closing a ceremony memorably](/blog/how-to-close-a-wedding-ceremony-memorably) for the full sequence and example closing lines that build on whichever pronouncement style you choose.
 
 ## Common mistakes with this moment
 
@@ -71,6 +71,6 @@ The pronouncement is almost always immediately followed by inviting the couple t
 
 **Choosing a line that doesn't match the couple's actual relationship to tradition or humor.** A funny pronouncement for a couple who's been entirely serious and traditional throughout the ceremony can feel like it belongs to a different wedding.
 
-**Not confirming preferred terms in advance.** If a couple has a specific preference (last names, "spouses" versus "married," any specific phrasing), confirm it directly rather than guessing — see our guide on [pre-ceremony interview questions](/what-questions-to-ask-the-couple-before-writing-their-ceremony) for how to gather this detail ahead of time.
+**Not confirming preferred terms in advance.** If a couple has a specific preference (last names, "spouses" versus "married," any specific phrasing), confirm it directly rather than guessing — see our guide on [pre-ceremony interview questions](/blog/what-questions-to-ask-the-couple-before-writing-their-ceremony) for how to gather this detail ahead of time.
 
 Want the whole ceremony that leads up to this moment? Check out the [Ceremony Script Bundle](/products/ceremony-script-bundle) for six complete scripts, each with its own pronouncement built in.

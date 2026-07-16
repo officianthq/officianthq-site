@@ -18,7 +18,7 @@ Some couples marrying again want a full, traditional ceremony just as elaborate 
 
 **Be thoughtful about referencing "new beginnings" versus dismissing the past.** Many couples marrying again appreciate acknowledging that life experience — including past relationships — has shaped who they are today, without needing to dwell on or explicitly detail previous marriages.
 
-**Check in about children from previous relationships.** If either partner has children, ask whether they'd like them acknowledged or included in the ceremony (see our guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant) for more on this specifically).
+**Check in about children from previous relationships.** If either partner has children, ask whether they'd like them acknowledged or included in the ceremony (see our guide on [blended-family weddings](/blog/how-to-handle-a-blended-family-wedding-as-officiant) for more on this specifically).
 
 ## A tone that tends to work well
 
@@ -38,7 +38,7 @@ Regardless of whether this is someone's first or third marriage, your role as of
 
 ## If children from a previous marriage are part of the ceremony
 
-Many second marriages involve blending an existing family — see our complete guide on [blended-family weddings](/how-to-handle-a-blended-family-wedding-as-officiant) for specific language and structural options if children are part of the ceremony itself, whether through a family vow, a symbolic gesture, or a simple acknowledgment.
+Many second marriages involve blending an existing family — see our complete guide on [blended-family weddings](/blog/how-to-handle-a-blended-family-wedding-as-officiant) for specific language and structural options if children are part of the ceremony itself, whether through a family vow, a symbolic gesture, or a simple acknowledgment.
 
 ## Handling an ex-spouse who may be present for the children's sake
 

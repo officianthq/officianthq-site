@@ -6,7 +6,7 @@ category: scripts-wording
 product: scripts
 ---
 
-Vow renewals have a different energy than a first wedding — there's no nervousness about whether this is the right decision, just a celebration that it was. This guide gives you a ready-to-use sample script; for the broader approach (tone, involving family, how it differs from a first wedding legally), see our complete guide on [officiating a vow renewal ceremony](/how-to-officiate-a-vow-renewal-ceremony).
+Vow renewals have a different energy than a first wedding — there's no nervousness about whether this is the right decision, just a celebration that it was. This guide gives you a ready-to-use sample script; for the broader approach (tone, involving family, how it differs from a first wedding legally), see our complete guide on [officiating a vow renewal ceremony](/blog/how-to-officiate-a-vow-renewal-ceremony).
 
 ## What makes a renewal different
 

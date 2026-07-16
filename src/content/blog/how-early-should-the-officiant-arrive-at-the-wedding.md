@@ -28,25 +28,25 @@ Build in extra travel buffer — 45-60 minutes rather than 30 — to account for
 
 **Traditional indoor venues (churches, event halls).** The standard 30-60 minute window works well — these venues are typically straightforward to navigate and often have a coordinator already on-site to orient you.
 
-**Outdoor venues.** Arrive toward the longer end of the range (45-60 minutes) since outdoor spaces often require more setup verification — confirming your standing spot, checking sound conditions, and accounting for any last-minute weather-related adjustments. See our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) for related preparation.
+**Outdoor venues.** Arrive toward the longer end of the range (45-60 minutes) since outdoor spaces often require more setup verification — confirming your standing spot, checking sound conditions, and accounting for any last-minute weather-related adjustments. See our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) for related preparation.
 
-**Destination weddings.** See our guide on [officiating a destination wedding](/how-to-officiate-a-destination-wedding) for broader travel planning — but specifically for arrival timing, build in even more buffer than a local wedding, since you're less familiar with the venue and local logistics (parking, venue layout, where to enter) are all unknowns you're encountering for the first time.
+**Destination weddings.** See our guide on [officiating a destination wedding](/blog/how-to-officiate-a-destination-wedding) for broader travel planning — but specifically for arrival timing, build in even more buffer than a local wedding, since you're less familiar with the venue and local logistics (parking, venue layout, where to enter) are all unknowns you're encountering for the first time.
 
-**Private residences or backyard weddings.** See our guide on [officiating a backyard wedding](/how-to-officiate-a-backyard-wedding) — arrival timing here should account for the fact that private residences often lack clear signage or a dedicated arrival area, so a few extra minutes for simply finding where to go and park is worth building in.
+**Private residences or backyard weddings.** See our guide on [officiating a backyard wedding](/blog/how-to-officiate-a-backyard-wedding) — arrival timing here should account for the fact that private residences often lack clear signage or a dedicated arrival area, so a few extra minutes for simply finding where to go and park is worth building in.
 
 ## What to do with that window, expanded
 
 Beyond the basics, a few additional things worth doing in your arrival window:
 
-**Introduce yourself to the photographer**, if you haven't already — see our guide on [coordinating with the wedding photographer](/how-to-coordinate-with-the-wedding-photographer-as-officiant) for what's worth covering in this brief conversation.
+**Introduce yourself to the photographer**, if you haven't already — see our guide on [coordinating with the wedding photographer](/blog/how-to-coordinate-with-the-wedding-photographer-as-officiant) for what's worth covering in this brief conversation.
 
 **Check in with the couple, if appropriate and they're available.** A brief, calm "you look great, everything's ready" moment can genuinely help settle pre-ceremony nerves for the couple — though respect that some couples prefer not to be interrupted during their own final preparation.
 
-**Confirm your day-of essentials are all with you.** Use the arrival window to do one final check against your [day-of packing checklist](/what-to-bring-on-wedding-day-as-the-officiant) — script, pen, any rings you're responsible for holding, and anything else specific to this ceremony.
+**Confirm your day-of essentials are all with you.** Use the arrival window to do one final check against your [day-of packing checklist](/blog/what-to-bring-on-wedding-day-as-the-officiant) — script, pen, any rings you're responsible for holding, and anything else specific to this ceremony.
 
 ## If there's a rehearsal the day before
 
-Many officiants also attend a rehearsal, typically the evening before — this is separate from ceremony-day arrival timing but worth planning for as its own event with its own travel buffer. See our guide on [running an effective wedding rehearsal](/how-to-run-a-wedding-rehearsal-as-the-officiant) for how that session is typically structured, and don't assume familiarity with the venue from the rehearsal means you can cut your ceremony-day arrival window shorter — traffic, parking availability, and even venue access can differ significantly between an evening rehearsal and the actual event.
+Many officiants also attend a rehearsal, typically the evening before — this is separate from ceremony-day arrival timing but worth planning for as its own event with its own travel buffer. See our guide on [running an effective wedding rehearsal](/blog/how-to-run-a-wedding-rehearsal-as-the-officiant) for how that session is typically structured, and don't assume familiarity with the venue from the rehearsal means you can cut your ceremony-day arrival window shorter — traffic, parking availability, and even venue access can differ significantly between an evening rehearsal and the actual event.
 
 ## What if you're running late?
 
@@ -56,6 +56,6 @@ Text the coordinator or a member of the wedding party immediately so they can ad
 
 ## Building arrival buffer into your own mental preparation
 
-Arriving with genuine buffer time isn't just about logistics — it directly affects your composure once the ceremony starts. Officiants who arrive rushed, scrambling to set up in the final few minutes, often carry that rushed energy into the ceremony itself. Arriving with real buffer time to breathe, settle in, and mentally prepare (see our guide on [handling stage fright](/how-to-handle-stage-fright-as-a-first-time-officiant)) pays off directly in how calm and grounded you feel once you're standing at the front.
+Arriving with genuine buffer time isn't just about logistics — it directly affects your composure once the ceremony starts. Officiants who arrive rushed, scrambling to set up in the final few minutes, often carry that rushed energy into the ceremony itself. Arriving with real buffer time to breathe, settle in, and mentally prepare (see our guide on [handling stage fright](/blog/how-to-handle-stage-fright-as-a-first-time-officiant)) pays off directly in how calm and grounded you feel once you're standing at the front.
 
 For a full week-by-week and day-of timeline, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

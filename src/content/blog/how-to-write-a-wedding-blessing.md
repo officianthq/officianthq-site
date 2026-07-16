@@ -26,7 +26,7 @@ Most commonly, a blessing appears right after the pronouncement and kiss, as a f
 
 ## Blending blessing styles for interfaith or blended-background couples
 
-If the couple comes from different religious or cultural backgrounds, see our guide on [interfaith weddings](/how-to-handle-a-multi-faith-or-interfaith-wedding) — a blessing can be a natural place to blend language or sentiment from both traditions without needing to fully replicate either one.
+If the couple comes from different religious or cultural backgrounds, see our guide on [interfaith weddings](/blog/how-to-handle-a-multi-faith-or-interfaith-wedding) — a blessing can be a natural place to blend language or sentiment from both traditions without needing to fully replicate either one.
 
 ## Keeping it short
 
@@ -46,10 +46,10 @@ Some officiants like a blessing that briefly extends to everyone gathered, not j
 
 ## Delivering the blessing well
 
-A blessing benefits from a slightly slower, quieter delivery than the rest of the ceremony — it's meant to feel like a settling, reflective moment rather than building energy toward the pronouncement. See our guide on [closing a ceremony memorably](/how-to-close-a-wedding-ceremony-memorably) for how this fits into the full closing sequence.
+A blessing benefits from a slightly slower, quieter delivery than the rest of the ceremony — it's meant to feel like a settling, reflective moment rather than building energy toward the pronouncement. See our guide on [closing a ceremony memorably](/blog/how-to-close-a-wedding-ceremony-memorably) for how this fits into the full closing sequence.
 
 ## Writing an original blessing versus adapting a template
 
-While the templates above work well as-is, a blessing built around one specific detail about the couple — a shared value, a phrase they use with each other, something distinctly theirs — often lands more powerfully than even a well-written universal one. See our guide on [personalizing a wedding ceremony script](/how-to-personalize-a-wedding-ceremony-script) for the same technique applied to this specific section.
+While the templates above work well as-is, a blessing built around one specific detail about the couple — a shared value, a phrase they use with each other, something distinctly theirs — often lands more powerfully than even a well-written universal one. See our guide on [personalizing a wedding ceremony script](/blog/how-to-personalize-a-wedding-ceremony-script) for the same technique applied to this specific section.
 
 For a range of blessing templates across religious, secular, and blended styles, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

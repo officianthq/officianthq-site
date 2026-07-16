@@ -44,7 +44,7 @@ Officiating for just two people is a different experience than a full wedding �
 
 ## Don't forget the legal requirements, even for two people
 
-A tiny, intimate ceremony still has all the same legal requirements as a large wedding — a valid marriage license, appropriate witnesses if your state requires them, and signing/returning the license afterward. See our guide on [how many witnesses you need](/how-many-witnesses-do-you-need-for-a-wedding) if it's just you and the couple present, since some states require at least one additional witness beyond the officiant.
+A tiny, intimate ceremony still has all the same legal requirements as a large wedding — a valid marriage license, appropriate witnesses if your state requires them, and signing/returning the license afterward. See our guide on [how many witnesses you need](/blog/how-many-witnesses-do-you-need-for-a-wedding) if it's just you and the couple present, since some states require at least one additional witness beyond the officiant.
 
 ## Adjusting this script for a specific location
 
@@ -56,6 +56,6 @@ Without anyone else managing logistics, a few things fall to you or the couple d
 
 ## If the couple wants a slightly longer ceremony
 
-Not every elopement needs to be this brief — if the couple wants more content (a reading, a longer reflection, a unity ritual), this script's structure can easily accommodate additions without losing its intimate feel. See our complete guide on [officiating an elopement](/how-to-officiate-an-elopement) for the broader planning approach, including guest-count variations and location logistics.
+Not every elopement needs to be this brief — if the couple wants more content (a reading, a longer reflection, a unity ritual), this script's structure can easily accommodate additions without losing its intimate feel. See our complete guide on [officiating an elopement](/blog/how-to-officiate-an-elopement) for the broader planning approach, including guest-count variations and location logistics.
 
 For five more ceremony styles beyond this one, see the [Ceremony Script Bundle](/products/ceremony-script-bundle).

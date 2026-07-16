@@ -30,7 +30,7 @@ For outdoor ceremonies, position the couple so they aren't squinting directly in
 
 **Standing too far back from the couple.** This can create an awkward gap and make the ceremony feel less intimate. A comfortable, natural conversational distance usually works better than an exaggerated formal distance.
 
-**Blocking the photographer's main angle.** See our guide on [coordinating with the wedding photographer](/how-to-coordinate-with-the-wedding-photographer-as-officiant) for more on this specific issue.
+**Blocking the photographer's main angle.** See our guide on [coordinating with the wedding photographer](/blog/how-to-coordinate-with-the-wedding-photographer-as-officiant) for more on this specific issue.
 
 **Not adjusting for the ring bearer or readers.** If there's a ring bearer, flower girl, or reader who needs to approach during the ceremony, make sure your positioning leaves them a clear, obvious path rather than requiring them to awkwardly navigate around you.
 

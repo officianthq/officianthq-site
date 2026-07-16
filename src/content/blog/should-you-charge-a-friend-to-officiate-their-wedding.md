@@ -37,7 +37,7 @@ Ultimately, most friend-officiated weddings work best when money isn't the centr
 
 ## If you're asked to officiate for someone you're not extremely close to
 
-The dynamic shifts slightly if you're officiating for an acquaintance, coworker, or more distant family member rather than a close friend — see our guide on [officiating for a couple you don't know very well](/what-to-say-if-you-dont-know-the-couple-well). In these situations, accepting a modest honorarium if offered tends to feel less transactional than it might with a close friend, simply because the relationship itself is less central to why you were asked.
+The dynamic shifts slightly if you're officiating for an acquaintance, coworker, or more distant family member rather than a close friend — see our guide on [officiating for a couple you don't know very well](/blog/what-to-say-if-you-dont-know-the-couple-well). In these situations, accepting a modest honorarium if offered tends to feel less transactional than it might with a close friend, simply because the relationship itself is less central to why you were asked.
 
 ## What most officiants actually report
 

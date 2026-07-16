@@ -41,7 +41,7 @@ The signing location varies — some venues have a designated signing table set 
 
 ## What if a witness isn't available right after the ceremony?
 
-If your state requires witnesses (see our guide on [how many witnesses you need](/how-many-witnesses-do-you-need-for-a-wedding)) and the planned witness has stepped away, any adult present can typically step in — a guest, a photographer, or a venue staff member are all common last-minute options, assuming they're comfortable signing.
+If your state requires witnesses (see our guide on [how many witnesses you need](/blog/how-many-witnesses-do-you-need-for-a-wedding)) and the planned witness has stepped away, any adult present can typically step in — a guest, a photographer, or a venue staff member are all common last-minute options, assuming they're comfortable signing.
 
 ## Double-checking the paperwork before anyone leaves
 

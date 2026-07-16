@@ -35,7 +35,7 @@ Walk to your spot calmly (rushing reads as nervous energy). Take one breath. Mak
 
 **For a casual or backyard wedding**, a slightly warmer, more conversational opening tends to fit better — "Hey everyone, thanks for being here — go ahead and grab a seat" matches a relaxed atmosphere without feeling out of place.
 
-**For an elopement or very small ceremony**, this entire opening sequence can shrink to a single warm sentence, since there's no large room to settle — see our guide on [officiating an elopement](/how-to-officiate-an-elopement) for a scaled-down structure.
+**For an elopement or very small ceremony**, this entire opening sequence can shrink to a single warm sentence, since there's no large room to settle — see our guide on [officiating an elopement](/blog/how-to-officiate-an-elopement) for a scaled-down structure.
 
 ## What if the processional runs long or has a hiccup?
 

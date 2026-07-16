@@ -43,6 +43,6 @@ Typically the welcome comes immediately after the processional, before any readi
 
 ## Matching the welcome's energy to your opening line
 
-If you're also using a specific opening line (see our guide on [starting a wedding ceremony](/how-to-start-a-wedding-ceremony-as-an-officiant)), make sure the welcome that follows matches its tone rather than shifting abruptly — a funny opening line followed by an overly formal welcome can feel disjointed.
+If you're also using a specific opening line (see our guide on [starting a wedding ceremony](/blog/how-to-start-a-wedding-ceremony-as-an-officiant)), make sure the welcome that follows matches its tone rather than shifting abruptly — a funny opening line followed by an overly formal welcome can feel disjointed.
 
 For fully written welcome examples across multiple ceremony styles, plus the rest of a complete script, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

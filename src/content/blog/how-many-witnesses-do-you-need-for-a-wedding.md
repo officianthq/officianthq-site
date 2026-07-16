@@ -25,7 +25,7 @@ Generally, no — the officiant signs the license in their specific role as offi
 
 ## Planning ahead for witnesses
 
-If your state requires witnesses, confirm with the couple well before the ceremony who will serve in that role, so it isn't a last-minute scramble right after the pronouncement. This is especially worth planning for a smaller ceremony or elopement where there may not be an obvious guest to ask on the spot — see our guide on [officiating an elopement](/how-to-officiate-an-elopement) for more on small-ceremony logistics.
+If your state requires witnesses, confirm with the couple well before the ceremony who will serve in that role, so it isn't a last-minute scramble right after the pronouncement. This is especially worth planning for a smaller ceremony or elopement where there may not be an obvious guest to ask on the spot — see our guide on [officiating an elopement](/blog/how-to-officiate-an-elopement) for more on small-ceremony logistics.
 
 ## What if you're short a witness at the actual ceremony?
 
@@ -37,7 +37,7 @@ Don't confuse the legal witness requirement (the person(s) who sign the actual m
 
 ## Witnesses for elopements and very small ceremonies
 
-If you're officiating an [elopement](/how-to-officiate-an-elopement) or [micro wedding](/how-to-handle-a-micro-wedding-as-officiant) with very few people present, confirm the witness requirement early — with only a handful of attendees, it's worth knowing in advance exactly who's fulfilling that role rather than scrambling to find an eligible adult at the last minute.
+If you're officiating an [elopement](/blog/how-to-officiate-an-elopement) or [micro wedding](/blog/how-to-handle-a-micro-wedding-as-officiant) with very few people present, confirm the witness requirement early — with only a handful of attendees, it's worth knowing in advance exactly who's fulfilling that role rather than scrambling to find an eligible adult at the last minute.
 
 ## Can family members serve as witnesses?
 
@@ -49,6 +49,6 @@ Requirements vary by state and county, but this is worth confirming directly wit
 
 ## A note on international or destination weddings
 
-If you're officiating a [destination wedding](/how-to-officiate-a-destination-wedding) outside the couple's home state or country, witness requirements may differ from what you're used to — always confirm the specific requirements of the actual location where the ceremony and paperwork are taking place, not the couple's home state.
+If you're officiating a [destination wedding](/blog/how-to-officiate-a-destination-wedding) outside the couple's home state or country, witness requirements may differ from what you're used to — always confirm the specific requirements of the actual location where the ceremony and paperwork are taking place, not the couple's home state.
 
 For a complete legal checklist covering witnesses and every other requirement by state, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

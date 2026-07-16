@@ -31,7 +31,7 @@ A common instinct is to either stare exclusively at the couple (missing the room
 
 Speaking from your diaphragm rather than your throat produces a voice that's both louder and more sustainable — throat-based volume tires quickly and can sound strained or harsh by the end of a ceremony. Practice by placing a hand on your stomach and breathing so it visibly expands; speak on the exhale, letting your breath support the volume rather than forcing it from your throat.
 
-For outdoor ceremonies specifically — where acoustics disperse sound rather than reflect it — see our dedicated guide on [projecting your voice outdoors](/how-to-project-your-voice-outdoors-as-an-officiant), which covers wind, microphone decisions, and venue-specific adjustments in more depth than fits here.
+For outdoor ceremonies specifically — where acoustics disperse sound rather than reflect it — see our dedicated guide on [projecting your voice outdoors](/blog/how-to-project-your-voice-outdoors-as-an-officiant), which covers wind, microphone decisions, and venue-specific adjustments in more depth than fits here.
 
 ## Vocal variety: avoid the monotone trap
 
@@ -71,7 +71,7 @@ Reading a script silently in your head and reading it aloud use meaningfully dif
 
 ## What to do if you feel your nerves spiking mid-ceremony
 
-A few in-the-moment techniques: take one slow, deliberate breath before continuing rather than pushing through at a rushed pace; briefly shift your eye contact to the couple specifically, since they're the most emotionally grounding presence in the room; and remember that a short pause to collect yourself reads as thoughtful to guests, not as a mistake — see our guide on [handling stage fright](/how-to-handle-stage-fright-as-a-first-time-officiant) for more techniques specific to pre- and during-ceremony nerves.
+A few in-the-moment techniques: take one slow, deliberate breath before continuing rather than pushing through at a rushed pace; briefly shift your eye contact to the couple specifically, since they're the most emotionally grounding presence in the room; and remember that a short pause to collect yourself reads as thoughtful to guests, not as a mistake — see our guide on [handling stage fright](/blog/how-to-handle-stage-fright-as-a-first-time-officiant) for more techniques specific to pre- and during-ceremony nerves.
 
 ## The bigger picture
 

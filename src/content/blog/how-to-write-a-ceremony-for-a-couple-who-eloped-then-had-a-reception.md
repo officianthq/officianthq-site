@@ -10,7 +10,7 @@ An increasingly common pattern: couples legally elope (often quietly, sometimes 
 
 ## Understanding what this ceremony actually is
 
-Because the couple is already legally married, this event has no legal requirements at all — no marriage license, no witnesses required for legal purposes, no state-specific waiting periods to worry about. This gives you significant creative freedom, similar to a [vow renewal](/how-to-officiate-a-vow-renewal-ceremony), even though the couple hasn't been married as long.
+Because the couple is already legally married, this event has no legal requirements at all — no marriage license, no witnesses required for legal purposes, no state-specific waiting periods to worry about. This gives you significant creative freedom, similar to a [vow renewal](/blog/how-to-officiate-a-vow-renewal-ceremony), even though the couple hasn't been married as long.
 
 ## How this differs from a vow renewal
 
@@ -20,7 +20,7 @@ While structurally similar to a vow renewal (no legal component, purely symbolic
 
 **1. A welcome that acknowledges the actual situation.** Many couples like this acknowledged directly and warmly, rather than pretending the ceremony is the actual legal wedding — something like: "While [Partner A] and [Partner B] are already married, today is about sharing that joy and commitment with all of you."
 
-**2. Remarks about the couple**, similar to a standard ceremony — see our guide on [writing meaningful remarks](/how-to-write-remarks-about-the-couple-as-officiant).
+**2. Remarks about the couple**, similar to a standard ceremony — see our guide on [writing meaningful remarks](/blog/how-to-write-remarks-about-the-couple-as-officiant).
 
 **3. Vows (symbolic, not legal).** The couple can repeat vows, write new ones for this occasion, or choose to keep this section brief since their actual legal vows already happened elsewhere.
 
@@ -46,6 +46,6 @@ Since rings may have already been exchanged during the private legal ceremony, c
 
 ## Keeping this distinct from a vow renewal in your language
 
-Even though the structure is similar to a [vow renewal](/how-to-officiate-a-vow-renewal-ceremony), avoid language that implies years have passed since the legal marriage if the two events happened close together — "renewing" vows implies looking back on time together, while this situation is closer to sharing a very recent decision more widely.
+Even though the structure is similar to a [vow renewal](/blog/how-to-officiate-a-vow-renewal-ceremony), avoid language that implies years have passed since the legal marriage if the two events happened close together — "renewing" vows implies looking back on time together, while this situation is closer to sharing a very recent decision more widely.
 
 For symbolic ceremony templates suited to this exact situation, see our [Ceremony Script Bundle](/products/ceremony-script-bundle).

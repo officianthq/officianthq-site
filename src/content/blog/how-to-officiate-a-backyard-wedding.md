@@ -14,7 +14,7 @@ If possible, visit the actual backyard (or at least get photos/a video walkthrou
 
 ## Sound considerations
 
-Backyards often lack the acoustic advantages of a dedicated venue — no walls to reflect sound, and often more ambient noise from neighbors, traffic, or nature than couples initially expect. For groups larger than a small gathering, a basic microphone setup is worth recommending; see our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant) for technique if amplification isn't available.
+Backyards often lack the acoustic advantages of a dedicated venue — no walls to reflect sound, and often more ambient noise from neighbors, traffic, or nature than couples initially expect. For groups larger than a small gathering, a basic microphone setup is worth recommending; see our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant) for technique if amplification isn't available.
 
 ## Weather backup planning
 
@@ -38,14 +38,14 @@ If the property is in a residential area, it's worth the couple giving neighbors
 
 ## Setting up your own positioning without professional venue markers
 
-Unlike an established venue with a clear front-of-ceremony area already defined, a backyard requires you (or the couple) to decide where that focal point will be — see our guide on [officiant positioning](/where-does-the-officiant-stand-during-the-ceremony) for general placement principles, applied here to a space without pre-existing structure to guide you.
+Unlike an established venue with a clear front-of-ceremony area already defined, a backyard requires you (or the couple) to decide where that focal point will be — see our guide on [officiant positioning](/blog/where-does-the-officiant-stand-during-the-ceremony) for general placement principles, applied here to a space without pre-existing structure to guide you.
 
 ## A simple backyard-specific pre-ceremony checklist
 
 - [ ] Walk the actual space at least once before the wedding day, if possible
 - [ ] Confirm the weather contingency plan directly with the couple
 - [ ] Confirm where you'll wait before the ceremony starts, and how you'll know it's time
-- [ ] Ask about sound — will there be any amplification, or are you projecting naturally? See our guide on [outdoor voice projection](/how-to-project-your-voice-outdoors-as-an-officiant)
+- [ ] Ask about sound — will there be any amplification, or are you projecting naturally? See our guide on [outdoor voice projection](/blog/how-to-project-your-voice-outdoors-as-an-officiant)
 - [ ] Confirm parking and arrival logistics for yourself, since residential streets sometimes have limited space
 
 For a complete backyard-wedding preparation checklist, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).

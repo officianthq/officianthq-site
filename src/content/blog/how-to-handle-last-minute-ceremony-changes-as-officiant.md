@@ -12,7 +12,7 @@ Even with careful planning, last-minute changes happen — a couple wants to adj
 
 **Content changes.** The couple wants to add, remove, or adjust something in the script — a new personal detail, a request to remove a section, or a change in how they want to be introduced.
 
-**Logistical changes.** A shift in venue, timing, or ceremony location (see our guide on [handling a rainy day wedding](/how-to-handle-a-rainy-day-wedding-as-officiant) for weather-specific last-minute changes).
+**Logistical changes.** A shift in venue, timing, or ceremony location (see our guide on [handling a rainy day wedding](/blog/how-to-handle-a-rainy-day-wedding-as-officiant) for weather-specific last-minute changes).
 
 **Participant changes.** A reader drops out, a family member's role changes, or the wedding party lineup shifts unexpectedly.
 
@@ -38,7 +38,7 @@ Occasionally a request comes in that's genuinely difficult to accommodate well o
 
 ## Logistics changes require quick mental adaptation
 
-If the venue, timing, or format shifts unexpectedly, draw on your general preparation and adaptability (see our guides on [backyard weddings](/how-to-officiate-a-backyard-wedding) and [rainy day contingencies](/how-to-handle-a-rainy-day-wedding-as-officiant)) rather than treating the change as a crisis — most logistical shifts are more manageable than they initially feel in the moment.
+If the venue, timing, or format shifts unexpectedly, draw on your general preparation and adaptability (see our guides on [backyard weddings](/blog/how-to-officiate-a-backyard-wedding) and [rainy day contingencies](/blog/how-to-handle-a-rainy-day-wedding-as-officiant)) rather than treating the change as a crisis — most logistical shifts are more manageable than they initially feel in the moment.
 
 ## The bigger picture
 
