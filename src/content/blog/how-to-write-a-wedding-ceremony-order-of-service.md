@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Wedding Ceremony Order of Service"
 description: "A guide for officiants on creating a printed or digital ceremony program that guests can follow along with."
-pubDate: 2026-08-01T22:09:09.450Z
+pubDate: 2026-07-16T02:59:55.563Z
 category: ceremony-planning
 product: checklist
 ---

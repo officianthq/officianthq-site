@@ -1,7 +1,7 @@
 ---
 title: "What to Bring on Wedding Day as the Officiant"
 description: "A complete packing checklist for wedding officiants covering the ceremony script, legal documents, and practical day-of essentials."
-pubDate: 2026-07-30T10:09:09.450Z
+pubDate: 2026-07-16T02:44:55.563Z
 category: ceremony-planning
 product: checklist
 ---

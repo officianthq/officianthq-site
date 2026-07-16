@@ -1,7 +1,7 @@
 ---
 title: "How to Write Your Own Short Ceremony Script From Scratch"
 description: "A framework for building your own short, simple wedding ceremony script from scratch — not a finished template, but the formula behind one."
-pubDate: 2026-08-03T18:09:09.450Z
+pubDate: 2026-07-16T03:10:55.563Z
 category: scripts-wording
 product: scripts
 ---

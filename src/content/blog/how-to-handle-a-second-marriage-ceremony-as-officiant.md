@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Second Marriage Ceremony Thoughtfully"
 description: "Guidance for officiants on writing and delivering a ceremony for a couple where one or both partners have been married before."
-pubDate: 2026-07-26T02:09:09.450Z
+pubDate: 2026-07-16T02:18:55.563Z
 category: ceremony-planning
 product: scripts
 ---

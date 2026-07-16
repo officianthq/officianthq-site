@@ -1,7 +1,7 @@
 ---
 title: "Writing an Inclusive Ceremony Script for Any Couple"
 description: "A practical guide for officiants on writing gender-neutral, inclusive ceremony language that works naturally for any couple."
-pubDate: 2026-07-25T22:09:09.450Z
+pubDate: 2026-07-16T02:17:55.563Z
 category: scripts-wording
 product: scripts
 ---

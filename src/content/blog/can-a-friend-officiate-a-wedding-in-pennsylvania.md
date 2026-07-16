@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Pennsylvania?"
 description: "Yes — here's what Pennsylvania requires for a friend or family member to legally officiate a wedding, including its unique self-uniting option."
-pubDate: 2026-07-17T06:09:09.450Z
+pubDate: 2026-07-16T01:25:55.563Z
 category: legal-ordination
 product: checklist
 ---

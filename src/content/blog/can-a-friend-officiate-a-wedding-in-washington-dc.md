@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Washington, D.C.?"
 description: "Yes — a complete guide to Washington, D.C.'s requirements for a friend or family member officiating a wedding, including its 3-day waiting period."
-pubDate: 2026-07-29T10:09:09.450Z
+pubDate: 2026-07-16T02:38:55.563Z
 category: legal-ordination
 product: checklist
 ---

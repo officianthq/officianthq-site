@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Nevada?"
 description: "Yes — a complete guide to Nevada's requirements for a friend or family member officiating a wedding, including why it's one of the fastest states to get married in."
-pubDate: 2026-07-21T18:09:09.450Z
+pubDate: 2026-07-16T01:52:55.563Z
 category: legal-ordination
 product: checklist
 ---

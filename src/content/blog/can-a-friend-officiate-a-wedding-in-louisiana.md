@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Louisiana?"
 description: "Yes — a complete guide to Louisiana's requirements for a friend or family member officiating a wedding, including its 72-hour waiting period."
-pubDate: 2026-07-28T18:09:09.450Z
+pubDate: 2026-07-16T02:34:55.563Z
 category: legal-ordination
 product: checklist
 ---

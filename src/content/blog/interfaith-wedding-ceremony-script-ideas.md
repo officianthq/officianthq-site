@@ -1,7 +1,7 @@
 ---
 title: "Interfaith Wedding Ceremony Wording: Ready-to-Adapt Examples"
 description: "Concrete wording examples for interfaith wedding ceremonies — shared openings, blended pronouncements, and family-acknowledgment language ready to adapt."
-pubDate: 2026-07-16T10:09:09.450Z
+pubDate: 2026-07-16T01:20:55.563Z
 category: scripts-wording
 product: scripts
 ---

@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Wisconsin?"
 description: "Yes — a complete guide to Wisconsin's requirements for a friend or family member officiating a wedding, including its notable 6-day waiting period."
-pubDate: 2026-07-19T18:09:09.450Z
+pubDate: 2026-07-16T01:40:55.563Z
 category: legal-ordination
 product: checklist
 faq:

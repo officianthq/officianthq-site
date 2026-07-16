@@ -1,7 +1,7 @@
 ---
 title: "Vow Renewal Ceremony Script for Officiants"
 description: "A complete vow renewal ceremony script for couples celebrating an anniversary, with tips on tone and structure."
-pubDate: 2026-07-16T18:09:09.450Z
+pubDate: 2026-07-16T01:22:55.563Z
 category: scripts-wording
 product: scripts
 ---

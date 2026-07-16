@@ -1,7 +1,7 @@
 ---
 title: "Common Mistakes First-Time Wedding Officiants Make (and How to Avoid Them)"
 description: "The most frequent mistakes new officiants make, from legal oversights to delivery issues, and practical fixes for each one."
-pubDate: 2026-08-01T10:09:09.450Z
+pubDate: 2026-07-16T02:56:55.563Z
 category: legal-ordination
 product: checklist
 ---

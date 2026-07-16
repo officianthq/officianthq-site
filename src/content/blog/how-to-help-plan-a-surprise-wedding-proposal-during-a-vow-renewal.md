@@ -1,7 +1,7 @@
 ---
 title: "How to Help Coordinate a Surprise Element During a Ceremony"
 description: "A guide for officiants asked to help coordinate a surprise moment during a ceremony — a surprise guest, a hidden proposal reveal, or a special reveal."
-pubDate: 2026-08-02T22:09:09.450Z
+pubDate: 2026-07-16T03:05:55.563Z
 category: ceremony-planning
 product: checklist
 ---

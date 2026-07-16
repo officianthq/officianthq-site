@@ -1,7 +1,7 @@
 ---
 title: "How to Plan the Processional and Recessional Order"
 description: "A guide for officiants on helping a couple plan who walks when, in what order, during the ceremony's entrance and exit."
-pubDate: 2026-07-31T14:09:09.450Z
+pubDate: 2026-07-16T02:51:55.563Z
 category: ceremony-planning
 product: checklist
 ---

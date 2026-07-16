@@ -1,7 +1,7 @@
 ---
 title: "Rain Backup Plan Checklist for Outdoor Ceremony Officiants"
 description: "A pre-wedding planning checklist for confirming the rain backup plan as officiant — questions to ask, who to coordinate with, and what to have ready."
-pubDate: 2026-07-17T02:09:09.450Z
+pubDate: 2026-07-16T01:24:55.563Z
 category: ceremony-planning
 product: checklist
 ---

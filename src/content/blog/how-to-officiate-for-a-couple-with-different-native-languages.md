@@ -1,7 +1,7 @@
 ---
 title: "How to Officiate a Bilingual Wedding Ceremony"
 description: "A guide for officiants handling a ceremony where the couple or guests speak more than one language, including bilingual script structure."
-pubDate: 2026-08-03T06:09:09.450Z
+pubDate: 2026-07-16T03:07:55.563Z
 category: scripts-wording
 product: scripts
 ---

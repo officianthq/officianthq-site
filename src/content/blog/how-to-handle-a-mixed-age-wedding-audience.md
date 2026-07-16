@@ -1,7 +1,7 @@
 ---
 title: "How to Write a Ceremony for a Guest List With Young Kids and Older Relatives"
 description: "A guide for officiants on writing and delivering a ceremony that works well for a wide age range of guests, from young children to elderly relatives."
-pubDate: 2026-08-01T02:09:09.450Z
+pubDate: 2026-07-16T02:54:55.563Z
 category: nerves-delivery
 product: scripts
 ---

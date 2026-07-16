@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Ceremony for an Introverted Couple"
 description: "A guide for officiants on reading and adjusting to a couple who prefers a quieter, less performative ceremony style."
-pubDate: 2026-08-05T06:09:09.450Z
+pubDate: 2026-07-16T03:19:55.563Z
 category: ceremony-planning
 product: checklist
 ---

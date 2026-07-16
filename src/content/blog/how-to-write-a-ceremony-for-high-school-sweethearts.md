@@ -1,7 +1,7 @@
 ---
 title: "Writing Ceremony Remarks for High School Sweethearts"
 description: "A guide for officiants writing remarks for a couple who met in high school, with tips on capturing a long relationship history meaningfully."
-pubDate: 2026-08-05T02:09:09.450Z
+pubDate: 2026-07-16T03:18:55.563Z
 category: scripts-wording
 product: scripts
 ---

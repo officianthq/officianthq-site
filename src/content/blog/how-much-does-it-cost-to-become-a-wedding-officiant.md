@@ -1,7 +1,7 @@
 ---
 title: "How Much Does It Cost to Become a Wedding Officiant?"
 description: "A clear breakdown of the real costs involved in becoming ordained online and officiating a friend's wedding, from free options to optional extras."
-pubDate: 2026-07-30T22:09:09.450Z
+pubDate: 2026-07-16T02:47:55.563Z
 category: legal-ordination
 product: checklist
 faq:

@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Alabama?"
 description: "Yes — a complete guide to Alabama's requirements for a friend or family member officiating a wedding, including its unusual solemnization-only law."
-pubDate: 2026-07-20T14:09:09.450Z
+pubDate: 2026-07-16T01:45:55.563Z
 category: legal-ordination
 product: checklist
 faq:

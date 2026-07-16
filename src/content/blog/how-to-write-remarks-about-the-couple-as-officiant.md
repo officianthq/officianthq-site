@@ -1,7 +1,7 @@
 ---
 title: "How to Write Meaningful Remarks About the Couple as Officiant"
 description: "A practical guide for officiants on gathering stories and writing personal remarks about the couple that feel genuine, not generic."
-pubDate: 2026-07-25T06:09:09.450Z
+pubDate: 2026-07-16T02:13:55.563Z
 category: scripts-wording
 product: scripts
 ---

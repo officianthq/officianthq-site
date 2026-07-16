@@ -1,7 +1,7 @@
 ---
 title: "Writing Ceremony Remarks for a Couple Who Had a Long-Distance Relationship"
 description: "A guide for officiants on incorporating a couple's long-distance relationship history into meaningful, specific ceremony remarks."
-pubDate: 2026-08-04T18:09:09.450Z
+pubDate: 2026-07-16T03:16:55.563Z
 category: scripts-wording
 product: scripts
 ---

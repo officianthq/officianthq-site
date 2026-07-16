@@ -1,7 +1,7 @@
 ---
 title: "Can a Friend Officiate a Wedding in Oklahoma?"
 description: "Yes — a complete guide to Oklahoma's requirements for a friend or family member officiating a wedding, including its no-waiting-period process."
-pubDate: 2026-07-29T02:09:09.450Z
+pubDate: 2026-07-16T02:36:55.563Z
 category: legal-ordination
 product: checklist
 ---
