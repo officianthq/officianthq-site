@@ -1,8 +1,8 @@
-name: Daily redeploy for scheduled posts
+name: Redeploy for scheduled posts (every 4 hours)
 
 on:
   schedule:
-    - cron: "0 13 * * *"
+    - cron: "0 */4 * * *"
   workflow_dispatch: {}
 
 jobs:
