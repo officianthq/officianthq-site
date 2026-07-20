@@ -1,5 +1,5 @@
 ---
-title: "Officiating a Symbolic Ceremony for a Couple Legally Married Abroad"
+title: "Symbolic Ceremony for Couples Married Abroad"
 description: "A guide for officiants handling a US ceremony for a couple who legally married in another country, including how this differs from a standard ceremony."
 pubDate: 2026-07-16T03:13:55.563Z
 category: ceremony-planning
