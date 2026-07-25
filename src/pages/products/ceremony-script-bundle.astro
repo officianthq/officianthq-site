@@ -9,9 +9,19 @@ const jsonLd = [{
   name: "Wedding Ceremony Script Bundle",
   description: "6 complete, editable wedding ceremony scripts plus mix-and-match openings, vows, ring exchanges, and pronouncements for first-time officiants.",
   brand: { "@type": "Brand", name: SITE_NAME },
+  sku: "OHQ-SCRIPTS-01",
   url: `${SITE_URL}/products/ceremony-script-bundle`,
   image: heroImage?.url,
-  offers: { "@type": "Offer", price: "19.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_SCRIPTS },
+  offers: {
+    "@type": "Offer",
+    price: "19.00",
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    itemCondition: "https://schema.org/NewCondition",
+    priceValidUntil: "2027-12-31",
+    url: GUMROAD_SCRIPTS,
+    seller: { "@type": "Organization", name: SITE_NAME },
+  },
 }];
 ---
 <Base
