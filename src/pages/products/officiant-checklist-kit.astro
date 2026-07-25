@@ -9,9 +9,19 @@ const jsonLd = [{
   name: "First-Time Officiant Checklist & Timeline Kit",
   description: "A 12-week countdown timeline, legal to-do checklist, rehearsal guide, and day-of run sheet for first-time wedding officiants.",
   brand: { "@type": "Brand", name: SITE_NAME },
+  sku: "OHQ-CHECKLIST-01",
   url: `${SITE_URL}/products/officiant-checklist-kit`,
   image: heroImage?.url,
-  offers: { "@type": "Offer", price: "9.00", priceCurrency: "USD", availability: "https://schema.org/InStock", url: GUMROAD_CHECKLIST },
+  offers: {
+    "@type": "Offer",
+    price: "9.00",
+    priceCurrency: "USD",
+    availability: "https://schema.org/InStock",
+    itemCondition: "https://schema.org/NewCondition",
+    priceValidUntil: "2027-12-31",
+    url: GUMROAD_CHECKLIST,
+    seller: { "@type": "Organization", name: SITE_NAME },
+  },
 }];
 ---
 <Base
