@@ -69,6 +69,17 @@ That county rule is easy to miss when a venue sits near a county line. Confirm t
 
 Illinois law protects a marriage inadvertently solemnized in another Illinois county, but treat that as a safety net, not a plan.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Illinois</p>
+  <p class="product-cta-title">Officiating in Illinois? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Timing: one day to take effect, then 60 days
 
 Illinois is not a same-day-license state. Under 750 ILCS 5/207, a license becomes effective one day after the date of issuance.
@@ -174,3 +185,9 @@ Illinois is straightforward for friend officiants: get ordained, stay in good st
 Respect the license rules instead — right county, effective the next day, 60-day window, and the certificate back within 10 days.
 
 *This guide is informational, not legal advice, confirm with county clerk/probate court — in Illinois, the county clerk who issued the license — for current requirements.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
