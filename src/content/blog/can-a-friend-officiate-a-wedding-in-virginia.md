@@ -51,6 +51,17 @@ Do not assume an out-of-state friend can use this route everywhere. Some courts 
 
 Apply well before the wedding, and keep the signed order safe. Bring a copy on the wedding day. It is your proof that you were authorized to perform the ceremony.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Virginia</p>
+  <p class="product-cta-title">Officiating in Virginia? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Route two: minister registration through the circuit court
 
 Section 20-23 covers ministers. A minister of any religious denomination must produce proof of ordination to a Virginia circuit court, its judge, or its clerk.
@@ -122,3 +133,9 @@ A friend can officiate in Virginia, but only with circuit court authorization ob
 Online ordination alone is not enough, and minister registration is discretionary. The license lasts 60 days, no witnesses or waiting period are required, and the return deadline is five days.
 
 *This guide is general information, not legal advice. Always confirm current requirements with the circuit court clerk handling the authorization and the marriage license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
