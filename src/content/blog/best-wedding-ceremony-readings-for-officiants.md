@@ -29,6 +29,10 @@ Ask three questions. Do they want guests to smile, reflect, or feel their faith 
 
 A confident speaker can carry lyrical language, while a nervous reader needs short lines and plain words. Build readings into the flow using our [wedding ceremony outline](/blog/wedding-ceremony-outline-order-of-events), rather than bolting them on.
 
+![Hands holding an open book with poetry pages](https://images.pexels.com/photos/6248721/pexels-photo-6248721.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Gary Barnes](https://www.pexels.com/photo/person-reading-interesting-book-in-hands-6248721/) via Pexels.*
+
 ## Short readings that still land
 
 Short readings suit elopements, micro weddings, and ceremonies with several other elements. Aim for under two minutes, read slowly, with a clear introduction and ending.
@@ -59,6 +63,17 @@ Genesis 2:24 and Mark 10:6-9 are traditional church choices, while Psalm 121, Ps
 
 Do not assume every guest shares the couple's faith. A warm introduction can honour the text without turning it into a sermon, and our [interfaith ceremony script ideas](/blog/interfaith-wedding-ceremony-script-ideas) help place sacred texts respectfully.
 
+<aside class="product-cta" aria-label="Wedding Ceremony Script Bundle">
+  <p class="product-cta-eyebrow">Words that land</p>
+  <p class="product-cta-title">Need the full ceremony around that reading?</p>
+  <p class="product-cta-text">Six complete, ready-to-read scripts with openings, vows, rings and pronouncements you can personalise.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/hafmam" target="_blank" rel="noopener">Get the 6 Scripts — $19</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Non-religious and humanist readings
 
 Non-religious readings often focus on choice, friendship, curiosity, and building a life together. That language suits civil and humanist ceremonies especially well, and feels ceremonial without religious claims.
@@ -68,6 +83,10 @@ Look for poems about attention: noticing each other, listening well, and making 
 Couples who love science may enjoy readings about atoms, gravity, or the scale of the universe, provided the science is accurate. Original prose naming their city, families, or shared rituals can feel unmistakably theirs.
 
 Avoid calling a reading "spiritual but not religious" unless the couple uses that language. Our [non-religious wedding ceremony script](/blog/non-religious-wedding-ceremony-script) shows how readings and vows can still feel formal and moving.
+
+![Hands holding an open book surrounded by blooming magnolias outdoors](https://images.pexels.com/photos/4218863/pexels-photo-4218863.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [kaboompics](https://www.pexels.com/photo/opened-book-in-hands-of-person-against-floral-background-on-sunny-day-4218863/) via Pexels.*
 
 ## Romantic classics and modern favourites
 
@@ -112,3 +131,9 @@ Give couples a shortlist of six, not sixty: two short, two warm, one funny or fa
 Cut anything needing heavy editing to become acceptable. A reading should need trimming for length, not surgery for meaning, and it should not repeat the vows word for word.
 
 Finally, print the agreed text inside the ceremony script. Do not rely on the reader bringing the only copy, because chosen well, a reading becomes the moment guests quote on the drive home.
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
