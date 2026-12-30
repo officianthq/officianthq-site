@@ -175,6 +175,17 @@ End with a clear [wedding pronouncement](/blog/wedding-pronouncement-wording-exa
 
 Done well, handfasting gives guests a picture they will remember: two people, hands joined, choosing each other in front of everyone they love.
 
+<aside class="officiant-notes" aria-label="Questions readers ask about handfasting">
+  <p class="officiant-notes-eyebrow">From the OfficiantHQ team</p>
+  <h3 class="officiant-notes-title">Questions Readers Ask About This</h3>
+  <ul class="officiant-notes-list">
+    <li><strong>Q: How long should the cords be, and how do the couple hold their hands?</strong><br>A: About 5–6 feet per cord suits two hands: shorter cords force tight, awkward wraps, while much longer ones tangle and hide the knot in photos. Have the couple clasp right hand to right hand (or stack palms, as rehearsed) and keep wrists relaxed and slightly raised so guests and the photographer can see the binding form.</li>
+    <li><strong>Q: How long does handfasting take, and do the cords stay on for the rest of the ceremony?</strong><br>A: Budget 3–4 minutes including your explanation — one line such as "an old tradition of binding promises, literally tying the knot" prevents confused whispering from guests who have never seen it. Most couples slip their hands out together right after the tying, keeping the knot intact; a few stay bound through the pronouncement. Decide at the rehearsal, not on the day.</li>
+    <li><strong>Q: Can children or family members take part in the tying?</strong><br>A: Yes — this is one of handfasting's strengths for blended families. Give each participant their own cord or ribbon to lay across the couple's hands with one short line of blessing, then you tie the final knot. Keep each contribution to a sentence so the ritual stays under four minutes, and rehearse the handoffs so nobody fumbles with loose ends.</li>
+    <li><strong>Q: What do we do with the tied cord afterwards, and what about wind outdoors?</strong><br>A: Many couples keep the intact knot as a keepsake — frame it, or store it with the marriage certificate — which is another reason to practise slipping hands out without untying. Outdoors, choose heavier braided cord over light ribbon, or pin ribbon ends discreetly until the tying moment. Compare phrasing in our <a href="/blog/unity-ceremony-wording-examples">unity ceremony wording examples</a> and slot the ritual into the <a href="/blog/wedding-ceremony-outline-order-of-events">full ceremony outline</a> so the flow stays tight.</li>
+  </ul>
+</aside>
+
 <aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
   <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
   <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
