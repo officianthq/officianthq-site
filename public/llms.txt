@@ -1,30 +1,49 @@
 # Officiant HQ
 
-> Scripts, checklists, and calm guidance for first-time wedding officiants — for friends and family members asked to officiate a wedding.
+> Scripts, checklists, and calm guidance for first-time wedding officiants — friends and family asked to officiate a wedding. 165 guides, updated daily. Full text of key guides: https://officianthq.space/llms-full.txt
 
-Officiant HQ (officianthq.space) publishes practical guides for first-time, non-professional wedding officiants: complete ceremony scripts, wording examples, legal and ordination basics by state, ceremony planning, and delivery confidence. It also sells editable ceremony script bundles and an officiant checklist kit (DOCX + PDF).
+Officiant HQ (officianthq.space, published by Authority Aid) helps first-time, non-professional officiants: complete ceremony scripts, wording examples, state-by-state legal/ordination guides, ceremony planning, and delivery confidence. Legal guides are general information, not legal advice; the county clerk has the final word.
 
-## Key pages
+## Key guides
+- [Short and sweet ceremony script](https://officianthq.space/blog/short-and-sweet-wedding-ceremony-script)
+- [Wedding ceremony outline](https://officianthq.space/blog/wedding-ceremony-outline)
+- [Funny officiant opening lines](https://officianthq.space/blog/funny-wedding-officiant-opening-lines)
+- [Ring exchange wording](https://officianthq.space/blog/ring-exchange-wording-for-officiants)
+- [Pronouncement wording](https://officianthq.space/blog/wedding-pronouncement-wording)
+- [How much does a wedding officiant cost](https://officianthq.space/blog/how-much-does-it-cost-to-become-a-wedding-officiant)
+- [What if I mess up](https://officianthq.space/blog/what-to-do-if-you-mess-up-while-officiating)
+- [Best ceremony readings](https://officianthq.space/blog/best-wedding-ceremony-readings-for-officiants)
+- [Handfasting script](https://officianthq.space/blog/handfasting-ceremony-script-and-wording)
+- [Unity ceremony wording](https://officianthq.space/blog/unity-ceremony-wording-examples)
+- [Officiant attire](https://officianthq.space/blog/wedding-officiant-attire-for-women-and-men)
+- [Signing the marriage license](https://officianthq.space/blog/signing-the-marriage-license-guide-for-officiants)
+- [How to get ordained online](https://officianthq.space/blog/how-to-get-ordained-online-to-officiate-a-wedding)
 
-- [Home](https://officianthq.space/): Overview for first-time officiants, with script bundle and free sample offers.
-- [Blog / All guides](https://officianthq.space/blog): All 160 officiant guides.
-- [About](https://officianthq.space/about): About Officiant HQ.
-- [Contact](https://officianthq.space/contact): Contact page.
+## State legal guides (can a friend officiate?)
+- [Texas](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-texas)
+- [California](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-california)
+- [New York](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-new-york)
+- [Florida](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-florida)
+- [Pennsylvania](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-pennsylvania)
+- [Illinois](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-illinois)
+- [Ohio](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-ohio)
+- [Georgia](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-georgia)
+- [North Carolina](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-north-carolina)
+- [Virginia](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-virginia)
+- [Washington State](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-washington-state)
+- [Arizona](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-arizona)
+- [Colorado](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-colorado)
+- [Minnesota](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-minnesota)
+- [District Of Columbia](https://officianthq.space/blog/can-a-friend-officiate-a-wedding-in-washington-dc)
+- All 51 state guides: https://officianthq.space/legal-ordination
 
-## Products
+## Products (editable DOCX + PDF, instant download)
+- [Free Sample Script — $0](https://authorityaid.gumroad.com/l/lvawri): complete Short & Sweet ceremony script.
+- [Ceremony Script Bundle — $19](https://authorityaid.gumroad.com/l/hafmam): 6 scripts (traditional, modern, short, interfaith, elopement, vow renewal).
+- [Officiant Checklist & Timeline Kit — $9](https://authorityaid.gumroad.com/l/lcmprp): 12-week countdown, legal checklist, rehearsal guide, day-of run sheet.
+- [Complete Officiant Bundle — $24](https://authorityaid.gumroad.com/l/uhhsg): scripts + checklist together.
 
-- [Complete Officiant Bundle](https://officianthq.space/products/complete-officiant-bundle): 6 complete ceremony scripts plus the 12-week officiant checklist and timeline kit (editable DOCX + PDF).
-- [Ceremony Script Bundle](https://officianthq.space/products/ceremony-script-bundle): 6 complete, editable wedding ceremony scripts — traditional, modern, short, interfaith, elopement, and vow renewal.
-- [Officiant Checklist & Timeline Kit](https://officianthq.space/products/officiant-checklist-kit): 12-week countdown timeline, legal to-do checklist, rehearsal guide, and day-of run sheet.
-- [Free Sample Script](https://authorityaid.gumroad.com/l/lvawri): One complete short-and-sweet ceremony script, free.
-
-## Guide categories
-
-- [Scripts & Wording](https://officianthq.space/scripts-wording): Ceremony scripts, vows, ring exchange, pronouncements, openings, and wording examples.
-- [Legal & Ordination](https://officianthq.space/legal-ordination): Ordination, marriage licenses, and state-by-state rules for friend officiants.
-- [Ceremony Planning](https://officianthq.space/ceremony-planning): Ceremony order, processionals, readings, unity rituals, and planning checklists.
-- [Nerves & Delivery](https://officianthq.space/nerves-delivery): Calming nerves, voice and microphone technique, and recovering from mistakes.
-
-## Notes
-
-- Legal and ordination guides are general information, not legal advice. Officiants should confirm requirements with the county clerk where the marriage license is issued.
+## Elsewhere
+- Pinterest: https://www.pinterest.com/OfficiantHQ/
+- Store: https://authorityaid.gumroad.com
+- About / editorial process: https://officianthq.space/about
