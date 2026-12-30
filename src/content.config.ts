@@ -7,6 +7,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     pubDate: z.coerce.date(),
+    updatedDate: z.coerce.date().optional(),
     category: z.enum(["scripts-wording", "legal-ordination", "ceremony-planning", "nerves-delivery"]),
     product: z.enum(["scripts", "checklist", "bundle"]).default("scripts"),
     faq: z.array(z.object({ q: z.string(), a: z.string() })).optional(),
