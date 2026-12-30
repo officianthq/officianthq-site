@@ -77,6 +77,17 @@ Do not confuse that flexibility with the return deadline. The ceremony date star
 
 If plans change significantly, the couple should still confirm with the issuing probate court that nothing else needs updating.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Georgia</p>
+  <p class="product-cta-title">Officiating in Georgia? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Witnesses are not required
 
 Georgia does not require witnesses to be present at the ceremony. It also does not require witness signatures on the returned license.
@@ -159,3 +170,9 @@ Georgia is one of the simpler states for a friend officiant. There is no registr
 The responsibilities are still real: be properly authorized, complete the certificate carefully, and return it to the issuing probate court within 30 days.
 
 *This guide is informational, not legal advice, confirm with county clerk/probate court — in Georgia, the probate court that issued the license — for current requirements.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
