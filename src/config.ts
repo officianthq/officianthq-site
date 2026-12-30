@@ -7,6 +7,7 @@ export const SITE_TAGLINE = "Scripts, checklists, and calm guidance for first-ti
 export const GUMROAD_SCRIPTS = "https://authorityaid.gumroad.com/l/hafmam";
 export const GUMROAD_CHECKLIST = "https://authorityaid.gumroad.com/l/lcmprp";
 export const GUMROAD_BUNDLE = "https://authorityaid.gumroad.com/l/uhhsg";
+export const GUMROAD_FREE_SAMPLE = "https://authorityaid.gumroad.com/l/lvawri";
 
 export const CATEGORIES = {
   "scripts-wording": "Scripts & Wording",
