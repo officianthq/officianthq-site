@@ -59,6 +59,17 @@ If the couple is eloping, how to officiate an elopement and an elopement ceremon
 
 One caution: follow the issuing clerk's instructions for filling in the certificate. Counties explain how self-solemnizing couples should complete the officiant section. Do not invent a title for yourselves.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Colorado</p>
+  <p class="product-cta-title">Officiating in Colorado? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Marriage license timing: no waiting period, 35-day window
 
 Colorado has no waiting period. A couple can get the license and marry the same day. Colorado is often listed among [states with no marriage license waiting period](/blog/states-with-no-marriage-license-waiting-period) for good reason.
@@ -124,3 +135,9 @@ A friend can officiate a Colorado wedding after ordination, with no registration
 Remember the numbers: no waiting period, 35 days to use the license, no witnesses required, and 63 days to return the certificate. Confirm the details with the issuing county clerk.
 
 *This guide is general information, not legal advice. Always confirm current requirements with the county clerk and recorder's office issuing the license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
