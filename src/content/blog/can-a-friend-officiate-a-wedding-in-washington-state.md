@@ -68,6 +68,17 @@ County auditor pages state that the waiting period cannot be waived. Do not plan
 
 This rule catches couples planning a quick elopement. A Friday application does not automatically support a Saturday ceremony, so build the wait into the schedule.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Washington State</p>
+  <p class="product-cta-title">Officiating in Washington State? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## The 60-day validity window
 
 The same statute sets the outer limit. The license becomes void if the marriage is not solemnized within 60 days of the date the license was issued.
@@ -145,3 +156,9 @@ Respect the three-day wait, stay inside the 60-day window, and line up two atten
 For a complete legal checklist and week-by-week planning timeline, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).
 
 *This guide is informational, not legal advice. Always confirm current requirements with the specific county auditor's office handling the marriage license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
