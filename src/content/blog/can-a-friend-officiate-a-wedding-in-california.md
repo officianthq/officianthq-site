@@ -62,6 +62,17 @@ Apply early. County programs may require weeks of lead time and an in-person app
 
 A deputy commissioner's authority can extend throughout California. Still, follow the appointing county's instructions exactly. The appointment is for the named ceremony, not a general officiant license.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in California</p>
+  <p class="product-cta-title">Officiating in California? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Public license versus confidential license
 
 California has two license types, and the difference affects witnesses and where you return the form. Ask the couple which type they obtained before you plan the signing.
@@ -149,3 +160,9 @@ Yes, a friend can officiate in California. Get ordained, or seek a deputy commis
 Your critical duties are reviewing the valid license, hearing the couple's declaration, following the witness rule for its type, and returning it to the correct office within 10 days.
 
 *This guide is general information, not legal advice. Confirm current requirements with the county clerk that issued the couple's marriage license before the ceremony.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
