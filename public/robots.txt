@@ -2,4 +2,27 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
+# AI search / answer engines — explicitly welcome
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: Bingbot
+Allow: /
+User-agent: DuckDuckBot
+Allow: /
+
+# AI-readable summaries: https://officianthq.space/llms.txt and /llms-full.txt
 Sitemap: https://officianthq.space/sitemap-index.xml
