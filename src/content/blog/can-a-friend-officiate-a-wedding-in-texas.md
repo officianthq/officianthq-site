@@ -154,15 +154,14 @@ No county registration and no witnesses are required. The main risks are officia
 
 *This guide is general information, not legal advice. Confirm current requirements with the county clerk who issued the couple's marriage license before the ceremony.*
 
-<aside class="officiant-notes" aria-label="OfficiantHQ Notes">
+<aside class="officiant-notes" aria-label="Questions readers ask about officiating in Texas">
   <p class="officiant-notes-eyebrow">From the OfficiantHQ team</p>
-  <h3 class="officiant-notes-title">OfficiantHQ Notes: Extra Tips for This Ceremony</h3>
+  <h3 class="officiant-notes-title">Questions Readers Ask About This</h3>
   <ul class="officiant-notes-list">
-    <li><strong>Photograph the license twice:</strong> once before the ceremony and once after signing. If the form is delayed in the mail, the couple still has the license number and exact names for the clerk.</li>
-    <li><strong>Check name spellings against ID:</strong> a misspelled middle name is easier to fix before the ceremony than after recording. Read every name aloud with the couple at the rehearsal.</li>
-    <li><strong>Plan for Texas heat:</strong> for outdoor ceremonies, keep the signed license in a rigid folder in the shade, and use a dark pen that will not skip on warm paper.</li>
-    <li><strong>Order certified copies early:</strong> remind the couple to request certified copies when the license is recorded; banks, insurers, and name-change paperwork usually ask for certified copies, not a phone photo.</li>
-    <li><strong>Keep learning:</strong> our <a href="/blog/signing-the-marriage-license-guide-for-officiants">marriage license signing guide</a> walks through the signing moment, and <a href="/blog/what-to-bring-on-wedding-day-as-the-officiant">what to bring on wedding day</a> covers the folder, pens, and backup script.</li>
+    <li><strong>Q: The license was issued in one Texas county, but the wedding is in another — is that a problem?</strong><br>A: No. A Texas marriage license can be used for a ceremony anywhere in Texas. What matters is the return: the completed license goes back to the county clerk who issued it, within 30 days of the ceremony — not to the county where the wedding happened. Confirm the return address on the license itself before the day.</li>
+    <li><strong>Q: What exactly do I write on the license as the officiant?</strong><br>A: Typically your signature, printed name, title (for example, "Minister"), the date and place of the ceremony, and your address if the form asks for it. Read every field at the rehearsal, check name spellings against the couple's ID, and use a dark pen that will not skip. Our <a href="/blog/signing-the-marriage-license-guide-for-officiants">marriage license signing guide</a> walks through the signing moment step by step.</li>
+    <li><strong>Q: What if I make a mistake on the license, or it gets lost or damaged?</strong><br>A: Do not use correction fluid or rewrite the form yourself. Photograph the license before and after signing so you always have the license number and exact names, then call the issuing county clerk promptly — clerks deal with corrections and replacements regularly and will tell you the exact affidavit or reissue process for that county.</li>
+    <li><strong>Q: After the wedding, how does the couple prove they are married?</strong><br>A: Once the clerk records the returned license, the couple should order certified copies — banks, insurers, employers, and name-change paperwork usually require a certified copy, not a phone photo. Remind them when you hand over the paperwork, and see <a href="/blog/what-to-bring-on-wedding-day-as-the-officiant">what to bring on wedding day</a> for the folder-and-backup routine that keeps the license safe in Texas heat.</li>
   </ul>
 </aside>
 
