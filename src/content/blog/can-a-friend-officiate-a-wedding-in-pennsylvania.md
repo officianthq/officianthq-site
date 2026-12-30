@@ -57,6 +57,17 @@ So the honest answer is uncertainty, not a flat yes or no. Some couples accept t
 
 Do not assume the license office will clear your officiant in advance. County offices issue licenses and record returns. They may not confirm or deny whether a particular friend is qualified.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Pennsylvania</p>
+  <p class="product-cta-title">Officiating in Pennsylvania? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## The self-uniting license: Pennsylvania's safer workaround
 
 Pennsylvania law also provides for marriages solemnized by the parties themselves. This is commonly called a self-uniting marriage license. It is often described as the Quaker option, reflecting Quaker tradition.
@@ -122,3 +133,9 @@ If the couple prefers a regular license, the officiant must actually be qualifie
 Remember the timing: a waiting period before issuance, 60 days of validity, and ten days to return the duplicate. Confirm the details with the issuing county before the wedding.
 
 *This guide is general information, not legal advice. Always confirm current requirements with the county Orphans' Court or Register of Wills office issuing the license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
