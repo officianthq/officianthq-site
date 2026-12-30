@@ -61,6 +61,21 @@ For blended families, our guide to [handling a blended-family wedding](/blog/how
 
 Keep children's roles simple and optional. A child who changes their mind on the day should be met with warmth, not pressure in front of guests.
 
+<aside class="product-cta" aria-label="Wedding Ceremony Script Bundle">
+  <p class="product-cta-eyebrow">Ready-to-read scripts</p>
+  <p class="product-cta-title">Build the whole ceremony, not just the unity moment</p>
+  <p class="product-cta-text">Six complete scripts with a mix-and-match section library for openings, readings and vows.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/hafmam" target="_blank" rel="noopener">Get the 6 Scripts — $19</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
+![Couple holding wedding rings in sand, symbolizing love and union](https://images.pexels.com/photos/1146345/pexels-photo-1146345.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/two-person-s-hands-holding-a-sand-1146345/) via Pexels.*
+
 ## Sand ceremony wording: couple only
 
 Sand blending is forgiving outdoors and creates a keepsake vessel. Use distinct colours, a wide-mouth container, and funnels tested with the actual sand.
@@ -121,6 +136,10 @@ Whatever the ritual, use our [personalising a ceremony script](/blog/how-to-pers
 
 Original wording beats copied internet text. It fits the action, the family, and the couple, and it avoids permission problems when ceremonies are recorded or shared.
 
+![Bride and groom holding candles during a warm, intimate wedding ceremony](https://images.pexels.com/photos/18950243/pexels-photo-18950243.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/bride-and-groom-holding-lit-candlesticks-18950243/) via Pexels.*
+
 ## Placement, timing, and transitions
 
 Place the unity ceremony after the vows and before or after the rings. That order lets the ritual illustrate promises, then moves toward the pronouncement without losing momentum.
@@ -140,3 +159,9 @@ Confirm props, backups, table placement, lighter or funnels, cord length, box to
 End the segment with a pause and a smile, then move to the [pronouncement wording](/blog/wedding-pronouncement-wording-examples) sequence. Guests should feel the ceremony rising, not restarting.
 
 Chosen thoughtfully, a unity ceremony becomes the image guests describe afterwards. That is the standard: one symbol, clear words, and no awkward silence while someone hunts for a lighter.
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
