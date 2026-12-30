@@ -55,6 +55,10 @@ For religious venues, keep a light shawl or jacket available for covered shoulde
 
 Footwear should match the surface, not only the outfit. Block heels, wedges, elegant flats, or polished ankle boots beat stilettos on lawns and gravel.
 
+![Two men in suits speaking at an indoor ceremony](https://images.pexels.com/photos/19893218/pexels-photo-19893218.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/men-in-suits-speaking-at-ceremony-19893218/) via Pexels.*
+
 ## Attire for men: suits and separates
 
 A well-fitted navy or charcoal suit is the officiant workhorse. It suits most dress codes, photographs cleanly, and does not compete with the couple.
@@ -66,6 +70,17 @@ Shirts should be pressed, collars should sit properly, and ties should match for
 Avoid novelty ties, loud pocket squares, and statement socks unless the couple wants humour. Small personality is fine; costume energy is not.
 
 Shoes should be polished and broken in. You may stand for a long ceremony, walk a processional route, and cross grass, stone, or sand without warning.
+
+<aside class="product-cta" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-eyebrow">Look ready, feel ready</p>
+  <p class="product-cta-title">Dressed for the day? Now get the words ready too</p>
+  <p class="product-cta-text">Six complete scripts plus the 12-week checklist and day-of run sheet, in Word + PDF.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
 
 ## Black tie, formal, cocktail, and casual
 
@@ -92,6 +107,10 @@ When dress-code language is vague, ask for a photo of what the wedding party is 
 **Winter.** Structured coats, thermal layers under formal clothes, and shoes with grip matter. Remove bulky outerwear before the ceremony if the venue allows, so photographs stay clean.
 
 Always check the forecast the day before, not only the season. A rainy plan, spare shoes, and a small towel in your car can save your entrance.
+
+![Beach wedding ceremony with a floral arch and officiant](https://images.pexels.com/photos/35760213/pexels-photo-35760213.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/romantic-beach-wedding-ceremony-with-floral-arch-35760213/) via Pexels.*
 
 ## Venue-specific choices
 
@@ -136,3 +155,8 @@ Invest first in fit, shoes, and fabrics that travel well. A well-fitted mid-pric
 For another angle on expectations, see [what the officiant should wear to the wedding](/blog/what-should-the-officiant-wear-to-the-wedding). Then confirm choices with each couple, because their wedding sets the standard.
 
 Dress like the calm centre of the ceremony: polished, comfortable, and easy to forget. That is exactly what lets the couple be unforgettable.
+
+<aside class="product-cta product-cta-slim" aria-label="Free sample ceremony script">
+  <p class="product-cta-text"><strong>Not sure yet?</strong> Start with a complete 7–8 minute ceremony script, free.</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Get the Free Sample — $0</a></p>
+</aside>
