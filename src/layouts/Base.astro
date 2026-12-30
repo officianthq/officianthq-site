@@ -41,6 +41,8 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
     {jsonLd.map((block) => (
       <script type="application/ld+json" set:html={JSON.stringify(block)} />
     ))}
+    <link rel="preconnect" href="https://images.pexels.com" />
+    <link rel="preconnect" href="https://www.googletagmanager.com" />
     <style is:global>
       :root {
         --ink: #2b2540;
@@ -148,17 +150,6 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
       }
       .cta-box h3 { margin-top: 0; }
     </style>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6RS3FVCN8M"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6RS3FVCN8M');
-</script>
-
 
   </head>
   <body>
