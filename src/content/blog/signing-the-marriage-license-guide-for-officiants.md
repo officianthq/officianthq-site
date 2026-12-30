@@ -51,6 +51,10 @@ Never sign for someone else, backdate a signature, or let a guest sign as witnes
 
 If you became ordained online, ensure your credentials match what the jurisdiction accepts. Our guide to [getting ordained online](/blog/how-to-get-ordained-online-to-officiate-a-wedding) covers preparation, but local acceptance is the real test.
 
+![Smiling bride and groom signing the marriage certificate during their wedding ceremony](https://images.pexels.com/photos/37103098/pexels-photo-37103098.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Marlon Averruz](https://www.pexels.com/photo/happy-couple-signing-marriage-certificate-at-wedding-37103098/) via Pexels.*
+
 ## When to sign: immediately after the ceremony
 
 Sign immediately after the ceremony, before family photographs and reception entrances scatter the wedding party. Five quiet minutes then saves frantic searching later.
@@ -64,6 +68,17 @@ Do not sign before the ceremony unless the clerk specifically instructs that seq
 If the couple wants a ceremonial signing photograph during the ceremony, clarify whether that is the legal document or a keepsake. Many couples sign a decorative certificate publicly and the legal license privately.
 
 That distinction protects the legal document from spills, wind, and rushed handwriting. It also lets the photographer capture the moment without hovering over personal details.
+
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Don't miss a step</p>
+  <p class="product-cta-title">Keep every legal step on one checklist</p>
+  <p class="product-cta-text">A 12-week timeline, legal to-do list, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
 
 ## Black ink, handwriting, and legibility
 
@@ -107,6 +122,10 @@ Tell the couple when you have returned it, and how. That short message closes th
 
 Our guide to [what happens after the ceremony](/blog/what-happens-after-the-ceremony-officiant-duties) places license return beside thank-yous, keepsakes, and final officiant duties.
 
+![Couple’s hands with wedding rings resting on a marriage certificate](https://images.pexels.com/photos/33309077/pexels-photo-33309077.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/interracial-couple-s-wedding-rings-on-marriage-certificate-33309077/) via Pexels.*
+
 ## Copies, certificates, and what couples receive
 
 Couples often confuse the license, the signed return, and the certified marriage certificate they later order. Explain the difference in plain language before they leave for honeymoon.
@@ -130,3 +149,9 @@ Then secure the license, note the return deadline and method, and tell the coupl
 That routine takes minutes and protects the legal heart of the day. Couples hire officiants for words, but they trust them with paperwork too.
 
 This article is general information, not legal advice. Marriage law and clerk procedures vary, so confirm requirements with the issuing clerk for every wedding you officiate.
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
