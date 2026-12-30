@@ -73,6 +73,17 @@ Keep both documents together: your ordination credentials and your Ohio minister
 
 If you later leave that religious society for another, the Secretary of State requires a new minister-license application.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Ohio</p>
+  <p class="product-cta-title">Officiating in Ohio? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## The couple's license comes from probate court
 
 Ohio marriage licenses are issued by county probate courts. Both applicants generally appear in person at the probate court.
@@ -180,3 +191,9 @@ Ohio welcomes friend officiants, but it is a two-step state: ordination first, t
 Handle that early, marry within the license's 60 days, and return the certificate to the probate court within 30 days.
 
 *This guide is informational, not legal advice, confirm with county clerk/probate court — in Ohio, the probate court that issued the license — for current requirements.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
