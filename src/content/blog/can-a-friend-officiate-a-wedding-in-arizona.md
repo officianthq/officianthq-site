@@ -70,6 +70,17 @@ Ask the couple to show you the license before the wedding day. Check both names,
 
 Do not solemnize a marriage without first being presented with the marriage license. Arizona law makes that an unlawful act for an authorized officiant.
 
+<aside class="product-cta" aria-label="First-Time Officiant Checklist & Timeline Kit">
+  <p class="product-cta-eyebrow">Officiating in Arizona</p>
+  <p class="product-cta-title">Officiating in Arizona? Stay on track, week by week</p>
+  <p class="product-cta-text">A 12-week countdown, legal to-do checklist, rehearsal guide and printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lcmprp" target="_blank" rel="noopener">Get the Checklist Kit — $9</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Witnesses and the ceremony itself
 
 Arizona requires a ceremony conducted by an authorized person. At least two witnesses, each at least 18 years old, must participate in that ceremony.
@@ -143,3 +154,9 @@ Get ordained, verify the one-year license window, line up two adult witnesses, a
 For a complete legal checklist and week-by-week timeline, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).
 
 *This guide is informational, not legal advice. Always confirm current requirements with the specific clerk of the superior court's office handling the marriage license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
