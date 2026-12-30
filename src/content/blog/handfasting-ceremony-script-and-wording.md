@@ -43,6 +43,10 @@ Handfasting can also replace another unity ritual. It works especially well outd
 
 Compare options in our guide to [writing a unity ceremony script](/blog/how-to-write-a-unity-ceremony-script). Do not stack candle, sand, wine, and handfasting together unless the ceremony is deliberately long.
 
+![Close-up of a couple’s hands bound together during a handfasting ceremony](https://images.pexels.com/photos/35434715/pexels-photo-35434715.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/35434715/) via Pexels.*
+
 ## Choosing cords, ribbons, and materials
 
 Cords should be soft, long enough to wrap comfortably, and easy to see from a few rows back. Very thin ribbon disappears in photographs and slips while tying.
@@ -71,6 +75,17 @@ Colour meanings vary by tradition, family, and personal association, so present 
 - **Pink** often symbolises tenderness, romance, compassion, and kindness.
 
 - **Silver or grey** often symbolises creativity, reflection, and protection.
+
+<aside class="product-cta" aria-label="Wedding Ceremony Script Bundle">
+  <p class="product-cta-eyebrow">Ready-to-read scripts</p>
+  <p class="product-cta-title">Want word-for-word ceremony scripts like this?</p>
+  <p class="product-cta-text">Six complete scripts — traditional, modern, short, interfaith, elopement and vow renewal — in Word + PDF.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/hafmam" target="_blank" rel="noopener">Get the 6 Scripts — $19</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
 
 ## Full handfasting script structure
 
@@ -128,6 +143,10 @@ Some couples want God, blessing, or sacred language included. Use their traditio
 
 For blended traditions, our [how to personalise a ceremony script](/blog/how-to-personalize-a-wedding-ceremony-script) guide helps you balance language without diluting either side.
 
+![Interlocked hands with wedding rings outdoors](https://images.pexels.com/photos/33183579/pexels-photo-33183579.jpeg?auto=compress&cs=tinysrgb&w=1200)
+
+*Photo: [Pexels](https://www.pexels.com/photo/interlocked-hands-with-wedding-rings-outdoors-33183579/) via Pexels.*
+
 ## Tying technique that photographs well
 
 Ask the couple to stand slightly angled toward guests, not in profile only. The photographer needs hands, faces, and cords in one frame.
@@ -155,3 +174,9 @@ Use our [ring exchange wording for officiants](/blog/ring-exchange-wording-for-o
 End with a clear [wedding pronouncement](/blog/wedding-pronouncement-wording-examples), not another blessing. Guests should feel the ceremony building to a declaration, then applause.
 
 Done well, handfasting gives guests a picture they will remember: two people, hands joined, choosing each other in front of everyone they love.
+
+<aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
