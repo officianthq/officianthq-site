@@ -67,6 +67,17 @@ Keep your login details in a password manager. If you need a replacement certifi
 
 Print one copy for your wedding folder. A paper certificate is useful reassurance for the couple, even where no official asks to see it.
 
+<aside class="product-cta" aria-label="Complete Officiant Bundle">
+  <p class="product-cta-eyebrow">After ordination</p>
+  <p class="product-cta-title">Ordained? Here's everything you need next</p>
+  <p class="product-cta-text">Six complete scripts, a 12-week countdown checklist and a printable day-of run sheet.</p>
+  <p class="product-cta-actions">
+    <a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a>
+    <a class="product-cta-btn product-cta-btn-secondary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+  </p>
+  <p class="product-cta-trust">Instant download · Word + PDF · 14-day money-back guarantee</p>
+</aside>
+
 ## Step 4: Check the wedding state and county rules
 
 This is the step people skip, and it is the step that protects the marriage. Rules depend on where the ceremony happens and where the license is issued.
@@ -160,3 +171,8 @@ Get ordained online in minutes, then do the slower legal work properly. Check th
 That sequence protects the couple and lets you focus on the ceremony. For week-by-week preparation, see our [Checklist & Timeline Kit](/products/officiant-checklist-kit).
 
 *This guide is informational, not legal advice. Always confirm current requirements with the clerk, county auditor, or other office issuing the marriage license.*
+
+<aside class="product-cta product-cta-slim" aria-label="Free sample ceremony script">
+  <p class="product-cta-text"><strong>Not sure yet?</strong> Start with a complete 7–8 minute ceremony script, free.</p>
+  <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Get the Free Sample — $0</a></p>
+</aside>
