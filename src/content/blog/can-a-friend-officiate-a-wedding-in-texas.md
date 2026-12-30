@@ -154,6 +154,18 @@ No county registration and no witnesses are required. The main risks are officia
 
 *This guide is general information, not legal advice. Confirm current requirements with the county clerk who issued the couple's marriage license before the ceremony.*
 
+<aside class="officiant-notes" aria-label="OfficiantHQ Notes">
+  <p class="officiant-notes-eyebrow">From the OfficiantHQ team</p>
+  <h3 class="officiant-notes-title">OfficiantHQ Notes: Extra Tips for This Ceremony</h3>
+  <ul class="officiant-notes-list">
+    <li><strong>Photograph the license twice:</strong> once before the ceremony and once after signing. If the form is delayed in the mail, the couple still has the license number and exact names for the clerk.</li>
+    <li><strong>Check name spellings against ID:</strong> a misspelled middle name is easier to fix before the ceremony than after recording. Read every name aloud with the couple at the rehearsal.</li>
+    <li><strong>Plan for Texas heat:</strong> for outdoor ceremonies, keep the signed license in a rigid folder in the shade, and use a dark pen that will not skip on warm paper.</li>
+    <li><strong>Order certified copies early:</strong> remind the couple to request certified copies when the license is recorded; banks, insurers, and name-change paperwork usually ask for certified copies, not a phone photo.</li>
+    <li><strong>Keep learning:</strong> our <a href="/blog/signing-the-marriage-license-guide-for-officiants">marriage license signing guide</a> walks through the signing moment, and <a href="/blog/what-to-bring-on-wedding-day-as-the-officiant">what to bring on wedding day</a> covers the folder, pens, and backup script.</li>
+  </ul>
+</aside>
+
 <aside class="product-cta product-cta-slim" aria-label="Complete Officiant Bundle">
   <p class="product-cta-text"><strong>Want scripts + checklist together?</strong> The Complete Bundle pairs all 6 scripts with the 12-week checklist for $24 (separately $28).</p>
   <p class="product-cta-actions"><a class="product-cta-btn product-cta-btn-primary" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a></p>
