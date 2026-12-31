@@ -1,0 +1,300 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const title = "Marriage License Deadline Calculator — Expiry & Return Dates | OfficiantHQ";
+const description =
+  "Work out when a marriage license expires and when the signed license must be returned. Enter the issue date, validity period and wedding date — then confirm every date with the issuing clerk.";
+
+const faqs = [
+  {
+    q: "How long is a marriage license valid?",
+    a: "It varies by state and sometimes by county — common validity periods are 30, 60, or 90 days from the issue date, and a few states allow longer. The expiry date is often printed on the license itself. Choose the period your clerk gave you in the calculator, and always trust the printed license and the clerk over any online tool, including this one.",
+  },
+  {
+    q: "What happens if the license expires before the wedding?",
+    a: "An expired license generally cannot be used — the couple usually must apply and pay for a new one, and any waiting period may apply again. If your wedding date falls after the expiry date this calculator shows, contact the issuing clerk immediately to ask about reissue before the ceremony.",
+  },
+  {
+    q: "How soon must the signed license be returned after the wedding?",
+    a: "Return deadlines are set by state law and range from a few days to 30 days or more after the ceremony; some states count business days and some count calendar days. The officiant is usually responsible for returning it. Select the deadline your clerk specified, return it well before that date, and keep a photo or copy for your records.",
+  },
+  {
+    q: "Does the issue date count as day one?",
+    a: "Counting rules differ: some jurisdictions count the issue date as day one, others start the next day, and weekends or holidays can shift a deadline that lands on a non-business day. That is exactly why this calculator is a planning aid only — confirm the exact expiry and return dates with the issuing clerk.",
+  },
+  {
+    q: "Who is responsible for returning the marriage license?",
+    a: "In most states the officiant who performed the ceremony must complete, sign, and return the license to the issuing office by the deadline, though a few states allow or require the couple to return it. Ask the clerk who must return it, how (in person or by mail), and whether a certified copy is mailed automatically or must be ordered.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "Marriage License Deadline Calculator",
+      url: "https://officianthq.space/tools/marriage-license-deadline-calculator",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description,
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<Base title={title} description={description} noindex={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <div class="narrow tool-wrap">
+    <p class="sans tool-kicker"><a href="/tools">Officiant tools</a> · Free calculator</p>
+    <h1>Marriage License Deadline Calculator</h1>
+    <p>
+      Two dates trip up first-time officiants: the day the marriage license <strong>expires</strong>
+      (the wedding must happen on or before it) and the deadline to <strong>return</strong> the
+      signed license after the ceremony. Enter the issue date and the periods your clerk gave you,
+      and this calculator works out both dates.
+    </p>
+    <p class="tool-disclaimer" role="note">
+      <strong>Planning aid only — confirm with the clerk.</strong> License validity, waiting
+      periods, and return deadlines vary by state and county, and counting rules differ. Always
+      confirm the exact expiry and return dates with the office that issued the license, and trust
+      the dates printed on the license over this tool.
+    </p>
+
+    <section class="card tool-card" aria-labelledby="calc-heading">
+      <h2 class="sans" id="calc-heading">Calculate your deadlines</h2>
+      <form id="deadline-form" novalidate>
+        <div class="tool-row">
+          <label for="issue-date">
+            License issue date
+            <span class="muted tool-hint">The date the clerk issued the license</span>
+          </label>
+          <input id="issue-date" name="issue" type="date" aria-describedby="deadline-result" />
+        </div>
+        <div class="tool-row">
+          <label for="validity-days">
+            License validity period
+            <span class="muted tool-hint">As told by your clerk / printed on the license</span>
+          </label>
+          <select id="validity-days" name="validity">
+            <option value="30">30 days</option>
+            <option value="60" selected>60 days</option>
+            <option value="90">90 days</option>
+            <option value="180">180 days</option>
+            <option value="365">365 days</option>
+          </select>
+        </div>
+        <div class="tool-row">
+          <label for="wedding-date">
+            Wedding date
+            <span class="muted tool-hint">Used for the return deadline and expiry check</span>
+          </label>
+          <input id="wedding-date" name="wedding" type="date" aria-describedby="deadline-result" />
+        </div>
+        <div class="tool-row">
+          <label for="return-days">
+            Return deadline after the wedding
+            <span class="muted tool-hint">As told by your clerk — calendar days</span>
+          </label>
+          <select id="return-days" name="return">
+            <option value="3">3 days</option>
+            <option value="5">5 days</option>
+            <option value="10" selected>10 days</option>
+            <option value="15">15 days</option>
+            <option value="30">30 days</option>
+            <option value="60">60 days</option>
+          </select>
+        </div>
+      </form>
+      <div id="deadline-result" class="tool-result" role="status" aria-live="polite">
+        <p class="tool-total" id="deadline-headline">Enter the issue date to see the expiry date.</p>
+        <ul class="tool-list" id="deadline-list"></ul>
+        <p class="muted tool-breakdown">Dates are calculated in your browser. Confirm every date with the issuing clerk before relying on it.</p>
+      </div>
+      <noscript><p class="muted">This calculator needs JavaScript. As a rule of thumb, add the validity period to the issue date for expiry, and the return period to the wedding date for the return deadline — then confirm both with the clerk.</p></noscript>
+    </section>
+
+    <h2>The two deadlines every officiant must not miss</h2>
+    <p>
+      The ceremony is the part everyone rehearses; the license is the part that makes it legal.
+      First, the license must still be valid on the wedding day. Couples sometimes apply early to
+      "get it out of the way," then discover a 30- or 60-day validity window closes before the
+      wedding — or apply late and hit a waiting period between issue and the earliest lawful
+      ceremony. Entering the issue date and validity period above shows the last lawful wedding
+      date, and adding the wedding date flags immediately whether the ceremony falls inside the
+      window.
+    </p>
+    <p>
+      Second, after the ceremony the signed license must get back to the issuing office by the
+      return deadline. In most states that job belongs to the officiant, and the window can be as
+      short as a few days. Sign exactly where and how the clerk instructed, have witnesses sign if
+      your state requires them, photograph the completed license for your records, and return it by
+      a method you can prove — hand delivery with a receipt, or tracked mail sent well before the
+      deadline. Then confirm the office received and recorded it, and tell the couple how to order
+      certified copies, which they will need for name changes, insurance, and banks.
+    </p>
+    <h3>Why you must still ask the clerk</h3>
+    <p>
+      This calculator does honest calendar arithmetic, but it cannot know your jurisdiction's
+      counting rules. Some places count the issue date as day one; some start the next day. Some
+      return deadlines count business days, and a deadline landing on a weekend or holiday may roll
+      forward — or may not. A few states also require the officiant to register before the ceremony
+      or to be a resident, and one-day or temporary officiant permits have their own windows. One
+      short call to the issuing clerk — "What is the last day we can marry on this license, who
+      returns it, and by what date?" — settles all of it. Write the answers on the envelope the
+      license came in.
+    </p>
+    <h3>A simple timeline that avoids both traps</h3>
+    <p>
+      Apply early enough to clear any waiting period but late enough that validity comfortably
+      covers the wedding — for most couples that means applying two to four weeks out, adjusted to
+      their state's window. Check the license for misspelled names the day it is issued, not the
+      morning of the wedding. Bring two pens, sign immediately after the ceremony while witnesses
+      are present, and return the license on the next business day rather than the last permitted
+      one. While you are planning, keep the ceremony itself on schedule with the
+      <a href="/tools/ceremony-timing-calculator">ceremony timing calculator</a> and check your
+      script length with the
+      <a href="/tools/script-word-count-calculator">script word-count calculator</a>.
+    </p>
+
+    <section class="card tool-cta" aria-labelledby="cta-heading">
+      <h2 class="sans" id="cta-heading">Checklists so no deadline slips</h2>
+      <p>
+        The Complete Officiant Bundle pairs six full ceremony scripts with a day-of checklist and
+        timeline covering license signing, witnesses, and return — the paperwork steps first-time
+        officiants most often forget. Start with the free sample if you want to see the format
+        first.
+      </p>
+      <p class="tool-actions">
+        <a class="btn" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a>
+        <a class="btn" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 class="sans" id="faq-heading">Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <details class="tool-faq">
+          <summary class="sans">{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+  </div>
+
+  <style>
+    .tool-wrap { margin: 0 auto; }
+    .tool-kicker { font-size: .85rem; }
+    .tool-card, .tool-cta { margin: 1.5rem 0; padding: 1.25rem; }
+    .tool-disclaimer { background: #fdf0d5; border: 1px solid #f0c987; border-radius: 8px; padding: .7rem 1rem; }
+    .tool-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--border, #e2e2e2); }
+    .tool-row label { flex: 1; }
+    .tool-hint { display: block; font-size: .82rem; }
+    .tool-row select, .tool-row input { padding: .45rem .5rem; border: 1px solid var(--border, #ccc); border-radius: 8px; font: inherit; }
+    .tool-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+    .tool-result { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border, #e2e2e2); border-radius: 10px; }
+    .tool-total { font-size: 1.15rem; font-weight: 600; margin: 0 0 .35rem; }
+    .tool-list { margin: .25rem 0 .5rem; padding-left: 1.2rem; }
+    .tool-breakdown { font-size: .9rem; margin-bottom: 0; }
+    .tool-faq { margin-bottom: .8rem; }
+    .tool-faq summary { font-weight: 600; cursor: pointer; }
+    input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+  </style>
+
+  <script>
+    const issueEl = document.getElementById("issue-date");
+    const validityEl = document.getElementById("validity-days");
+    const weddingEl = document.getElementById("wedding-date");
+    const returnEl = document.getElementById("return-days");
+    const headlineEl = document.getElementById("deadline-headline");
+    const listEl = document.getElementById("deadline-list");
+    const DAY = 24 * 60 * 60 * 1000;
+
+    function parseDate(value) {
+      if (!value) return null;
+      const parts = value.split("-").map(Number);
+      if (parts.length !== 3 || parts.some(Number.isNaN)) return null;
+      return new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]));
+    }
+
+    function addDays(date, days) {
+      return new Date(date.getTime() + days * DAY);
+    }
+
+    function fmt(date) {
+      return date.toLocaleDateString("en-US", {
+        weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
+      });
+    }
+
+    function todayUTC() {
+      const now = new Date();
+      return new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+    }
+
+    function update() {
+      const issue = parseDate(issueEl.value);
+      const wedding = parseDate(weddingEl.value);
+      const validity = parseInt(validityEl.value, 10) || 0;
+      const returnDays = parseInt(returnEl.value, 10) || 0;
+      const items = [];
+
+      if (!issue && !wedding) {
+        headlineEl.textContent = "Enter the issue date to see the expiry date.";
+        listEl.innerHTML = "";
+        return;
+      }
+
+      let expiry = null;
+      if (issue) {
+        expiry = addDays(issue, validity);
+        const daysLeft = Math.round((expiry - todayUTC()) / DAY);
+        items.push("License expires (last day to marry): " + fmt(expiry) + " — " + validity + " days after issue.");
+        items.push(daysLeft >= 0
+          ? "That is " + daysLeft + (daysLeft === 1 ? " day" : " days") + " from today."
+          : "That date has already passed — contact the issuing clerk about reissue before the ceremony.");
+      }
+
+      if (wedding) {
+        const returnBy = addDays(wedding, returnDays);
+        items.push("Return the signed license by: " + fmt(returnBy) + " — " + returnDays + " days after the wedding. Return it earlier if you can, and keep proof of delivery.");
+        if (issue && wedding < issue) {
+          items.push("Warning: the wedding date is before the issue date — check both dates.");
+        }
+        if (expiry && wedding > expiry) {
+          items.push("Warning: the wedding date is AFTER the license expiry date. The couple likely needs a new license — contact the issuing clerk immediately.");
+        } else if (expiry && wedding <= expiry) {
+          const margin = Math.round((expiry - wedding) / DAY);
+          items.push("The wedding falls inside the validity window, with " + margin + (margin === 1 ? " day" : " days") + " to spare.");
+        }
+      } else if (issue) {
+        items.push("Add the wedding date to check it falls inside the validity window and to calculate the return deadline.");
+      }
+
+      headlineEl.textContent = expiry
+        ? "Marry on or before " + fmt(expiry) + "."
+        : "Add the issue date to calculate expiry.";
+      listEl.innerHTML = "";
+      for (const text of items) {
+        const li = document.createElement("li");
+        li.textContent = text;
+        listEl.appendChild(li);
+      }
+    }
+
+    [issueEl, validityEl, weddingEl, returnEl].forEach((el) => {
+      el.addEventListener("input", update);
+      el.addEventListener("change", update);
+    });
+    update();
+  </script>
+</Base>

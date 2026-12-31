@@ -1,0 +1,255 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const title = "Wedding Script Word Count Calculator — Words to Speaking Minutes | OfficiantHQ";
+const description =
+  "Paste your wedding ceremony script to count the words and convert them to speaking time at a natural officiant pace (130 words per minute), with slow and fast pace options.";
+
+const faqs = [
+  {
+    q: "How many words is a 20-minute wedding ceremony script?",
+    a: "At a natural officiant pace of about 130 words per minute, 20 minutes of pure speaking is roughly 2,600 words. In practice the officiant speaks perhaps 12 to 15 of those minutes — the rest is processional music, readings by others, vows, and pauses — so most full scripts run 1,500 to 2,200 words of officiant text.",
+  },
+  {
+    q: "What speaking pace should an officiant use?",
+    a: "Around 120 to 140 words per minute feels calm and clear; 130 is a good planning average. Slower (about 110) suits large or echoing spaces and emotional moments. Faster than 150 starts to sound rushed and guests miss lines. Pauses for laughter and tears add time the word count cannot see, so keep a buffer.",
+  },
+  {
+    q: "Should I include the vows and readings in the word count?",
+    a: "Include everything that will be spoken aloud if you want the full ceremony speaking time, or paste only your own lines to time your part. Either way, add the non-speaking sections — processional, unity ritual, recessional — with the ceremony timing calculator to get the true total.",
+  },
+  {
+    q: "My script is too long. What should I cut first?",
+    a: "Cut repeated sentiments first: most scripts say 'we are gathered here today' three ways. Then shorten the welcome story, trim reading introductions, and tighten the unity ritual explanation. Protect the declaration of intent, vows, ring wording, and pronouncement — and confirm any legally required wording with the issuing clerk before cutting near it.",
+  },
+  {
+    q: "Is my script stored or sent anywhere?",
+    a: "No. The count runs entirely in your browser with JavaScript. Nothing you paste is uploaded, stored, or shared — close the tab and it is gone.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "Wedding Script Word Count Calculator",
+      url: "https://officianthq.space/tools/script-word-count-calculator",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description,
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+---
+
+<Base title={title} description={description} noindex={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <div class="narrow tool-wrap">
+    <p class="sans tool-kicker"><a href="/tools">Officiant tools</a> · Free calculator</p>
+    <h1>Wedding Script Word Count Calculator</h1>
+    <p>
+      Paste your ceremony script below to see its word count and how long it will take to say out
+      loud. The default pace is <strong>130 words per minute</strong> — a calm, clear officiant
+      pace — and you can switch to a slower or brisker delivery. Your text never leaves your
+      browser.
+    </p>
+
+    <section class="card tool-card" aria-labelledby="calc-heading">
+      <h2 class="sans" id="calc-heading">Paste your script</h2>
+      <form id="wordcount-form" novalidate>
+        <p>
+          <label for="script-text"><strong>Ceremony script text</strong></label>
+          <textarea
+            id="script-text"
+            rows="12"
+            placeholder="Paste your full script, or just your own spoken lines…"
+            aria-describedby="wordcount-result"
+          ></textarea>
+        </p>
+        <div class="tool-row">
+          <label for="pace">
+            Speaking pace
+            <span class="muted tool-hint">130 wpm is a natural officiant pace</span>
+          </label>
+          <select id="pace" name="pace">
+            <option value="110">Slow &amp; reverent — 110 wpm</option>
+            <option value="130" selected>Natural — 130 wpm</option>
+            <option value="150">Brisk — 150 wpm</option>
+          </select>
+        </div>
+        <div class="tool-row">
+          <label for="target-minutes">
+            Target speaking time (minutes, optional)
+            <span class="muted tool-hint">See how many words to add or cut</span>
+          </label>
+          <input id="target-minutes" name="target" type="number" inputmode="decimal" min="0" max="120" step="0.5" placeholder="e.g. 15" />
+        </div>
+        <p class="tool-actions">
+          <button type="button" class="btn" id="wordcount-sample">Load a sample paragraph</button>
+          <button type="button" class="btn" id="wordcount-clear">Clear</button>
+        </p>
+      </form>
+      <div id="wordcount-result" class="tool-result" role="status" aria-live="polite">
+        <p class="tool-total"><strong id="wc-words">0 words</strong> · <strong id="wc-time">0:00</strong> speaking time</p>
+        <p id="wc-detail" class="muted tool-breakdown">Paste your script to see the count.</p>
+        <p id="wc-target" class="muted tool-breakdown"></p>
+      </div>
+      <noscript><p class="muted">This calculator needs JavaScript. As a rule of thumb, divide your word count by 130 to get speaking minutes.</p></noscript>
+    </section>
+
+    <h2>How word count becomes ceremony time</h2>
+    <p>
+      Most first-time officiants are surprised in both directions: a script that looks enormous on
+      the page is often only twelve minutes spoken, and a "short" two-page script can run twenty.
+      The conversion is simple — words divided by pace — but the pace matters. Reading silently you
+      cover 200-plus words a minute; speaking to a room, with eye contact, pauses, and the couple
+      reacting, you will land near 130. That is why this calculator defaults to 130 words per
+      minute and offers 110 for large or emotional settings and 150 only if you genuinely speak
+      briskly and clearly.
+    </p>
+    <p>
+      Use the number this way. First, paste everything that will be spoken — your lines, readings,
+      and vows if you have them — to get total speaking time. Then add the parts nobody speaks:
+      processional and recessional music, the unity ritual itself, signing, and a two-to-three
+      minute buffer. Our <a href="/tools/ceremony-timing-calculator">ceremony timing calculator</a>
+      does that section-by-section maths. If the combined total is 18 to 25 minutes, you are in the
+      range guests experience as substantial but not long.
+    </p>
+    <h3>Editing to a target length</h3>
+    <p>
+      If a planner or venue gives you a hard window, enter it as the target speaking time above.
+      The calculator tells you exactly how many words to cut or add at your chosen pace — far more
+      useful than guessing which paragraphs to drop. Cut repetition before content: welcome
+      remarks, reading introductions, and unity-ritual explanations usually carry the slack. If you
+      need more length, add one real story about the couple or a short reading rather than padding
+      sentences; guests can hear filler.
+    </p>
+    <h3>Rehearse with a timer, not just a count</h3>
+    <p>
+      Word count gets you close; a timed read-aloud gets you exact. Read the final script standing
+      up, at ceremony volume, pausing where guests will laugh or the couple will tear up, and time
+      it on your phone. If your real pace differs from 130, note your personal words-per-minute —
+      divide the word count by your timed minutes — and plan with that number. Do the same check
+      for anyone reading or saying personal vows, because their sections are the ones that most
+      often overrun.
+    </p>
+    <p>
+      Finally, remember the paperwork has its own clock. Check issue, expiry, and return dates with
+      the <a href="/tools/marriage-license-deadline-calculator">marriage license deadline
+      calculator</a>, and confirm every legal detail with the clerk who issued the license.
+    </p>
+
+    <section class="card tool-cta" aria-labelledby="cta-heading">
+      <h2 class="sans" id="cta-heading">Start from a script that already fits</h2>
+      <p>
+        The Complete Officiant Bundle includes six full ceremony scripts (classic, modern, short
+        &amp; sweet, interfaith, elopement, and vow renewal), a mix-and-match section library, and a
+        day-of checklist and timeline — paste any of them here and you will see they land in the
+        comfortable range before you personalise a word.
+      </p>
+      <p class="tool-actions">
+        <a class="btn" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a>
+        <a class="btn" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 class="sans" id="faq-heading">Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <details class="tool-faq">
+          <summary class="sans">{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+  </div>
+
+  <style>
+    .tool-wrap { margin: 0 auto; }
+    .tool-kicker { font-size: .85rem; }
+    .tool-card, .tool-cta { margin: 1.5rem 0; padding: 1.25rem; }
+    .tool-card textarea { width: 100%; box-sizing: border-box; margin-top: .4rem; padding: .6rem; border: 1px solid var(--border, #ccc); border-radius: 8px; font: inherit; }
+    .tool-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--border, #e2e2e2); }
+    .tool-row label { flex: 1; }
+    .tool-hint { display: block; font-size: .82rem; }
+    .tool-row select, .tool-row input { padding: .45rem .5rem; border: 1px solid var(--border, #ccc); border-radius: 8px; font: inherit; }
+    .tool-row input { width: 6.5rem; text-align: right; }
+    .tool-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+    .tool-result { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border, #e2e2e2); border-radius: 10px; }
+    .tool-total { font-size: 1.25rem; margin: 0 0 .35rem; }
+    .tool-breakdown { font-size: .9rem; margin-bottom: 0; }
+    .tool-faq { margin-bottom: .8rem; }
+    .tool-faq summary { font-weight: 600; cursor: pointer; }
+    input:focus-visible, select:focus-visible, textarea:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+  </style>
+
+  <script>
+    const textEl = document.getElementById("script-text");
+    const paceEl = document.getElementById("pace");
+    const targetEl = document.getElementById("target-minutes");
+    const wordsEl = document.getElementById("wc-words");
+    const timeEl = document.getElementById("wc-time");
+    const detailEl = document.getElementById("wc-detail");
+    const targetOutEl = document.getElementById("wc-target");
+    const sample = "Family and friends, welcome. We are gathered here today to witness and celebrate the marriage of Alex and Jordan. Each of you was invited because you have played a part in their story, and your presence is the first gift of this day. Alex and Jordan, the promises you are about to make are simple to say and lifelong to keep: to choose each other, kindly and honestly, in every season. Let us begin.";
+
+    function countWords(text) {
+      const matches = text.trim().match(/\S+/g);
+      return matches ? matches.length : 0;
+    }
+
+    function fmtTime(totalSeconds) {
+      const s = Math.round(totalSeconds);
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return m + ":" + String(r).padStart(2, "0");
+    }
+
+    function update() {
+      const text = textEl.value;
+      const words = countWords(text);
+      const pace = parseInt(paceEl.value, 10) || 130;
+      const minutes = words / pace;
+      const sentences = (text.match(/[.!?]+(?=\s|$)/g) || []).length;
+      const chars = text.length;
+
+      wordsEl.textContent = words.toLocaleString("en-US") + (words === 1 ? " word" : " words");
+      timeEl.textContent = fmtTime(minutes * 60);
+      detailEl.textContent = words === 0
+        ? "Paste your script to see the count."
+        : "At " + pace + " words per minute that is about " + minutes.toFixed(1) + " minutes of speaking. " +
+          chars.toLocaleString("en-US") + " characters" +
+          (sentences ? ", about " + sentences + " sentences (avg " + Math.round(words / sentences) + " words each)." : ".") +
+          " Add processional, rituals and a 2–3 minute buffer for the full ceremony length.";
+
+      const target = parseFloat(targetEl.value);
+      if (words > 0 && target > 0) {
+        const targetWords = Math.round(target * pace);
+        const diff = words - targetWords;
+        targetOutEl.textContent = diff === 0
+          ? "Exactly on your " + target + "-minute target at this pace."
+          : diff > 0
+            ? "To hit " + target + " minutes at " + pace + " wpm, cut about " + diff.toLocaleString("en-US") + " words (target ≈ " + targetWords.toLocaleString("en-US") + " words)."
+            : "To hit " + target + " minutes at " + pace + " wpm, add about " + Math.abs(diff).toLocaleString("en-US") + " words (target ≈ " + targetWords.toLocaleString("en-US") + " words).";
+      } else {
+        targetOutEl.textContent = "";
+      }
+    }
+
+    [textEl, paceEl, targetEl].forEach((el) => el.addEventListener("input", update));
+    paceEl.addEventListener("change", update);
+    document.getElementById("wordcount-sample").addEventListener("click", () => { textEl.value = sample; update(); });
+    document.getElementById("wordcount-clear").addEventListener("click", () => { textEl.value = ""; update(); textEl.focus(); });
+    update();
+  </script>
+</Base>

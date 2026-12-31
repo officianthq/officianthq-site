@@ -1,0 +1,253 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const title = "Wedding Ceremony Timing Calculator — How Long Will It Take? | OfficiantHQ";
+const description =
+  "Free ceremony timing calculator for friend and family officiants. Add minutes for the processional, readings, vows, rings and unity ritual to see your total ceremony length and where to trim or pad.";
+
+const faqs = [
+  {
+    q: "How long should a wedding ceremony be?",
+    a: "Most non-religious ceremonies run 15 to 30 minutes from processional to recessional. Under 12 minutes can feel rushed unless it is a deliberate elopement; over 35 minutes guests start checking the time, especially outdoors or standing. Aim for 18 to 25 minutes for a standard ceremony with one reading and a unity ritual.",
+  },
+  {
+    q: "How many minutes should I allow for vows?",
+    a: "Personal vows usually take 1 to 2 minutes each, so budget 2 to 4 minutes for the pair, plus about a minute for the officiant's introduction and the repeat-after-me lines. If the couple is reading long vows from cards, time them out loud at rehearsal and enter the real number here.",
+  },
+  {
+    q: "Does the processional count in the ceremony length?",
+    a: "Yes — guests experience it as part of the ceremony, and venues schedule around it. A simple processional with a small wedding party takes 2 to 3 minutes; a large party, flower children, or a long aisle can take 4 to 5. The recessional is usually faster, about 1 to 2 minutes.",
+  },
+  {
+    q: "What if my ceremony is too short?",
+    a: "Add substance, not filler: a second reading, a short story about the couple in the welcome, a unity ritual, or a moment of silence for loved ones. Each adds 1 to 3 genuine minutes. Avoid repeating the same sentiment in different words just to stretch the clock.",
+  },
+  {
+    q: "What if my ceremony is too long?",
+    a: "Cut in this order: shorten the welcome, drop to one reading, tighten the unity ritual narration, and trim personal vows to the strongest lines. Keep the legal essentials — declaration of intent, vows, ring exchange if used, and pronouncement — intact, and confirm any state-required wording with the issuing clerk.",
+  },
+];
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      name: "Wedding Ceremony Timing Calculator",
+      url: "https://officianthq.space/tools/ceremony-timing-calculator",
+      applicationCategory: "UtilitiesApplication",
+      operatingSystem: "Any",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+      description,
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
+  ],
+};
+
+const sections = [
+  { id: "processional", label: "Processional (wedding party + couple entrance)", hint: "Typical: 2–4 min", value: 3 },
+  { id: "welcome", label: "Welcome & opening remarks", hint: "Typical: 2–3 min", value: 3 },
+  { id: "readings", label: "Readings (all readers combined)", hint: "Typical: 2–3 min each", value: 3 },
+  { id: "vows", label: "Vows (declaration of intent + personal vows)", hint: "Typical: 3–5 min", value: 4 },
+  { id: "rings", label: "Ring exchange", hint: "Typical: 1–2 min", value: 2 },
+  { id: "unity", label: "Unity ritual (candle, sand, handfasting…)", hint: "Typical: 2–4 min, or 0 if none", value: 3 },
+  { id: "pronouncement", label: "Pronouncement & first kiss", hint: "Typical: 1 min", value: 1 },
+  { id: "recessional", label: "Recessional (exit)", hint: "Typical: 1–2 min", value: 2 },
+  { id: "buffer", label: "Buffer (late start, laughter, tears, mic issues)", hint: "Recommended: 2–3 min", value: 2 },
+];
+---
+
+<Base title={title} description={description} noindex={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <div class="narrow tool-wrap">
+    <p class="sans tool-kicker"><a href="/tools">Officiant tools</a> · Free calculator</p>
+    <h1>Wedding Ceremony Timing Calculator</h1>
+    <p>
+      Officiating for a friend or family member and wondering how long the ceremony will actually
+      run? Enter the minutes you expect for each section below. The total updates as you type, with
+      a plain-English verdict on whether the ceremony will feel rushed, just right, or long — and
+      exactly where to trim or pad. Nothing you enter leaves your browser.
+    </p>
+
+    <section class="card tool-card" aria-labelledby="calc-heading">
+      <h2 class="sans" id="calc-heading">Plan your ceremony minutes</h2>
+      <form id="timing-form" novalidate>
+        {sections.map((s) => (
+          <div class="tool-row">
+            <label for={`min-${s.id}`}>
+              {s.label}
+              <span class="muted tool-hint">{s.hint}</span>
+            </label>
+            <span class="tool-input-wrap">
+              <input
+                id={`min-${s.id}`}
+                name={s.id}
+                type="number"
+                inputmode="decimal"
+                min="0"
+                max="120"
+                step="0.5"
+                value={s.value}
+                data-section
+                aria-describedby="timing-result"
+              />
+              <span aria-hidden="true">min</span>
+            </span>
+          </div>
+        ))}
+        <p class="tool-actions">
+          <button type="button" class="btn" id="timing-reset">Reset to typical ceremony</button>
+          <button type="button" class="btn" id="timing-elopement">Load 10-minute elopement</button>
+        </p>
+      </form>
+      <div id="timing-result" class="tool-result" role="status" aria-live="polite">
+        <p class="tool-total">Total: <strong id="timing-total">23 minutes</strong></p>
+        <p id="timing-verdict" class="muted"></p>
+        <p id="timing-breakdown" class="muted tool-breakdown"></p>
+      </div>
+      <noscript><p class="muted">This calculator needs JavaScript. As a rule of thumb, add up each section and aim for 18–25 minutes total including a 2–3 minute buffer.</p></noscript>
+    </section>
+
+    <h2>How to time a ceremony that feels right</h2>
+    <p>
+      Guests judge a ceremony less by the clock than by pacing. A 22-minute ceremony with a warm
+      welcome, one well-chosen reading, and vows that land will feel shorter than a flat 15 minutes
+      read off a page. Use this calculator to get the structure right, then rehearse out loud —
+      reading silently always underestimates, because you will pause for laughter, tears, and the
+      couple finding their place in their vow cards.
+    </p>
+    <p>
+      The defaults above describe a typical modern ceremony: a 3-minute processional, a short
+      welcome that tells one real story about the couple, one reading, personal vows, rings, a
+      unity ritual, and a clean pronouncement. That lands at about 23 minutes including buffer,
+      which is the sweet spot for most venues, photographers, and dinner timelines. If your venue
+      has a hard ceremony end time — a sunset, a noise curfew, a cocktail-hour start printed on the
+      invitation — work backwards from it and keep the buffer honest.
+    </p>
+    <h3>Where ceremonies usually run long</h3>
+    <p>
+      Three sections cause most overruns. First, readings: a poem that looks short on the page can
+      take three minutes read slowly by a nervous reader, and two readers plus the walk up and down
+      adds up fast. Second, personal vows: couples write longer than they think, so ask them to
+      time their vows out loud and tell you the number before the rehearsal. Third, unity rituals:
+      the ritual itself is quick, but lighting candles outdoors, pouring sand, or tying a handfasting
+      cord always takes longer than planned. If any of these apply, raise that section and watch the
+      verdict before you promise the planner a finish time.
+    </p>
+    <h3>Where ceremonies feel rushed</h3>
+    <p>
+      Under about 12 minutes, guests often feel the moment passed before it registered — fine for a
+      deliberate elopement or courthouse-style exchange, disappointing when people travelled for it.
+      The fix is rarely more officiant talking. Add a reading that means something to the couple, a
+      brief acknowledgement of family and absent loved ones, or a unity ritual with one sentence of
+      explanation. Two genuine additions move a 10-minute ceremony into the comfortable range
+      without padding.
+    </p>
+    <p>
+      Once your total looks right, check the words themselves with our
+      <a href="/tools/script-word-count-calculator">script word-count calculator</a> — it converts
+      your actual script into speaking minutes at a natural pace, which is the number that matters
+      on the day. And before the wedding, confirm the paperwork timeline with the
+      <a href="/tools/marriage-license-deadline-calculator">marriage license deadline calculator</a>
+      so the legal side never rushes the celebration.
+    </p>
+
+    <section class="card tool-cta" aria-labelledby="cta-heading">
+      <h2 class="sans" id="cta-heading">Want a script already timed to fit?</h2>
+      <p>
+        The Complete Officiant Bundle includes six full ceremony scripts (classic, modern, short
+        &amp; sweet, interfaith, elopement, and vow renewal), a mix-and-match section library, and a
+        day-of checklist and timeline — so you can build a ceremony that lands in the sweet spot
+        without starting from a blank page.
+      </p>
+      <p class="tool-actions">
+        <a class="btn" href="https://authorityaid.gumroad.com/l/uhhsg" target="_blank" rel="noopener">Get the Complete Bundle — $24</a>
+        <a class="btn" href="https://authorityaid.gumroad.com/l/lvawri" target="_blank" rel="noopener">Free Sample Script — $0</a>
+      </p>
+    </section>
+
+    <section aria-labelledby="faq-heading">
+      <h2 class="sans" id="faq-heading">Frequently asked questions</h2>
+      {faqs.map((f) => (
+        <details class="tool-faq">
+          <summary class="sans">{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </section>
+  </div>
+
+  <style>
+    .tool-wrap { margin: 0 auto; }
+    .tool-kicker { font-size: .85rem; }
+    .tool-card, .tool-cta { margin: 1.5rem 0; padding: 1.25rem; }
+    .tool-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid var(--border, #e2e2e2); }
+    .tool-row label { flex: 1; }
+    .tool-hint { display: block; font-size: .82rem; }
+    .tool-input-wrap { display: flex; align-items: center; gap: .35rem; white-space: nowrap; }
+    .tool-input-wrap input { width: 5.5rem; padding: .45rem .5rem; border: 1px solid var(--border, #ccc); border-radius: 8px; font: inherit; text-align: right; }
+    .tool-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+    .tool-result { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border, #e2e2e2); border-radius: 10px; }
+    .tool-total { font-size: 1.25rem; margin: 0 0 .35rem; }
+    .tool-breakdown { font-size: .9rem; margin-bottom: 0; }
+    .tool-faq { margin-bottom: .8rem; }
+    .tool-faq summary { font-weight: 600; cursor: pointer; }
+    input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible { outline: 3px solid currentColor; outline-offset: 2px; }
+  </style>
+
+  <script>
+    const inputs = Array.from(document.querySelectorAll("[data-section]"));
+    const totalEl = document.getElementById("timing-total");
+    const verdictEl = document.getElementById("timing-verdict");
+    const breakdownEl = document.getElementById("timing-breakdown");
+    const defaults = inputs.map((el) => el.value);
+    const elopement = { processional: 1, welcome: 2, readings: 0, vows: 3, rings: 1, unity: 0, pronouncement: 1, recessional: 1, buffer: 1 };
+
+    function fmt(mins) {
+      const rounded = Math.round(mins * 2) / 2;
+      return (Number.isInteger(rounded) ? String(rounded) : rounded.toFixed(1)) + (rounded === 1 ? " minute" : " minutes");
+    }
+
+    function verdict(total, buffer) {
+      if (total <= 0) return "Enter minutes for at least one section to see your total.";
+      if (total < 10) return "Very short — right for a deliberate elopement, but guests who travelled may feel it was over before it began. Consider one reading or a unity ritual.";
+      if (total < 15) return "Short and sweet. This works well for small, informal ceremonies; add a reading or a short couple story if you want more weight.";
+      if (total <= 30) return "Right in the sweet spot for most ceremonies — long enough to feel substantial, short enough to hold attention." + (buffer < 2 ? " Consider raising the buffer to 2–3 minutes for late starts and laughter." : "");
+      if (total <= 40) return "On the long side. Fine for a traditional or religious ceremony with seated guests, but check the venue timeline, heat, and standing time.";
+      return "Long for a guest ceremony. Trim the welcome, drop to one reading, or tighten the unity ritual — and warn the planner and photographer.";
+    }
+
+    function update() {
+      let total = 0;
+      let buffer = 0;
+      const parts = [];
+      for (const el of inputs) {
+        const v = Math.max(0, parseFloat(el.value) || 0);
+        total += v;
+        if (el.name === "buffer") buffer = v;
+        if (v > 0) parts.push(el.name + " " + fmt(v).replace(" minutes", "m").replace(" minute", "m"));
+      }
+      totalEl.textContent = fmt(total);
+      verdictEl.textContent = verdict(total, buffer);
+      breakdownEl.textContent = parts.length ? "Breakdown: " + parts.join(" · ") : "";
+    }
+
+    inputs.forEach((el) => el.addEventListener("input", update));
+    document.getElementById("timing-reset").addEventListener("click", () => {
+      inputs.forEach((el, i) => { el.value = defaults[i]; });
+      update();
+    });
+    document.getElementById("timing-elopement").addEventListener("click", () => {
+      inputs.forEach((el) => { el.value = elopement[el.name] ?? 0; });
+      update();
+    });
+    update();
+  </script>
+</Base>
