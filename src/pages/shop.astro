@@ -3,9 +3,9 @@ import Base from "../layouts/Base.astro";
 import { PRODUCTS } from "../data/products";
 import { SITE_NAME, SITE_URL } from "../config";
 
-const title = `Shop — Ceremony Scripts, Vows & Officiant Guides | ${SITE_NAME}`;
+const title = `Shop — Ceremony Scripts, Vows, Cards & Officiant Guides | ${SITE_NAME}`;
 const description =
-  "Shop OfficiantHQ downloads: complete ceremony scripts, wedding vows, wording library, 51-state legal guide and checklists. Editable Word + PDF, instant download, 14-day guarantee.";
+  "Shop OfficiantHQ: ceremony script bundles, vows, wording, 51-state legal guide, checklists and personalized wedding cards. Instant download, 14-day guarantee.";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -33,7 +33,14 @@ const jsonLd = {
   })),
 };
 
-const officiant = PRODUCTS.filter((p) => p.category === "Officiant");
+const sections = [
+  { id: "bundle", label: "Bundles", heading: "Bundles — best value",
+    blurb: "Complete packages that cover the whole job in one download." },
+  { id: "product", label: "Products", heading: "Officiant products",
+    blurb: "Scripts, vows, wording, legal reference and checklists for first-time officiants." },
+  { id: "card", label: "Cards", heading: "Wedding cards — personalized",
+    blurb: "Invitation, save-the-date, RSVP, thank-you and anniversary cards. We personalize your names and date, send a proof, then deliver a clean print-ready 5×7 PDF + JPG. Previews are watermarked; your file is not." },
+] as const;
 ---
 
 <Base title={title} description={description}>
@@ -41,48 +48,85 @@ const officiant = PRODUCTS.filter((p) => p.category === "Officiant");
   <div class="narrow" style="margin:0 auto;max-width:72rem;">
     <h1>Shop</h1>
     <p>
-      Everything we make for first-time officiants, in one place: complete
-      ceremony scripts, vows, wording, legal quick references and checklists.
-      Every download is editable Word + PDF with instant delivery and a
-      14-day money-back guarantee. Start with the free sample script if you
-      want to see the format first.
+      Bundles, officiant downloads and personalized wedding cards in one
+      place. Digital products are editable Word + PDF with instant delivery
+      and a 14-day money-back guarantee; cards are personalized for you with
+      a proof before delivery. Start with the free sample script if you want
+      to see the format first.
     </p>
 
-    <h2 class="sans">For wedding officiants</h2>
-    <div class="shop-grid">
-      {officiant.map((p) => (
-        <article class="shop-card">
-          {p.badge && <span class="shop-badge">{p.badge}</span>}
-          <a href={p.url} rel="noopener">
-            <img src={p.image} alt={p.name} width="800" height="800" loading="lazy" decoding="async" />
-          </a>
-          <h3 class="sans"><a href={p.url} rel="noopener">{p.name}</a></h3>
-          <p class="shop-desc">{p.description}</p>
-          <p class="shop-row">
-            <strong class="shop-price">{p.priceLabel}</strong>
-            <a class="btn shop-cta" href={p.url} rel="noopener">
-              {p.price === 0 ? "Get it free" : "Get instant access"}
-            </a>
-          </p>
-        </article>
+    <nav class="shop-filters" aria-label="Filter shop by category">
+      <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+      {sections.map((s) => (
+        <button type="button" class="filter-btn" data-filter={s.id}>{s.label}</button>
       ))}
-    </div>
+    </nav>
 
+    {sections.map((s) => (
+      <section class="shop-section" data-section={s.id}>
+        <h2 class="sans">{s.heading}</h2>
+        <p class="muted">{s.blurb}</p>
+        <div class="shop-grid">
+          {PRODUCTS.filter((p) => p.category === s.id).map((p) => (
+            <article class="shop-card" data-category={p.category}>
+              {p.badge && <span class="shop-badge">{p.badge}</span>}
+              <a href={p.url} rel="noopener">
+                <img class={p.category === "card" ? "is-card" : ""} src={p.image} alt={p.name} width="800" height="800" loading="lazy" decoding="async" />
+              </a>
+              <h3 class="sans"><a href={p.url} rel="noopener">{p.name}</a></h3>
+              <p class="shop-desc">{p.description}</p>
+              <p class="shop-row">
+                <strong class="shop-price">{p.priceLabel}</strong>
+                <a class="btn shop-cta" href={p.url} rel="noopener">
+                  {p.price === 0 ? "Get it free" : p.category === "card" || p.slug === "card-suite" ? "Personalize mine" : "Get instant access"}
+                </a>
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
 
     <p class="muted">
-      Secure checkout and instant delivery via Gumroad. Questions before you
-      buy? See the <a href="/contact">contact page</a> — and if a download
-      does not help, email within 14 days for a refund.
+      Secure checkout via Gumroad. Questions before you buy? See the
+      <a href="/contact">contact page</a> — and if a download does not help,
+      email within 14 days for a refund.
     </p>
   </div>
 
+  <script>
+    const buttons = document.querySelectorAll(".filter-btn");
+    const shopSections = document.querySelectorAll(".shop-section");
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        buttons.forEach((b) => b.classList.toggle("is-active", b === btn));
+        const f = btn.getAttribute("data-filter");
+        shopSections.forEach((sec) => {
+          sec.style.display = f === "all" || sec.getAttribute("data-section") === f ? "" : "none";
+        });
+      });
+    });
+  </script>
+
   <style>
+    .shop-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0 0.5rem; }
+    .filter-btn {
+      font: inherit; font-weight: 600; cursor: pointer;
+      padding: 0.45rem 1.1rem; border-radius: 999px;
+      border: 1px solid var(--accent, #8aa393);
+      background: transparent; color: var(--accent-dark, #5b7263);
+    }
+    .filter-btn:hover { background: var(--bg-alt, #faf6ef); }
+    .filter-btn.is-active { background: var(--accent-dark, #5b7263); color: #fff; border-color: var(--accent-dark, #5b7263); }
+    .shop-section { margin-top: 2rem; }
+    .shop-section h2 { margin-bottom: 0.25rem; }
     .shop-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 1.25rem;
-      margin: 1.5rem 0 2.5rem;
+      margin: 1rem 0 2rem;
     }
+    @media (max-width: 640px) { .shop-grid { grid-template-columns: 1fr; } }
     .shop-card {
       position: relative;
       background: var(--bg-alt, #faf6ef);
@@ -101,6 +145,7 @@ const officiant = PRODUCTS.filter((p) => p.category === "Officiant");
       border-radius: 8px;
       display: block;
     }
+    .shop-card img.is-card { aspect-ratio: 5 / 7; object-fit: contain; background: #fff; }
     .shop-badge {
       position: absolute;
       top: 1.5rem;
