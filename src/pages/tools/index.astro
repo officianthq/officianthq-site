@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+const tools = [
+  { href: '/tools/ceremony-timing-calculator', title: 'Ceremony Timing Calculator', description: 'Plan how long your wedding ceremony will take.' },
+  { href: '/tools/script-word-count-calculator', title: 'Script Word Count Calculator', description: 'Check the length and speaking time of your ceremony script.' },
+  { href: '/tools/marriage-license-deadline-calculator', title: 'Marriage License Deadline Calculator', description: 'Work out your marriage license deadlines.' },
+];
+---
+<Base title="Free Officiant Tools | OfficiantHQ" description="Free calculators and tools for wedding officiants: ceremony timing, script word count, and marriage license deadlines.">
+  <section class="wrap prose">
+    <h1>Free Officiant Tools</h1>
+    <p>Simple, free calculators to help you plan and deliver a great ceremony.</p>
+    <ul>
+      {tools.map((tool) => (
+        <li>
+          <a href={tool.href}>{tool.title}</a> — {tool.description}
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
