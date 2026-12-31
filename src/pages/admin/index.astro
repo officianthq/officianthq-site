@@ -373,7 +373,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       </section>
         <section id="tab-scheduled" class="admin-panel" style="display:none;">
       <p class="muted">Future-dated articles grouped by publish date. Preview reads the full article; the public URL stays 404 until its date.</p>
-      {[...scheduledByDate.entries()].map(([day, dayPosts]) => (
+      <div class="pagination" style="justify-content:flex-start;margin:0 0 1rem;flex-wrap:wrap;">         <label class="sans" style="font-size:.85rem;">Per page           <select id="scheduled-per-page">             <option value="25" selected>25</option>             <option value="50">50</option>             <option value="100">100</option>           </select>         </label>         <button type="button" id="scheduled-prev">Prev</button>         <span class="page-info" id="scheduled-page-info">Page 1 of 1 · {scheduledPosts.length} articles</span>         <button type="button" id="scheduled-next">Next</button>       </div>       {[...scheduledByDate.entries()].map(([day, dayPosts]) => (
         <div style="margin-bottom:1.5rem;">
           <h3 class="sans">{day} — {dayPosts.length} articles</h3>
           {dayPosts.map((p) => (
@@ -526,7 +526,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
   const dashboard = document.getElementById("dashboard")!;
   const statusEl = document.getElementById("a-status")!;
   const commentsEl = document.getElementById("admin-comments")!;
-  const filterInput = document.getElementById("filter-slug") as HTMLInputElement;
+  const filterInput = document.getElementById("filter-slug") as HTMLInputElement; (() => { const panel = document.getElementById("tab-scheduled"); const perPageEl = document.getElementById("scheduled-per-page") as HTMLSelectElement | null; const prevEl = document.getElementById("scheduled-prev") as HTMLButtonElement | null; const nextEl = document.getElementById("scheduled-next") as HTMLButtonElement | null; const infoEl = document.getElementById("scheduled-page-info"); if (!panel || !perPageEl || !prevEl || !nextEl || !infoEl) return; const rows = Array.from(panel.querySelectorAll<HTMLElement>(".schedule-row")); let page = 1; const render = () => { const perPage = Number(perPageEl.value) || 25; const pages = Math.max(1, Math.ceil(rows.length / perPage)); page = Math.min(Math.max(1, page), pages); const start = (page - 1) * perPage; rows.forEach((row, i) => { row.style.display = i >= start && i < start + perPage ? "" : "none"; }); panel.querySelectorAll<HTMLElement>("h3").forEach((heading) => { const group = heading.parentElement; if (!group) return; const groupRows = Array.from(group.querySelectorAll<HTMLElement>(".schedule-row")); if (!groupRows.length) return; const anyVisible = groupRows.some((row) => row.style.display !== "none"); heading.style.display = anyVisible ? "" : "none"; group.style.display = anyVisible ? "" : "none"; }); infoEl.textContent = `Page ${page} of ${pages} · ${rows.length} articles`; prevEl.disabled = page <= 1; nextEl.disabled = page >= pages; }; perPageEl.addEventListener("change", () => { page = 1; render(); }); prevEl.addEventListener("click", () => { page -= 1; render(); }); nextEl.addEventListener("click", () => { page += 1; render(); }); render(); })();
 
   function esc(s: string) {
     const d = document.createElement("div");
