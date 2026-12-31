@@ -3,7 +3,7 @@ import Base from "../layouts/Base.astro";
 import PostCard from "../components/PostCard.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE, GUMROAD_FREE_SAMPLE, CATEGORIES } from "../config";
 import { getPublishedPosts } from "../utils";
-import { getImage } from "../lib/images";
+import { getImage, sizedUrl } from "../lib/images";
 const posts = (await getPublishedPosts()).slice(0, 6);
 const heroImage = getImage("home");
 const jsonLd = [
@@ -15,7 +15,7 @@ const jsonLd = [
   },
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    "@type": "Organization", logo: `${SITE_URL}/favicon.svg`, sameAs: ["https://www.pinterest.com/OfficiantHQ/", "https://authorityaid.gumroad.com"],
     name: SITE_NAME,
     url: SITE_URL,
   },
@@ -24,7 +24,7 @@ const jsonLd = [
 <Base
   title="Officiant HQ: Wedding Ceremony Scripts & Guides for Officiants"
   description="Asked to officiate a wedding? Get ready-to-read ceremony scripts, week-by-week checklists, and practical guides written for first-time wedding officiants."
-  jsonLd={jsonLd}
+  jsonLd={jsonLd} ogImage={heroImage ? sizedUrl(heroImage.url, 1200) : undefined}
 >
   <section style="text-align:center; padding:2rem 0 3rem;">
     <div class="eyebrow">For first-time wedding officiants</div>
@@ -40,7 +40,7 @@ const jsonLd = [
     </p>
     <p class="muted">Instant download · Editable Word + PDF · Written for real first-timers</p>
     {heroImage && (
-      <img src={heroImage.url} alt={heroImage.alt} width="1000" height="450" style="width:100%; max-width:50rem; aspect-ratio:20/9; object-fit:cover; border-radius:16px; margin:2rem auto 0;" />
+      <img src={sizedUrl(heroImage.url, 1200)} srcset={`${sizedUrl(heroImage.url, 640)} 640w, ${sizedUrl(heroImage.url, 1200)} 1200w`} sizes="(max-width: 720px) 100vw, 800px" fetchpriority="high" decoding="async" alt={heroImage.alt} width="1000" height="450" style="width:100%; max-width:50rem; aspect-ratio:20/9; object-fit:cover; border-radius:16px; margin:2rem auto 0;" />
     )}
   </section>
 
