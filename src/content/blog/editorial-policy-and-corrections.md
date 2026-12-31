@@ -2,8 +2,8 @@
 title: "Editorial Policy and Corrections"
 description: "How OfficiantHQ researches, writes, reviews, and corrects its wedding officiant guides — sourcing standards, legal-information limits, product disclosure, and how to report an error."
 pubDate: 2026-12-31
-category: about
-product: none
+category: officiant-guides
+product: bundle
 ---
 
 OfficiantHQ publishes practical guides for people asked to officiate a wedding: state law explainers, ceremony scripts, vows, readings, and checklists. This page explains how we produce that content.

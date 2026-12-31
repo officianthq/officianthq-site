@@ -2,8 +2,8 @@
 title: "Officiant Laws by State: 51-State Comparison Table (2027)"
 description: "Compare who can officiate a wedding in all 50 states plus Washington, D.C. — ordination route, registration, witnesses, and license return in one table."
 pubDate: 2026-12-31
-category: legal-ordination
-product: legal-guide
+category: officiant-guides
+product: checklist
 ---
 
 Can a friend legally officiate your wedding? In most states, yes — usually after online ordination. But the details that make a marriage valid differ sharply from state to state.
