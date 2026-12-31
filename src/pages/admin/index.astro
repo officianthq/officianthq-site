@@ -154,7 +154,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       <section id="tab-publish" class="admin-panel" style="display:none;">
         <div class="sans admin-subtabs">
           <button class="admin-subtab active" data-subtab="write">✎ Write Article</button>
-          <button class="admin-subtab" data-subtab="schedule">📅 Schedule</button>
+          <button class="admin-subtab" data-subtab="schedule">📄 Published Articles</button>
         </div>
 
         <div id="subtab-write">
@@ -190,9 +190,9 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
         <div id="subtab-schedule" style="display:none;">
           <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:.75rem;">
             <div class="sans" style="display:flex; gap:.4rem;">
-              <button class="sched-chip active" data-filter="all">All</button>
-              <button class="sched-chip" data-filter="scheduled">Scheduled</button>
-              <button class="sched-chip" data-filter="published">Live</button>
+              <span class="sans" style="font-weight:600;">Published articles</span>
+               
+               
             </div>
             <div style="display:flex; align-items:center; gap:.75rem;">
               <span id="publish-list-summary" class="muted sans" style="font-size:.85rem;"></span>
@@ -960,7 +960,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
     }
   });
 
-  let schedFilter = "all";
+  let schedFilter = "published";
   let schedPage = 1;
 
   async function loadPublishList() {
@@ -995,7 +995,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
               <strong>${esc(it.title)}</strong>
               <div class="muted" style="font-size:.8rem;">${esc(it.slug)} · ${date}</div>
             </div>
-            <span class="schedule-status ${it.scheduled ? "scheduled" : "live"}">${it.scheduled ? "Scheduled" : "Live"}</span>
+            <span class="schedule-status live">Live</span><span style="white-space:nowrap; display:flex; gap:.4rem;"><a href="/blog/${encodeURIComponent(it.slug)}" target="_blank" rel="noopener" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.3rem .6rem; font-size:.8rem; text-decoration:none; color:var(--accent-dark);">Preview</a><button type="button" data-edit="${esc(it.slug)}" data-title="${esc(it.title)}" data-category="${esc(it.category || "")}" data-date="${esc(it.pubDate || "")}" style="background:none; border:1px solid var(--border); border-radius:6px; padding:.3rem .6rem; cursor:pointer; font-size:.8rem; color:var(--accent-dark);">✎ Edit</button></span>
           </div>`;
         })
         .join("");
@@ -1018,7 +1018,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       listBody.innerHTML = `<p class="muted">${esc(err.message)}</p>`;
     }
   }
-  document.getElementById("refresh-publish-list")?.addEventListener("click", loadPublishList);
+  document.getElementById("refresh-publish-list")?.addEventListener("click", loadPublishList); document.getElementById("publish-list-body")?.addEventListener("click", async (e) => { const btn = (e.target as HTMLElement).closest("[data-edit]") as HTMLElement | null; if (!btn) return; const slug = btn.dataset.edit || ""; const setVal = (id: string, v: string) => { const el = document.getElementById(id) as HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement | null; if (el && v) el.value = v; }; setVal("p-title", btn.dataset.title || ""); setVal("p-slug", slug); setVal("p-category", btn.dataset.category || ""); if (btn.dataset.date) setVal("p-date", btn.dataset.date.slice(0, 16)); const slugEl = document.getElementById("p-slug") as HTMLInputElement | null; if (slugEl) slugEl.dataset.touched = "true"; document.querySelector<HTMLElement>("[data-subtab=\"write\"]")?.click(); const statusEl = document.getElementById("p-status"); const note = "Note: Publish creates a new file via /api/publish and cannot update an existing slug yet (the GitHub update needs the file sha), so re-publishing this slug will fail — edit the file on GitHub to save changes to this article."; if (statusEl) statusEl.textContent = `Loading ${slug} into the editor… ${note}`; try { const res = await fetch(`https://raw.githubusercontent.com/officianthq/officianthq-site/main/src/content/blog/${encodeURIComponent(slug)}.md`); if (!res.ok) throw new Error(String(res.status)); const text = await res.text(); const end = text.indexOf("---", 3); if (text.startsWith("---") && end > 0) { const fm: Record<string, string> = {}; text.slice(3, end).split(String.fromCharCode(10)).forEach((line) => { const i = line.indexOf(":"); if (i > 0) { let v = line.slice(i + 1).trim(); try { v = JSON.parse(v); } catch {} fm[line.slice(0, i).trim()] = v; } }); setVal("p-title", fm.title || ""); setVal("p-description", fm.description || ""); setVal("p-category", fm.category || ""); setVal("p-product", fm.product || ""); if (fm.pubDate) setVal("p-date", fm.pubDate.slice(0, 16)); setVal("p-body", text.slice(end + 3).trim()); } else { setVal("p-body", text); } if (statusEl) statusEl.textContent = `Loaded "${slug}" from GitHub into the editor. ${note}`; } catch { if (statusEl) statusEl.textContent = `Prefilled title/slug for "${slug}" (could not load the full article from GitHub). ${note}`; } });
   document.querySelectorAll(".sched-chip").forEach((chip) => {
     chip.addEventListener("click", () => {
       document.querySelectorAll(".sched-chip").forEach((c) => c.classList.remove("active"));
