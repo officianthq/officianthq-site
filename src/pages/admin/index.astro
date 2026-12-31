@@ -9,6 +9,12 @@ const posts = await getCollection("blog");
 const now = new Date();
 const publishedPosts = posts.filter((p) => p.data.pubDate <= now);
 const scheduledPosts = posts.filter((p) => p.data.pubDate > now);
+const scheduledByDate = new Map<string, typeof scheduledPosts>();
+for (const p of [...scheduledPosts].sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf())) {
+  const day = p.data.pubDate.toISOString().slice(0, 10);
+  if (!scheduledByDate.has(day)) scheduledByDate.set(day, []);
+  scheduledByDate.get(day)!.push(p);
+}
 
 const siloCounts: Record<string, number> = {};
 for (const p of posts) siloCounts[p.data.category] = (siloCounts[p.data.category] || 0) + 1;
@@ -98,6 +104,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
         <button class="admin-tab" data-tab="stats">Stats</button>
         <button class="admin-tab" data-tab="seo">SEO</button>
         <button class="admin-tab" data-tab="profile">Profile</button>
+      <button class="admin-tab" data-tab="scheduled">Scheduled ({scheduledPosts.length})</button>
       </div>
 
       <!-- ANALYTICS TAB -->
@@ -366,6 +373,20 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
       </section>
     </div>
   </div>
+    <section id="tab-scheduled" class="admin-panel" style="display:none;">
+      <p class="muted">Future-dated articles grouped by publish date. Preview reads the full article; the public URL stays 404 until its date.</p>
+      {[...scheduledByDate.entries()].map(([day, dayPosts]) => (
+        <div style="margin-bottom:1.5rem;">
+          <h3 class="sans">{day} — {dayPosts.length} articles</h3>
+          {dayPosts.map((p) => (
+            <div class="schedule-row sans">
+              <span><strong>{p.data.title}</strong><br /><span class="muted">/blog/{p.id} · {SILO_LABELS[p.data.category] || p.data.category}</span></span>
+              <a class="btn" href={`/admin/preview/${p.id}`}>Preview</a>
+            </div>
+          ))} 
+        </div>
+      ))} 
+    </section>
 </Base>
 
 <style is:global>
