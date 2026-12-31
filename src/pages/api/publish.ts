@@ -141,7 +141,7 @@ export const POST: APIRoute = async ({ request }) => {
     const path = `src/content/blog/${safeSlug}.md`;
     const apiUrl = `https://api.github.com/repos/${GITHUB_OWNER}/${GITHUB_REPO}/contents/${path}`;
 
-    const commitRes = await fetch(apiUrl, {
+    let existingSha: string | undefined; const existingRes = await fetch(`${apiUrl}?ref=${GITHUB_BRANCH}`, { headers: { Authorization: `Bearer ${githubToken}`, Accept: "application/vnd.github+json" } }); if (existingRes.ok) { const existing = await existingRes.json(); if (existing && typeof existing.sha === "string") existingSha = existing.sha; } else if (existingRes.status !== 404) { const errText = await existingRes.text(); return new Response(JSON.stringify({ error: `GitHub lookup failed: ${errText}` }), { status: 502 }); } const commitRes = await fetch(apiUrl, {
       method: "PUT",
       headers: {
         Authorization: `Bearer ${githubToken}`,
@@ -149,9 +149,9 @@ export const POST: APIRoute = async ({ request }) => {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({
-        message: `Publish article: ${title}`,
+        message: existingSha ? `Update article: ${title}` : `Publish article: ${title}`,
         content: toBase64(fileContent),
-        branch: GITHUB_BRANCH,
+        branch: GITHUB_BRANCH, ...(existingSha ? { sha: existingSha } : {}),
       }),
     });
 
