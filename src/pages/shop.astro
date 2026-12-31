@@ -34,7 +34,6 @@ const jsonLd = {
 };
 
 const officiant = PRODUCTS.filter((p) => p.category === "Officiant");
-const pdfTools = PRODUCTS.filter((p) => p.category === "PDF Tools");
 ---
 
 <Base title={title} description={description}>
@@ -69,23 +68,6 @@ const pdfTools = PRODUCTS.filter((p) => p.category === "PDF Tools");
       ))}
     </div>
 
-    <h2 class="sans">PDF tools</h2>
-    <div class="shop-grid">
-      {pdfTools.map((p) => (
-        <article class="shop-card">
-          {p.badge && <span class="shop-badge">{p.badge}</span>}
-          <a href={p.url} rel="noopener">
-            <img src={p.image} alt={p.name} width="800" height="800" loading="lazy" decoding="async" />
-          </a>
-          <h3 class="sans"><a href={p.url} rel="noopener">{p.name}</a></h3>
-          <p class="shop-desc">{p.description}</p>
-          <p class="shop-row">
-            <strong class="shop-price">{p.priceLabel}</strong>
-            <a class="btn shop-cta" href={p.url} rel="noopener">Get instant access</a>
-          </p>
-        </article>
-      ))}
-    </div>
 
     <p class="muted">
       Secure checkout and instant delivery via Gumroad. Questions before you
