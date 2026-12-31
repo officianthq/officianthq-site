@@ -1,0 +1,96 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../../layouts/Base.astro";
+import ProductCta from "../../../components/ProductCta.astro";
+import { CATEGORIES, SITE_NAME } from "../../../config";
+import { getImage } from "../../../lib/images";
+
+// Preview routes exist ONLY for future-dated (scheduled) posts.
+// Public /blog/[slug] still 404s until pubDate; sitemap already filters /admin.
+export async function getStaticPaths() {
+  const now = new Date();
+  const posts = await getCollection("blog", (p) => p.data.pubDate > now);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const catName = CATEGORIES[post.data.category];
+const heroImage = getImage(post.id);
+const pubLabel = post.data.pubDate.toLocaleDateString("en-US", {
+  weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
+});
+---
+<Base title={`[Preview] ${post.data.title} — ${SITE_NAME}`} description={post.data.description} noindex={true} ogImage={heroImage?.url}>
+  <div class="narrow" style="margin:0 auto;">
+    <div id="preview-gate" class="card" style="max-width:28rem;margin:3rem auto;text-align:center;">
+      <p><strong>Scheduled article preview</strong></p>
+      <p class="muted">Checking your admin session… If you are not signed in, you will be sent to the admin login.</p>
+      <p><a href="/admin">Go to admin login</a></p>
+    </div>
+
+    <div id="preview-body" style="display:none;">
+      <p class="sans" style="background:#fdf0d5;border:1px solid #f0c987;border-radius:8px;padding:.7rem 1rem;">
+        <strong>Preview — not live yet.</strong> Scheduled for {pubLabel}. Public URL
+        <code>/blog/{post.id}</code> stays 404 until then. <a href="/admin#scheduled">← Back to scheduled list</a>
+      </p>
+      <article>
+        <h1>{post.data.title}</h1>
+        <p class="postmeta">{catName} · Scheduled {pubLabel}</p>
+        {heroImage && (
+          <figure style="margin:1.5rem 0;">
+            <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block;" />
+            <figcaption class="muted" style="font-size:.8rem;margin-top:.4rem;">
+              Photo by <a href={heroImage.photographerUrl} rel="nofollow noopener" target="_blank">{heroImage.photographer}</a> on Pexels
+            </figcaption>
+          </figure>
+        )}
+        <Content />
+      </article>
+      <ProductCta product={post.data.product} />
+      {post.data.faq?.length ? (
+        <section>
+          <h2 class="sans">Frequently asked questions</h2>
+          {post.data.faq.map((f) => (
+            <details style="margin-bottom:.8rem;">
+              <summary class="sans" style="font-weight:600;cursor:pointer;">{f.q}</summary>
+              <p>{f.a}</p>
+            </details>
+          ))}
+        </section>
+      ) : null}
+
+      <section class="card" style="margin-top:2rem;">
+        <h2 class="sans" style="margin-top:0;">Correction note</h2>
+        <p class="muted">Write what should change, then copy the note and paste it to Muse in chat.</p>
+        <textarea id="correction-note" rows="4" style="width:100%;padding:.6rem;border:1px solid var(--border);border-radius:8px;font-family:inherit;" placeholder="e.g. Hero image change koro / ei line ta bhul ache…"></textarea>
+        <p style="display:flex;gap:.6rem;align-items:center;">
+          <button id="copy-correction" class="btn" type="button">Copy correction note</button>
+          <span id="copy-status" class="muted"></span>
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <script define:vars={{ slug: post.id, title: post.data.title, pubLabel }}>
+    // Draft autosave per article
+    const ta = document.getElementById("correction-note");
+    const key = "correction:" + slug;
+    ta.value = localStorage.getItem(key) || "";
+    ta.addEventListener("input", () => localStorage.setItem(key, ta.value));
+    document.getElementById("copy-correction").addEventListener("click", async () => {
+      const text = `Correction request — scheduled article\nTitle: ${title}\nSlug: ${slug}\nScheduled: ${pubLabel}\nNote: ${ta.value.trim()}`;
+      await navigator.clipboard.writeText(text);
+      document.getElementById("copy-status").textContent = "Copied — paste it to Muse in chat.";
+    });
+  </script>
+  <script>
+    import { supabase } from "../../../lib/supabase";
+    const gate = document.getElementById("preview-gate");
+    const body = document.getElementById("preview-body");
+    (async () => {
+      const { data } = supabase ? await supabase.auth.getSession() : { data: { session: null } };
+      if (data.session) { gate.style.display = "none"; body.style.display = "block"; }
+      else { location.replace("/admin"); }
+    })();
+  </script>
+</Base>
