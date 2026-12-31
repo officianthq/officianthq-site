@@ -1,0 +1,13 @@
+name: Extract articles
+on:
+  push:
+    paths:
+      - articles.tar.gz
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: tar xzf articles.tar.gz -C src/content/blog && rm articles.tar.gz && git config user.name github-actions && git config user.email actions@github.com && git add -A && git commit -m "Schedule Jan11-20 extra 350 articles" && git push
