@@ -371,9 +371,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
           <p id="pr-status" class="muted" style="margin-top:.75rem;"></p>
         </div>
       </section>
-    </div>
-  </div>
-    <section id="tab-scheduled" class="admin-panel" style="display:none;">
+        <section id="tab-scheduled" class="admin-panel" style="display:none;">
       <p class="muted">Future-dated articles grouped by publish date. Preview reads the full article; the public URL stays 404 until its date.</p>
       {[...scheduledByDate.entries()].map(([day, dayPosts]) => (
         <div style="margin-bottom:1.5rem;">
@@ -387,6 +385,8 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
         </div>
       ))} 
     </section>
+    </div>
+  </div>
 </Base>
 
 <style is:global>
