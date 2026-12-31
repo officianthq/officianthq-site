@@ -9,7 +9,7 @@ faq:
   - q: "How many promises should promise vows include?"
     a: "Three to five per partner. Fewer can feel thin; more than five blurs together and guests stop tracking individual commitments."
   - q: "Can promise vows be traditional in tone?"
-    a: "Yes. Use formal language inside the same structure: "I promise to love, honor, and cherish you" works beautifully as an opening promise."
+    a: "Yes. Use formal language inside the same structure: 'I promise to love, honor, and cherish you' works beautifully as an opening promise."
   - q: "Should both partners make the same promises?"
     a: "They can, and matching promises sound intentional. Many couples share two promises and personalize the rest."
   - q: "Are promise vows legally sufficient?"

@@ -15,7 +15,7 @@ faq:
   - q: "What reading suits a romantic ceremony?"
     a: "A short love poem or a brief prose passage, under two minutes, read by someone who will rehearse. Avoid anything guests have heard at every wedding."
   - q: "How do we avoid clichés?"
-    a: "Replace general claims with observed details. "They finish each other's sentences" is a cliché; the actual sentence they finish is romance."
+    a: "Replace general claims with observed details. 'They finish each other's sentences' is a cliché; the actual sentence they finish is romance."
 ---
 
 Romance in a ceremony is not about flowery language. It is about attention: the officiant noticing, out loud, how these two people actually love each other.
