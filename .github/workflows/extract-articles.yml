@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - articles.tar.gz
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -10,4 +11,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: tar xzf articles.tar.gz -C src/content/blog && rm articles.tar.gz && git config user.name github-actions && git config user.email actions@github.com && git add -A && git commit -m "Schedule Jan11-20 extra 350 articles" && git push
+      - run: tar xzf articles.tar.gz -C src/content/blog && rm articles.tar.gz && git config user.name github-actions && git config user.email actions@github.com && git add -A && git commit -m "Schedule Jan11-20 extra 350 articles" && git pull --rebase origin main && git push
