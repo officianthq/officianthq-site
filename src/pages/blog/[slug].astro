@@ -6,7 +6,7 @@ import PostCard from "../../components/PostCard.astro";
 import Comments from "../../components/Comments.astro";
 import { CATEGORIES, SITE_URL, SITE_NAME } from "../../config";
 import { getPublishedPosts } from "../../utils";
-import { getImage } from "../../lib/images";
+import { getImage, sizedUrl } from "../../lib/images";
 
 export async function getStaticPaths() {
   const posts = await getPublishedPosts();
@@ -38,11 +38,11 @@ const jsonLd: object[] = [
     "@type": "Article",
     headline: post.data.title,
     description: post.data.description,
-    datePublished: post.data.pubDate.toISOString(),
-    image: heroImage?.url,
+    datePublished: post.data.pubDate.toISOString(),    dateModified: (post.data.updatedDate ?? post.data.pubDate).toISOString(),    inLanguage: "en-US",
+    image: heroImage ? sizedUrl(heroImage.url, 1200) : undefined,
     mainEntityOfPage: url,
-    author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-    publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    author: { "@type": "Organization", name: "OfficiantHQ Team", url: `${SITE_URL}/about` },
+    publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, sameAs: ["https://www.pinterest.com/OfficiantHQ/", "https://authorityaid.gumroad.com"] },
   },
   {
     "@context": "https://schema.org",
@@ -66,17 +66,17 @@ if (post.data.faq?.length) {
   });
 }
 ---
-<Base title={`${post.data.title} — ${SITE_NAME}`} description={post.data.description} jsonLd={jsonLd} ogType="article" ogImage={heroImage?.url}>
+<Base title={`${post.data.title} — ${SITE_NAME}`} description={post.data.description} jsonLd={jsonLd} ogType="article" ogImage={heroImage ? sizedUrl(heroImage.url, 1200) : undefined}>
   <div class="narrow" style="margin:0 auto;">
     <div class="breadcrumbs">
       <a href="/">Home</a> › <a href={`/${post.data.category}`}>{catName}</a>
     </div>
     <article>
       <h1>{post.data.title}</h1>
-      <p class="postmeta">{catName}</p>
+      <p class="postmeta">{catName} · By <a href="/about">OfficiantHQ Team</a>{post.data.updatedDate && <> · Updated {post.data.updatedDate.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}</>}</p>
       {heroImage && (
         <figure style="margin:1.5rem 0;">
-          <img src={heroImage.url} alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; display:block;" />
+          <img src={sizedUrl(heroImage.url, 1200)} srcset={`${sizedUrl(heroImage.url, 640)} 640w, ${sizedUrl(heroImage.url, 1200)} 1200w`} sizes="(max-width: 720px) 100vw, 800px" fetchpriority="high" decoding="async" alt={heroImage.alt} width="800" height="450" style="width:100%; aspect-ratio:16/9; object-fit:cover; border-radius:12px; display:block;" />
           <figcaption class="muted" style="font-size:.8rem; margin-top:.4rem; font-family:'Segoe UI',system-ui,sans-serif;">
             Photo by <a href={heroImage.photographerUrl} rel="nofollow noopener" target="_blank">{heroImage.photographer}</a> on <a href="https://www.pexels.com" rel="nofollow noopener" target="_blank">Pexels</a>
           </figcaption>
