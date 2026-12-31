@@ -2,7 +2,7 @@
 title: "Editorial Policy and Corrections"
 description: "How OfficiantHQ researches, writes, reviews, and corrects its wedding officiant guides — sourcing standards, legal-information limits, product disclosure, and how to report an error."
 pubDate: 2026-12-31
-category: officiant-guides
+category: legal-ordination
 product: bundle
 ---
 

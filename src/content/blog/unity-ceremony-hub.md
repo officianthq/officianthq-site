@@ -2,7 +2,7 @@
 title: "Unity Ceremonies: Wording, Rituals, and How to Choose the Right One"
 description: "Unity candle, sand, handfasting, tree planting, and wine box ceremony scripts with wording examples, setup tips, and how to pick the ritual that fits."
 pubDate: 2026-12-31
-category: officiant-guides
+category: ceremony-planning
 product: bundle
 faq:
   - q: "What is a unity ceremony?"

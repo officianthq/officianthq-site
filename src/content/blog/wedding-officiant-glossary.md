@@ -2,7 +2,7 @@
 title: "Wedding Officiant Glossary: 66 Terms Every Officiant Should Know"
 description: "Plain-English definitions of officiant, ordination, marriage license, solemnization, self-uniting marriage, unity ceremony, vows, and 59 more wedding terms."
 pubDate: 2026-12-31
-category: officiant-guides
+category: nerves-delivery
 product: checklist
 ---
 

@@ -2,7 +2,7 @@
 title: "Wedding Ceremony Readings: Best Choices for Every Couple and Style"
 description: "Choose wedding readings that fit the couple — heartfelt, funny, non-religious, or short Bible readings — with guidance on length, readers, and placement."
 pubDate: 2026-12-31
-category: officiant-guides
+category: scripts-wording
 product: bundle
 faq:
   - q: "How many readings should a wedding ceremony have?"

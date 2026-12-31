@@ -2,7 +2,7 @@
 title: "Wedding Ceremony Scripts: Complete Guide for First-Time Officiants"
 description: "Find the right wedding ceremony script for any couple — short and sweet, romantic, intimate, or backyard elopement — with structure, timing, and wording that works."
 pubDate: 2026-12-31
-category: officiant-guides
+category: scripts-wording
 product: bundle
 faq:
   - q: "How long should a wedding ceremony script be?"

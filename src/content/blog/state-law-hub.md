@@ -2,7 +2,7 @@
 title: "Who Can Officiate a Wedding? State Laws, Licenses, and Legal Steps"
 description: "Can a friend officiate your wedding? State-by-state guidance for Texas, California, and Florida, plus marriage license validity and how to sign it correctly."
 pubDate: 2026-12-31
-category: officiant-guides
+category: legal-ordination
 product: bundle
 faq:
   - q: "Can a friend legally officiate our wedding?"

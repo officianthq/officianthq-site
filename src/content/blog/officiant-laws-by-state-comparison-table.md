@@ -2,7 +2,7 @@
 title: "Officiant Laws by State: 51-State Comparison Table (2027)"
 description: "Compare who can officiate a wedding in all 50 states plus Washington, D.C. — ordination route, registration, witnesses, and license return in one table."
 pubDate: 2026-12-31
-category: officiant-guides
+category: legal-ordination
 product: checklist
 ---
 

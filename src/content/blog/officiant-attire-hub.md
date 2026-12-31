@@ -2,7 +2,7 @@
 title: "What Should a Wedding Officiant Wear? Attire Guide for Every Setting"
 description: "Officiant attire for women and men: formal, garden, and summer weddings, colors to avoid, and how to look polished in photos without upstaging the couple."
 pubDate: 2026-12-31
-category: officiant-guides
+category: ceremony-planning
 product: bundle
 faq:
   - q: "What should a wedding officiant wear?"
