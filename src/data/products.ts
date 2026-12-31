@@ -9,7 +9,7 @@ export interface ShopProduct {
   description: string; // short SEO-style description (~140-160 chars)
   image: string; // /images/products/<file>.jpg (800x800 thumb)
   url: string; // Gumroad product URL
-  category: "Officiant" | "PDF Tools";
+  category: "Officiant";
   badge?: string;
 }
 
@@ -95,27 +95,5 @@ export const PRODUCTS: ShopProduct[] = [
     url: "https://authorityaid.gumroad.com/l/lvawri",
     category: "Officiant",
     badge: "Free",
-  },
-  {
-    slug: "onlypdf-lifetime",
-    name: "OnlyPDF Lifetime",
-    price: 29,
-    priceLabel: "$29",
-    description:
-      "Lifetime access to OnlyPDF browser PDF tools — merge, split, compress and convert PDFs online without installing software.",
-    image: "/images/products/onlypdf-lifetime.jpg",
-    url: "https://authorityaid.gumroad.com/l/gijuv",
-    category: "PDF Tools",
-  },
-  {
-    slug: "onlypdf-pro",
-    name: "OnlyPDF Pro",
-    price: 49,
-    priceLabel: "$49/yr",
-    description:
-      "OnlyPDF Pro yearly plan: higher limits on all browser PDF tools for people who merge, split and convert documents every week.",
-    image: "/images/products/onlypdf-pro.jpg",
-    url: "https://authorityaid.gumroad.com/l/zwqhh",
-    category: "PDF Tools",
   },
 ];
