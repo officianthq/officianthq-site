@@ -13,7 +13,7 @@ const files = fs.readdirSync(BLOG_DIR).filter((f) => f.endsWith(".md"));
 
 const validRoutes = new Set([
   "/", "/blog", "/about", "/contact", "/privacy", "/terms",
-  "/legal-ordination", "/scripts-wording", "/ceremony-planning", "/nerves-delivery",
+  "/legal-ordination", "/scripts-wording", "/ceremony-planning", "/nerves-delivery", "/vows-readings", "/cards-stationery",
   "/products/ceremony-script-bundle", "/products/officiant-checklist-kit", "/products/complete-officiant-bundle",
 ]);
 for (const f of files) validRoutes.add(`/blog/${f.replace(/\.md$/, "")}`);
