@@ -3,7 +3,7 @@ title: "Promise Vows for a Wedding Ceremony: Wording Ideas"
 description: "Promise vows for a wedding ceremony: clear wording ideas built around I promise, plus how to choose commitments that are specific and keepable."
 pubDate: 2027-01-08
 updatedDate: 2027-01-08
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many promises should promise vows include?"

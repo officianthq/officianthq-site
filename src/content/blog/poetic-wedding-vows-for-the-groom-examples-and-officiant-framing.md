@@ -3,7 +3,7 @@ title: "Poetic Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Poetic wedding vows for the groom with original examples, imagery that works aloud and officiant framing that lets lyrical vows land without dragging."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should poetic groom vows be?"

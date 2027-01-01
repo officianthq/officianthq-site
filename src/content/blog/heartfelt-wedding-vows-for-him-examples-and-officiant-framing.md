@@ -3,7 +3,7 @@ title: "Heartfelt Wedding Vows for Him: Examples and Officiant Framing"
 description: "Heartfelt wedding vows for him with original examples, officiant framing lines, length guidance and delivery tips for grooms who feel deeply but write slowly."
 pubDate: 2027-01-14
 updatedDate: 2027-01-14
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should heartfelt vows for him be?"

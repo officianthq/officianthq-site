@@ -3,7 +3,7 @@ title: "Sweet Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Sweet wedding vows for each other, with matched examples, gentle officiant framing, timing tips, and simple ways to personalize every line today."
 pubDate: 2027-01-17
 updatedDate: 2027-01-17
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should sweet wedding vows be?"

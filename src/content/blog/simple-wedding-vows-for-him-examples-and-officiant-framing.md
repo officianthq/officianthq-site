@@ -3,7 +3,7 @@ title: "Simple Wedding Vows for Him: Examples and Officiant Framing"
 description: "Simple wedding vows for him, with short original examples, repeat-after-me options, and warm officiant framing for a groom who wants plain, honest words."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should simple wedding vows for him be?"

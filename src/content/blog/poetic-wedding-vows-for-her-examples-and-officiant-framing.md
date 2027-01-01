@@ -3,7 +3,7 @@ title: "Poetic Wedding Vows for Her: Examples and Officiant Framing"
 description: "Poetic wedding vows for her: original lyrical examples using seasons, light and home imagery, with officiant framing to introduce them well."
 pubDate: 2027-01-18
 updatedDate: 2027-01-18
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How poetic is too poetic for wedding vows?"

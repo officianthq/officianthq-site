@@ -3,7 +3,7 @@ title: "How to Introduce the Vows as an Officiant: Wording and Timing"
 description: "How to introduce the vows as an officiant: exact transition wording, timing cues, who speaks first, and what to do if a partner freezes or cries."
 pubDate: 2027-01-07
 updatedDate: 2027-01-07
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What does an officiant say before the vows?"

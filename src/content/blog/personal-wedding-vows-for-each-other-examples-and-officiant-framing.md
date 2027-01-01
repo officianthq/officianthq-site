@@ -3,7 +3,7 @@ title: "Personal Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Personal wedding vows for each other with original examples, writing prompts, officiant framing and review tips so both partners sound like themselves."
 pubDate: 2027-01-14
 updatedDate: 2027-01-14
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should personal wedding vows be?"

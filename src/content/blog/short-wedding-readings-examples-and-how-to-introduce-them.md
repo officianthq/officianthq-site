@@ -3,7 +3,7 @@ title: "Short Wedding Readings: Examples and How to Introduce Them"
 description: "Short wedding readings that land in under a minute, with original examples, timing tips, and warm introductions a first-time officiant can read aloud."
 pubDate: 2027-01-18
 updatedDate: 2027-01-18
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a short wedding reading be?"

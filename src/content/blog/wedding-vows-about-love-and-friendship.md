@@ -3,7 +3,7 @@ title: "Wedding Vows About Love and Friendship"
 description: "Wedding vows about love and friendship: examples for couples who are best friends first, plus promises that honor both the romance and the friendship."
 pubDate: 2027-01-08
 updatedDate: 2027-01-08
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Are love-and-friendship vows too casual?"

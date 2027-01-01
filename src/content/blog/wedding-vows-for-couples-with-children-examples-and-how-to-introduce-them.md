@@ -3,7 +3,7 @@ title: "Wedding Vows for Couples With Children: Examples and How to Introduce Th
 description: "Wedding vows for couples with children: original examples, family promises and officiant framing for introducing children warmly into the ceremony."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Should children be mentioned in the vows?"

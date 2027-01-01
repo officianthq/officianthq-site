@@ -3,7 +3,7 @@ title: "Reading Selection Worksheet: A Practical Guide for Officiants"
 description: "Reading selection worksheet for officiants: questions, scoring, timing, and a printable process to help couples choose ceremony readings confidently."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: ceremony-planning
+category: "vows-readings"
 product: checklist
 faq:
   - q: "How many readings should a worksheet help choose?"

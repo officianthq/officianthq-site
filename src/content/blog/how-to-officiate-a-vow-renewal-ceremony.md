@@ -2,7 +2,7 @@
 title: "How to Officiate a Vow Renewal Ceremony"
 description: "A guide for officiants on planning and delivering a vow renewal ceremony, including how it differs from a wedding and how to write meaningful renewal vows."
 pubDate: 2026-07-16T02:22:55.563Z
-category: ceremony-planning
+category: "vows-readings"
 product: scripts
 ---
 

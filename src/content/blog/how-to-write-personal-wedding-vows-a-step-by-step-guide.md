@@ -3,7 +3,7 @@ title: "How to Write Personal Wedding Vows: A Step-by-Step Guide"
 description: "How to write personal wedding vows step by step: brainstorm, structure, draft, edit and deliver vows that sound like you and move the whole room."
 pubDate: 2027-01-18
 updatedDate: 2027-01-18
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should personal wedding vows be?"

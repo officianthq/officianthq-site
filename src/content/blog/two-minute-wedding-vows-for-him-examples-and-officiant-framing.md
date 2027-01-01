@@ -3,7 +3,7 @@ title: "Two-Minute Wedding Vows for Him: Examples and Officiant Framing"
 description: "Two-minute wedding vows for him with original examples, timing math, structure, officiant framing and practice tips for a full but focused promise."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many words is two minutes of vows?"

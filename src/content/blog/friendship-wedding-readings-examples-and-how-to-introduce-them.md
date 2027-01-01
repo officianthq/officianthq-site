@@ -3,7 +3,7 @@ title: "Friendship Wedding Readings: Examples and How to Introduce Them"
 description: "Friendship wedding readings that honor a couple who are best friends first, with original example wording and warm ways for officiants to introduce them."
 pubDate: 2027-01-14
 updatedDate: 2027-01-14
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a friendship wedding reading be?"

@@ -3,7 +3,7 @@ title: "Wedding Readings About Trust: Selections for Officiants"
 description: "Wedding readings about trust for officiants: original selections, introduction wording, and guidance for couples whose story is built on steadiness and faith."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Why choose a reading about trust?"

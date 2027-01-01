@@ -3,7 +3,7 @@ title: "Religious Wedding Readings: Examples and How to Introduce Them"
 description: "Religious wedding readings with short examples, introductions, and guidance on choosing scripture or sacred text that fits the couple and guests."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many religious readings fit a typical ceremony?"

@@ -3,7 +3,7 @@ title: "How to Introduce a Wedding Reading: Wording"
 description: "How to introduce a wedding reading with wording for poems, scripture, and family readers, plus transitions that help nervous readers shine today."
 pubDate: 2027-01-13
 updatedDate: 2027-01-13
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How do you introduce a wedding reading?"

@@ -2,7 +2,7 @@
 title: "How to Choose and Coordinate Ceremony Readings"
 description: "A guide for officiants on selecting wedding readings and coordinating with guest readers, including timing and rehearsal logistics."
 pubDate: 2026-07-16T02:45:55.563Z
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 ---
 

@@ -3,7 +3,7 @@ title: "Wedding Readings for Blended Families: 10 Inclusive Choices"
 description: "Wedding readings for blended families: 10 inclusive, original choices that welcome children and honor every bond, with officiant tips for introducing each one."
 pubDate: 2027-01-05
 updatedDate: 2027-01-05
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Should children be mentioned by name in a blended family reading?"

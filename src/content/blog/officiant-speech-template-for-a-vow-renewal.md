@@ -3,7 +3,7 @@ title: "Officiant Speech Template for a Vow Renewal"
 description: "Officiant speech template for a vow renewal: welcome, story, renewed promises, ring blessing, and closing lines you can personalize for any milestone year."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a vow renewal speech be?"

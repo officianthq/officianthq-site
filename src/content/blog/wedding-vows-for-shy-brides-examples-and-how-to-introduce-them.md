@@ -3,7 +3,7 @@ title: "Wedding Vows for Shy Brides: Examples and How to Introduce Them"
 description: "Wedding vows for shy brides: gentle, short examples and officiant introductions that lower the pressure while keeping the moment heartfelt and calm."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should vows for a shy bride be?"

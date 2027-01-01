@@ -3,7 +3,7 @@ title: "Short Wedding Readings: 12 Brief, Beautiful Choices"
 description: "Twelve short wedding readings for ceremonies, from classic scripture to warm original passages, plus tips for choosing and introducing each one."
 pubDate: 2026-12-31
 updatedDate: 2026-12-31
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a short wedding reading be?"

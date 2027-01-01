@@ -3,7 +3,7 @@ title: "How to Write Funny Wedding Vows: A Step-by-Step Guide"
 description: "How to write funny wedding vows step by step, from brainstorming kind jokes to structuring promises, testing lines and delivering with perfect pauses."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many jokes belong in funny vows?"

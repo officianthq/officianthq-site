@@ -3,7 +3,7 @@ title: "Wedding Readings About Friendship: Selections for Officiants"
 description: "Wedding readings about friendship: selections for officiants, with introduction wording for couples who began as friends or honor lifelong friendship."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Why include a friendship reading at a wedding?"

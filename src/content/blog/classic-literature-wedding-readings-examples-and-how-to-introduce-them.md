@@ -3,7 +3,7 @@ title: "Classic Literature Wedding Readings: Examples and How to Introduce Them"
 description: "Classic literature wedding readings with public-domain examples, excerpts, introduction wording and tips for choosing timeless passages guests will follow."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Which classic authors work best for weddings?"

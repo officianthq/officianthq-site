@@ -3,7 +3,7 @@ title: "Wedding Ceremony Outline for a Vow Renewal: Order and Timing"
 description: "A wedding ceremony outline for a vow renewal with order and timing for each part, plus wording ideas that honor years of marriage without repeating the wedding."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a vow renewal ceremony be?"

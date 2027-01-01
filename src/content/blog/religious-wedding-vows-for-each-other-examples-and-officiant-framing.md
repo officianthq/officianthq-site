@@ -3,7 +3,7 @@ title: "Religious Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Religious wedding vows for each other, with respectful original examples, scripture-aware framing, and guidance on faith leaders and mixed-faith couples."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Can a friend officiant lead religious wedding vows?"

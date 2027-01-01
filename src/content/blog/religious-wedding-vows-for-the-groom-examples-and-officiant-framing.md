@@ -3,7 +3,7 @@ title: "Religious Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Religious wedding vows for the groom with original examples, scripture-friendly framing and officiant guidance for faith-based promises spoken with sincerity."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Can religious vows be personalized?"

@@ -3,7 +3,7 @@ title: "Traditional Wedding Vows for Her: Classic Wording"
 description: "Traditional wedding vows for her in classic wording: timeless options, what each phrase means, and respectful ways to personalize without losing the feel."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What are the traditional wedding vows for a bride?"

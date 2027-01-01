@@ -3,7 +3,7 @@ title: "Reading Introduction Wording: Short Examples for Officiants"
 description: "Short reading introduction wording examples for officiants, with brief lines to introduce poems, scripture and family readers smoothly in any ceremony style."
 pubDate: 2027-01-12
 updatedDate: 2027-01-12
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a reading introduction be?"

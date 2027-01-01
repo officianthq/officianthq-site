@@ -3,7 +3,7 @@ title: "One-Minute Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "One-minute wedding vows for each other: short original examples, timing math, officiant framing and delivery tips that keep vows brief but unforgettable."
 pubDate: 2027-01-14
 updatedDate: 2027-01-14
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many words are one-minute wedding vows?"

@@ -3,7 +3,7 @@ title: "Promise-Based Wedding Vows for Him: Examples and Officiant Framing"
 description: "Promise-based wedding vows for him with original examples, promise categories, officiant framing and tips for commitments that sound lived-in and true."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many promises should wedding vows include?"

@@ -2,7 +2,7 @@
 title: "How to Include Pets in a Wedding Ceremony"
 description: "A guide for officiants on incorporating pets into a wedding ceremony thoughtfully, from ring-bearer roles to ceremony language."
 pubDate: 2026-07-16T02:53:55.563Z
-category: ceremony-planning
+category: "vows-readings"
 product: scripts
 ---
 

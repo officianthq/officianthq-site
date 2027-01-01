@@ -3,7 +3,7 @@ title: "Funny Wedding Readings: 10 Lighthearted Ceremony Choices"
 description: "These funny wedding readings bring warm laughter without stealing the moment, with 10 original choices, reader tips, and timing guidance for officiants."
 pubDate: 2027-01-01
 updatedDate: 2027-01-01
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Are funny readings appropriate for a wedding ceremony?"

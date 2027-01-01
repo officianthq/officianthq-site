@@ -3,7 +3,7 @@ title: "Personal Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Personal wedding vows for the groom, with original examples, a writing framework, and officiant framing that helps his own words land well on the day."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should personal groom vows be?"

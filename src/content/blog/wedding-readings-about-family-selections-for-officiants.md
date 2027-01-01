@@ -3,7 +3,7 @@ title: "Wedding Readings About Family: Selections for Officiants"
 description: "Wedding readings about family for officiants, with original selections, introductions, and placement tips for parents, children, and chosen family."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Who should read a family wedding reading?"

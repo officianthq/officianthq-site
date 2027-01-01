@@ -3,7 +3,7 @@ title: "Non-Religious Wedding Vows: 15 Secular Examples"
 description: "15 non-religious wedding vows you can read as-is or personalize, from short and modern to funny and heartfelt, plus officiant tips for delivery."
 pubDate: 2027-01-05
 updatedDate: 2027-01-05
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Are non-religious wedding vows legally binding?"

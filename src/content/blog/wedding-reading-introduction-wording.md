@@ -3,7 +3,7 @@ title: "How to Introduce a Wedding Reading: 10 Wording Examples"
 description: "Learn how to introduce a wedding reading with 10 ready-to-use wording examples for scripture, poems, funny readings, family readers, and more."
 pubDate: 2027-01-02
 updatedDate: 2027-01-02
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Who should introduce a wedding reading?"

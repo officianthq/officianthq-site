@@ -3,7 +3,7 @@ title: "Wedding Vows for Military Couples: Examples"
 description: "Wedding vows for military couples: respectful original examples honoring service, distance, and homecomings, plus tradition notes to confirm first."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How can vows honor military service respectfully?"

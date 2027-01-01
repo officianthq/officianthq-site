@@ -2,7 +2,7 @@
 title: "Best Wedding Ceremony Readings for Officiants: Short, Funny, Christian and Non-Religious Picks"
 description: "A practical guide to choosing wedding ceremony readings by tone, placing them well, introducing readers, and handling copyright and permissions correctly."
 pubDate: 2026-12-30
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many readings should a wedding ceremony have?"

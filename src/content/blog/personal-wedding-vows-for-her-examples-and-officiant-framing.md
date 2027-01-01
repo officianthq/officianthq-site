@@ -3,7 +3,7 @@ title: "Personal Wedding Vows for Her: Examples and Officiant Framing"
 description: "Personal wedding vows for her: original examples built from real memories, with officiant framing and prompts that help her write in her own voice."
 pubDate: 2027-01-13
 updatedDate: 2027-01-13
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How personal should wedding vows be?"

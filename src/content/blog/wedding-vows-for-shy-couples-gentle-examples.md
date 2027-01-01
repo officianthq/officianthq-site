@@ -3,7 +3,7 @@ title: "Wedding Vows for Shy Couples: Gentle Examples"
 description: "Wedding vows for shy couples: gentle short examples, repeat-after-me options, and calm delivery strategies so quiet partners speak without dread."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How short can wedding vows be for shy couples?"

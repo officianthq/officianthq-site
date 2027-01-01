@@ -3,7 +3,7 @@ title: "Romantic Wedding Readings: Examples and How to Introduce Them"
 description: "Romantic wedding readings with original examples, classic excerpts, reader tips, and warm introductions an officiant can use with confidence."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a romantic wedding reading be?"

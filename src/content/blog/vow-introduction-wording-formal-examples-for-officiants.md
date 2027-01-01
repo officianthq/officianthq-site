@@ -3,7 +3,7 @@ title: "Vow Introduction Wording: Formal Examples for Officiants"
 description: "Vow introduction wording with formal examples for officiants, delivery guidance, transitions for personal or traditional vows, and common mistakes."
 pubDate: 2027-01-17
 updatedDate: 2027-01-17
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What should a formal vow introduction include?"

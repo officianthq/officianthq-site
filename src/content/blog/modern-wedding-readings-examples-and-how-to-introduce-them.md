@@ -3,7 +3,7 @@ title: "Modern Wedding Readings: Examples and How to Introduce Them"
 description: "Modern wedding readings: examples and how to introduce them, with original short readings, framing lines, and tips for choosing a reader who shines."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a modern wedding reading be?"

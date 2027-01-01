@@ -3,7 +3,7 @@ title: "\"I Do\" Wedding Vows: Question-and-Answer Scripts for Officiants"
 description: "Use these \"I do\" wedding vows question-and-answer scripts to lead a clear, warm exchange, with traditional, modern, short and personal examples."
 pubDate: 2027-01-06
 updatedDate: 2027-01-06
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What does the officiant ask before the couple says I do?"

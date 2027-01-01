@@ -3,7 +3,7 @@ title: "Sweet Wedding Vows for Her: Examples and Officiant Framing"
 description: "Sweet wedding vows for her with original examples, officiant framing lines, delivery tips and ways to personalize tender promises without sounding generic."
 pubDate: 2027-01-16
 updatedDate: 2027-01-16
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should sweet vows for her be?"

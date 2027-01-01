@@ -3,7 +3,7 @@ title: "What to Say When the Couple Cries During Vows"
 description: "What to say when the couple cries during vows: calm officiant lines, when to pause, tissue and water tips, and how to help them finish their promises."
 pubDate: 2027-01-04
 updatedDate: 2027-01-04
-category: nerves-delivery
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Should the officiant stop the ceremony if the couple cries?"

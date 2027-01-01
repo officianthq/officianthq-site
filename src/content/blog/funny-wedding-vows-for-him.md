@@ -3,7 +3,7 @@ title: "Funny Wedding Vows for Him: 15 Examples With Heart"
 description: "Funny wedding vows for him that still feel sincere: 15 original examples, plus simple ways to personalize the jokes and deliver them with confidence."
 pubDate: 2027-01-01
 updatedDate: 2027-01-01
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should funny wedding vows for him be?"

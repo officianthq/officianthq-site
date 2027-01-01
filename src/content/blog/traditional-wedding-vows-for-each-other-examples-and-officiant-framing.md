@@ -3,7 +3,7 @@ title: "Traditional Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Traditional wedding vows for each other with classic examples, modern updates, officiant framing and repeat-after-me wording couples can say with confidence."
 pubDate: 2027-01-14
 updatedDate: 2027-01-14
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What are the classic traditional wedding vows?"

@@ -3,7 +3,7 @@ title: "Wedding Vows for Couples Renewing After 25 Years: Examples and How to In
 description: "Wedding vows for couples renewing after 25 years, with original examples, introduction wording, and guidance for honoring a quarter century together."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should 25-year renewal vows be?"

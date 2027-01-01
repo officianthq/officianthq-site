@@ -3,7 +3,7 @@ title: "Simple Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Simple wedding vows for the bride with original examples, repeat-after-me options and officiant framing lines that keep short vows feeling complete."
 pubDate: 2027-01-20
 updatedDate: 2027-01-20
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should simple bride vows be?"

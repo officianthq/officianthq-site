@@ -3,7 +3,7 @@ title: "Modern Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Modern wedding vows for each other with original examples, officiant framing, equal-partnership language and tips for a contemporary, personal ceremony."
 pubDate: 2027-01-12
 updatedDate: 2027-01-12
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What makes wedding vows modern?"

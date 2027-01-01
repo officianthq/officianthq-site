@@ -3,7 +3,7 @@ title: "How to Choose a Wedding Ceremony Reading"
 description: "Learn how to choose a wedding ceremony reading that fits the couple, the venue, and the ceremony length, with a step-by-step process and common mistakes."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many readings should a wedding ceremony have?"

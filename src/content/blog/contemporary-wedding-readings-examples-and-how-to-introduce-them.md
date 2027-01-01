@@ -8,7 +8,7 @@ pubDate: 2027-01-12
 
 updatedDate: 2027-01-12
 
-category: scripts-wording
+category: "vows-readings"
 
 product: scripts
 

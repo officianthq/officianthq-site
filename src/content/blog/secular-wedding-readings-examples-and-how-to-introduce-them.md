@@ -3,7 +3,7 @@ title: "Secular Wedding Readings: Examples and How to Introduce Them"
 description: "Secular wedding readings with examples by theme, original introduction wording, and tips for choosing non-religious readings that still feel profound."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What makes a reading secular?"

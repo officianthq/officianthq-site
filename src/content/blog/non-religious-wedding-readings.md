@@ -3,7 +3,7 @@ title: "Non-Religious Wedding Readings: 12 Secular Choices"
 description: "Twelve non-religious wedding readings for secular ceremonies, from public-domain poems to short original pieces about love, friendship, and everyday life."
 pubDate: 2027-01-04
 updatedDate: 2027-01-04
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a wedding reading be?"

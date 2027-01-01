@@ -2,7 +2,7 @@
 title: "Wedding Vows: Examples, Formats, and How to Choose the Right Ones"
 description: "Heartfelt, simple, funny, and modern wedding vow examples for brides and grooms, plus ring vows, promise vows, and how to deliver them with confidence."
 pubDate: 2026-12-31
-category: scripts-wording
+category: "vows-readings"
 product: bundle
 faq:
   - q: "How long should wedding vows be?"

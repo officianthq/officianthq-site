@@ -3,7 +3,7 @@ title: "Romantic Wedding Vows for Her: 15 Heartfelt Examples"
 description: "Fifteen romantic wedding vows for her, from short and sweet to deeply personal, with tips on personalizing each example so it sounds like you."
 pubDate: 2027-01-02
 updatedDate: 2027-01-02
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should romantic vows for her be?"

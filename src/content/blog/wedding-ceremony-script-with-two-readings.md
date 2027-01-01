@@ -3,7 +3,7 @@ title: "Wedding Ceremony Script With Two Readings"
 description: "A wedding ceremony script with two readings, including placement, introductions, and transitions that keep both readings meaningful and the pacing tight."
 pubDate: 2027-01-12
 updatedDate: 2027-01-12
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Where should two readings go in a wedding ceremony?"

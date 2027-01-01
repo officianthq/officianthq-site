@@ -3,7 +3,7 @@ title: "Wedding Readings About Patience: Selections for Officiants"
 description: "Wedding readings about patience: selections for officiants, with original short readings, framing lines, and placement tips for tender, unhurried ceremonies."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a patience reading be?"

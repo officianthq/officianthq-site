@@ -3,7 +3,7 @@ title: "Funny Readings for a Wedding Ceremony"
 description: "Explore funny readings for a wedding ceremony, with original short examples, rules for tasteful humor, and guidance on readers, timing, and placement."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a funny wedding reading be?"

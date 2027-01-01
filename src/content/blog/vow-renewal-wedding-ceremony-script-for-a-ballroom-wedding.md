@@ -3,7 +3,7 @@ title: "Vow Renewal Wedding Ceremony Script for a Ballroom Wedding"
 description: "A ballroom vow renewal script with elegant welcome, story, renewed vows, ring wording and closing for a first-time officiant to read with confidence."
 pubDate: 2027-01-12
 updatedDate: 2027-01-12
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a ballroom vow renewal ceremony be?"

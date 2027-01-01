@@ -3,7 +3,7 @@ title: "Short Wedding Vows for Her: 12 Sweet Examples"
 description: "Short wedding vows for her that feel sweet, not slight: 12 original examples, timing tips, and simple ways to personalize each line before the ceremony day."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should short wedding vows for her be?"

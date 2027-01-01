@@ -3,7 +3,7 @@ title: "Repeat-After-Me Wedding Vows: 10 Scripts for Officiants"
 description: "Repeat-after-me wedding vows made simple: 10 ready-to-read scripts for officiants, plus chunking, pacing, and delivery tips for nervous couples."
 pubDate: 2027-01-06
 updatedDate: 2027-01-06
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should repeat-after-me vows be?"

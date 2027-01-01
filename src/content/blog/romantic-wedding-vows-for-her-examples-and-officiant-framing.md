@@ -3,7 +3,7 @@ title: "Romantic Wedding Vows for Her: Examples and Officiant Framing"
 description: "Romantic wedding vows for her with original examples, plus warm officiant framing lines to introduce them without stealing the couple's moment."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should romantic vows for her be?"

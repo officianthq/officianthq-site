@@ -3,7 +3,7 @@ title: "Wedding Vows for a Second Marriage: 12 Honest Examples"
 description: "Wedding vows for a second marriage that sound honest, not borrowed: 12 original examples for couples with kids, history, and a hopeful next chapter."
 pubDate: 2027-01-06
 updatedDate: 2027-01-06
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Should second-marriage vows mention a previous marriage?"

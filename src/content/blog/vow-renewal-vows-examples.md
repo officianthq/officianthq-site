@@ -3,7 +3,7 @@ title: "Vow Renewal Vows: 15 Examples for Every Milestone"
 description: "Vow renewal vows for every milestone: 15 heartfelt examples for 1, 10, 25, and 50 years, plus funny, short, and second-chapter wording to personalize."
 pubDate: 2027-01-07
 updatedDate: 2027-01-07
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should vow renewal vows be?"

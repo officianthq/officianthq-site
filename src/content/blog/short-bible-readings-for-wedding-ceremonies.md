@@ -3,7 +3,7 @@ title: "Short Bible Readings for Wedding Ceremonies"
 description: "Find short Bible readings for wedding ceremonies, with brief attributed passages, reading times, and guidance on choosing, introducing, and placing each one."
 pubDate: 2027-01-15
 updatedDate: 2027-01-15
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should a Bible reading be at a wedding?"

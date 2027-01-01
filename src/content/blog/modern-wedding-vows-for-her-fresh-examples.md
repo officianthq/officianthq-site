@@ -3,7 +3,7 @@ title: "Modern Wedding Vows for Her: Fresh Examples"
 description: "Modern wedding vows for her that sound like real life: fresh original examples, equal-partnership language, and tips guests will actually remember well."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What makes wedding vows modern?"

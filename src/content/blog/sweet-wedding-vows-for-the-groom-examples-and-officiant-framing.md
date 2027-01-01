@@ -3,7 +3,7 @@ title: "Sweet Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Sweet wedding vows for the groom: warm original examples in several tones, plus officiant framing lines to introduce and close them gracefully."
 pubDate: 2027-01-18
 updatedDate: 2027-01-18
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should sweet vows for the groom be?"

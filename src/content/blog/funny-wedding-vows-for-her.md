@@ -3,7 +3,7 @@ title: "Funny Wedding Vows for Her: 15 Examples Guests Will Love"
 description: "Funny wedding vows for her that still land emotionally: 15 original examples, plus how to personalize the jokes and deliver them without stealing the moment."
 pubDate: 2027-01-01
 updatedDate: 2027-01-01
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How funny is too funny for wedding vows?"

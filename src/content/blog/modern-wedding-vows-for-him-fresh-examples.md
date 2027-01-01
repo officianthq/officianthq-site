@@ -3,7 +3,7 @@ title: "Modern Wedding Vows for Him: Fresh Examples"
 description: "Modern wedding vows for him in a fresh, honest voice: original examples on partnership and everyday love, plus delivery tips that keep them sincere."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What makes groom vows sound modern?"

@@ -3,7 +3,7 @@ title: "How to Write Secular Wedding Vows: A Step-by-Step Guide"
 description: "How to write secular wedding vows step by step, with a simple structure, original examples, and officiant tips for warm, non-religious promises."
 pubDate: 2027-01-19
 updatedDate: 2027-01-19
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "What makes wedding vows secular?"

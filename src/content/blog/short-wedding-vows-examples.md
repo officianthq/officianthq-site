@@ -3,7 +3,7 @@ title: "Short Wedding Vows: 20 Examples That Say It in Under a Minute"
 description: "20 short wedding vows examples that take under a minute each, plus tips for personalizing, timing, and delivering them with confidence today."
 pubDate: 2026-12-31
 updatedDate: 2026-12-31
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How long should short wedding vows be?"

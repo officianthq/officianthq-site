@@ -3,7 +3,7 @@ title: "Short Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Short wedding vows for the bride with original examples, officiant framing lines, timing tips and how to keep brief vows heartfelt, balanced and clear."
 pubDate: 2027-01-12
 updatedDate: 2027-01-12
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How short can bride's vows be?"

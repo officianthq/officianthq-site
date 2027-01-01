@@ -3,7 +3,7 @@ title: "Wedding Vows for Second-Marriage Couples: Examples and How to Introduce 
 description: "Wedding vows for second-marriage couples: hopeful examples honoring experience and blended families, plus officiant introductions that set the right tone."
 pubDate: 2027-01-13
 updatedDate: 2027-01-13
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "Should second-marriage vows mention previous marriages?"

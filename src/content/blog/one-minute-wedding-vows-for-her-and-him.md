@@ -3,7 +3,7 @@ title: "One-Minute Wedding Vows for Her and Him"
 description: "One-minute wedding vows for her and him: timed original examples for both partners, word counts that fit sixty seconds, and pacing tips so every line lands."
 pubDate: 2027-01-11
 updatedDate: 2027-01-11
-category: scripts-wording
+category: "vows-readings"
 product: scripts
 faq:
   - q: "How many words fit in one-minute wedding vows?"
