@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import PostCard from "../components/PostCard.astro";
+import HomepageSeo from "../components/HomepageSeo.astro";
 import { SITE_URL, SITE_NAME, GUMROAD_SCRIPTS, GUMROAD_BUNDLE, GUMROAD_FREE_SAMPLE, CATEGORIES } from "../config";
 import { getPublishedPosts } from "../utils";
 import { getImage, sizedUrl } from "../lib/images";
@@ -72,6 +73,7 @@ const jsonLd = [
     </div>
     <p style="text-align:center; margin-top:1.5rem;"><a class="btn" href="/blog" style="background:var(--ink);">Browse all guides</a></p>
   </section>
+    <HomepageSeo />
 
   <section class="cta-box" style="text-align:center;">
     <h2 class="sans" style="margin-top:0;">Officiating is a gift. Give it well.</h2>
