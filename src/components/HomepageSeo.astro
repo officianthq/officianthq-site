@@ -1,0 +1,47 @@
+---
+// Homepage SEO content block — insert in src/pages/index.astro
+// between "Latest guides" section and final CTA ("Officiating is a gift").
+// ~1,000 words. FAQ schema included (4 Q&A, matches visible text).
+const faqs = [
+  { q: "Can a friend legally officiate a wedding?", a: "In most US states, yes — a friend can officiate after getting ordained online or, in some states, after registering with the county or getting court authorization. Rules differ by state, so always confirm with the county clerk who issues the marriage license." },
+  { q: "How long should a wedding ceremony script be?", a: "Most ceremonies run 15 to 25 minutes, which is roughly 1,800 to 3,000 spoken words at a natural pace. A short and sweet ceremony can work in 7 to 8 minutes if the couple wants something simple." },
+  { q: "What does a first-time officiant need to prepare?", a: "Four things: legal authority to officiate in that state, a complete ceremony script with the couple's names and readings, a rehearsal run-through, and a plan for signing and returning the marriage license on time." },
+  { q: "Do I need to be ordained to officiate a wedding?", a: "Usually yes, unless your state allows a one-day officiant license or a court-appointed route. A few states do not require ordination at all. Check your state guide before the wedding day, not after." },
+];
+---
+<section class="wrap seo-home">
+  <h2>How to Officiate a Wedding for a Friend — Without Panicking</h2>
+  <p>Being asked to officiate a wedding is an honor that quickly turns into a list of questions. Are you legally allowed to do it? What exactly do you say? How long should the ceremony be, and what happens with the marriage license afterward? OfficiantHQ exists for that exact moment: first-time, friend-and-family officiants who want a ceremony that feels personal, runs on time, and is legally sound in their state.</p>
+  <p>Start with the legal question, because it decides everything else. In most states a friend can officiate after a simple online ordination, but a handful of states add extra steps — county registration, court authorization, or a one-day officiant license — and a few restrict online ordination altogether. Our <a href="/legal-ordination">state legal guides</a> cover all 50 states plus DC, and the <a href="/blog/officiant-laws-by-state-comparison-table">officiant laws by state comparison table</a> puts registration, witnesses, and license-return deadlines side by side so you can check your state in under a minute. This is general information, not legal advice; the county clerk who issues the license is always the final word.</p>
+
+  <h2>Wedding Officiant Scripts You Can Actually Read Aloud</h2>
+  <p>Once the legal side is clear, you need words. A good <a href="/scripts-wording">wedding officiant script</a> is not a poem you admire on the page — it is a document you can read calmly, out loud, in front of everyone the couple loves. Our <a href="/blog/ceremony-scripts-hub">ceremony scripts hub</a> collects complete scripts by style: classic and traditional, modern and heartfelt, short and sweet for couples who want seven focused minutes, interfaith and blended-family ceremonies, elopements, and vow renewals. Each one follows a proven <a href="/blog/wedding-ceremony-outline-for-officiants">wedding ceremony outline</a> — welcome, opening words, readings, vows, ring exchange, pronouncement, and the walk back down the aisle — so you always know what comes next.</p>
+  <p>If you would rather assemble your own, the wording library approach works well: pick an opening that fits the couple, a ring exchange that matches their tone, and a pronouncement that lands the moment. Funny opening lines can relax a nervous room, but keep the humor kind and brief; the couple is the headline, not the officiant. Whatever you choose, read the full script aloud at least twice before the wedding day. Timing surprises almost always come from words that looked short on paper.</p>
+
+  <h2>Vows, Readings, and the Moments Guests Remember</h2>
+  <p>Guests rarely remember the seating chart. They remember the vows. Whether the couple writes their own or asks you for <a href="/vows-readings">wedding vows examples</a> they can repeat after you, give them options early — modern, romantic, funny, short, traditional, and non-religious vows all live in our vows and readings section, alongside ceremony readings for friends and family members who want a part in the day. Unity moments — a handfasting, a candle lighting, a tree planting — can make the ceremony unmistakably theirs, as long as every element is rehearsed and someone is assigned to bring the props.</p>
+
+  <h2>Planning, Rehearsal, and Calm Delivery</h2>
+  <p>Great ceremonies look effortless because the logistics were handled quietly. A short rehearsal the day before fixes the processional order, where everyone stands, and who holds the rings. Our <a href="/ceremony-planning">ceremony planning guides</a> cover officiant attire, microphone basics, outdoor and beach ceremonies, and what to do when something goes wrong mid-ceremony — because occasionally, something does. If nerves are the real problem, the <a href="/nerves-delivery">nerves and delivery</a> guides walk through pacing, breathing, and recovering gracefully from a stumbled line. Nobody expects perfection; they remember warmth and confidence.</p>
+  <p>Free tools help with the details: the <a href="/tools/ceremony-timing-calculator">ceremony timing calculator</a> estimates how long your script will run, the <a href="/tools/script-word-count-calculator">script word count calculator</a> converts words to minutes at speaking pace, and the <a href="/tools/marriage-license-deadline-calculator">marriage license deadline calculator</a> helps you track signing and return dates so the paperwork never becomes the story.</p>
+
+  <h2>Cards and Stationery, Personalized for You</h2>
+  <p>The ceremony is one day; the cards are what people keep. Our <a href="/cards-stationery">cards and stationery guides</a> cover invitation wording, RSVP wording, thank-you notes, save-the-date etiquette, and anniversary card messages — and if you would rather skip the design tools, the <a href="/shop">OfficiantHQ shop</a> offers personalized wedding invitations, save-the-date, RSVP, and thank-you cards, designed for you with a watermarked proof within 24–48 hours and a clean, print-ready PDF after approval. Exclusive one-of-one designs are retired forever after a single sale.</p>
+
+  <h2>Start Free, Then Go Deeper</h2>
+  <p>New here? Download the free sample ceremony script and read a complete, ready-to-use ceremony before you spend anything. When you want the full toolkit — six complete scripts, a 12-week officiant checklist, state-by-state legal quick guide, vows pack, and wording library — everything is in the <a href="/shop">shop</a>, in Word and PDF, with a 14-day money-back guarantee. You were asked because the couple trusts you. With the legal steps checked, a script you have practiced aloud, and a rehearsal behind you, you will give them a ceremony worth remembering.</p>
+
+  <h2>Questions First-Time Officiants Ask</h2>
+  {faqs.map((f) => (
+    <div class="faq-item"><h3>{f.q}</h3><p>{f.a}</p></div>
+  ))}
+</section>
+<script type="application/ld+json" set:html={JSON.stringify({
+  "@context": "https://schema.org", "@type": "FAQPage",
+  mainEntity: faqs.map(f => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } }))
+})} />
+<style>
+  .seo-home { max-width: 760px; margin: 3rem auto; line-height: 1.75; }
+  .seo-home h2 { margin-top: 2.2rem; }
+  .seo-home a { text-decoration: underline; text-underline-offset: 3px; }
+</style>
