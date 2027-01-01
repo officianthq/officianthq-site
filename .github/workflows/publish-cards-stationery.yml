@@ -16,7 +16,7 @@ jobs:
         run: |
           changed=0
           for f in src/content/blog/*.md; do
-            if ! grep -q '^category: "cards-stationery"' "$f"; then
+            if ! grep -q '^category: cards-stationery' "$f"; then
               continue
             fi
             if ! grep -q '^pubDate: 2027-01-02' "$f"; then
