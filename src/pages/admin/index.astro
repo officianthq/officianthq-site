@@ -2,6 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import { GUMROAD_SCRIPTS, GUMROAD_CHECKLIST, GUMROAD_BUNDLE } from "../../config";
 import { getCollection } from "astro:content";
+import { PRODUCTS } from "../../data/products"; import { CATEGORIES } from "../../config";
 
 // Computed once at build time — the whole point of this tab is a snapshot of the
 // site's actual structure, so there's no need to hit any API at runtime.
@@ -16,18 +17,18 @@ for (const p of [...scheduledPosts].sort((a, b) => a.data.pubDate.valueOf() - b.
   scheduledByDate.get(day)!.push(p);
 }
 
-const siloCounts: Record<string, number> = {};
+const siloCounts: Record<string, number> = Object.fromEntries(Object.keys(CATEGORIES).map((slug) => [slug, 0]));
 for (const p of posts) siloCounts[p.data.category] = (siloCounts[p.data.category] || 0) + 1;
 
 const SILO_LABELS: Record<string, string> = {
   "legal-ordination": "Legal & Ordination",
   "scripts-wording": "Scripts & Wording",
   "ceremony-planning": "Ceremony Planning",
-  "nerves-delivery": "Nerves & Delivery",
+  "nerves-delivery": "Nerves & Delivery", "vows-readings": "Vows & Readings", "cards-stationery": "Cards & Stationery",
 };
 
 let totalInternalLinks = 0;
-let totalWords = 0;
+let totalWords = 0; let publishedWords = 0;
 const linkTargets = new Map<string, number>();
 const LINK_RE = /\]\(\/[a-z0-9\-\/]*\)/g;
 for (const p of posts) {
@@ -38,7 +39,7 @@ for (const p of posts) {
     const target = m.slice(2, -1);
     linkTargets.set(target, (linkTargets.get(target) || 0) + 1);
   }
-  totalWords += body.split(/\s+/).filter(Boolean).length;
+  const wordCount = body.split(/\s+/).filter(Boolean).length; totalWords += wordCount; if (p.data.pubDate <= now) publishedWords += wordCount;
 }
 const avgWords = posts.length ? Math.round(totalWords / posts.length) : 0;
 const avgLinksPerArticle = posts.length ? (totalInternalLinks / posts.length).toFixed(1) : "0";
@@ -66,11 +67,11 @@ const orphanCount = posts.filter((p) => {
   return !linkTargets.has(target1) && !linkTargets.has(target2);
 }).length;
 
-const stateGuideCount = posts.filter((p) => p.id.startsWith("can-a-friend-officiate-a-wedding-in-")).length;
+const stateGuideCount = posts.filter((p) => p.id.startsWith("can-a-friend-officiate-a-wedding-in-")).length; const bundleCount = PRODUCTS.filter((p) => p.category === "bundle").length; const productCount = PRODUCTS.filter((p) => p.category === "product").length; const cardCount = PRODUCTS.filter((p) => p.category === "card").length;
 
-const STATIC_PAGE_COUNT = 8; // home, about, contact, privacy, terms, 3 product pages
+const staticPageCount = Object.keys(import.meta.glob("../**/*.astro")).filter((path) => !path.includes("[") && !path.includes("/admin/") && !path.endsWith("/404.astro")).length; // static routes under src/pages (incl. blog index); dynamic routes counted below
 const CATEGORY_INDEX_COUNT = Object.keys(siloCounts).length; // /[category] pages
-const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; // +1 for /blog index
+const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // staticPageCount includes /blog index
 ---
 <Base title="Admin — Officiant HQ" description="Admin dashboard." noindex={true}>
   <div class="narrow" style="margin:0 auto; max-width:66rem;">
@@ -169,7 +170,7 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
                   <option value="scripts-wording">Scripts & Wording</option>
                   <option value="legal-ordination">Legal & Ordination</option>
                   <option value="ceremony-planning">Ceremony Planning</option>
-                  <option value="nerves-delivery">Nerves & Delivery</option>
+                  <option value="nerves-delivery">Nerves & Delivery</option><option value="vows-readings">Vows & Readings</option><option value="cards-stationery">Cards & Stationery</option>
                 </select>
               </label>
               <label class="sans">Product CTA
@@ -256,12 +257,12 @@ const totalPages = STATIC_PAGE_COUNT + CATEGORY_INDEX_COUNT + posts.length + 1; 
             <div class="sstat-label sans">Avg words / article</div>
           </div>
           <div class="sstat-tile">
-            <div class="sstat-value">{totalWords.toLocaleString()}</div>
+            <div class="sstat-value">{publishedWords.toLocaleString()}</div>
             <div class="sstat-label sans">Total words published</div>
           </div>
           <div class="sstat-tile">
-            <div class="sstat-value">3</div>
-            <div class="sstat-label sans">Digital products</div>
+            <div class="sstat-value">{PRODUCTS.length}</div>
+            <div class="sstat-label sans">Digital products</div><div class="sstat-label sans">{bundleCount} bundles · {productCount} products · {cardCount} cards</div>
           </div>
           <div class="sstat-tile" class:list={{ "sstat-warn": orphanCount > 0 }}>
             <div class="sstat-value">{orphanCount}</div>
