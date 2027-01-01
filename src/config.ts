@@ -13,6 +13,6 @@ export const CATEGORIES = {
   "scripts-wording": "Scripts & Wording",
   "legal-ordination": "Legal & Ordination",
   "ceremony-planning": "Ceremony Planning",
-  "nerves-delivery": "Nerves & Delivery",
+  "nerves-delivery": "Nerves & Delivery", "vows-readings": "Vows & Readings", "cards-stationery": "Cards & Stationery",
 } as const;
-export type CategorySlug = keyof typeof CATEGORIES;
+export type CategorySlug = keyof typeof CATEGORIES; export const NAV_CATEGORIES = Object.fromEntries(Object.entries(CATEGORIES).filter(([slug]) => slug !== "nerves-delivery")) as Partial<typeof CATEGORIES>; // header nav; nerves-delivery lives in footer to avoid crowding
