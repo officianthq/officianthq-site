@@ -14,13 +14,13 @@ const descriptions: Record<string, string> = {
   "scripts-wording": "Ceremony scripts, sample wording, openings, vows, and pronouncements for wedding officiants.",
   "legal-ordination": "State-by-state legal requirements, online ordination, and marriage license rules for officiants.",
   "ceremony-planning": "Timelines, rehearsal guides, and planning help for wedding officiants.",
-  "nerves-delivery": "Public speaking, nerves, pacing, and delivery tips for first-time wedding officiants.",
+  "nerves-delivery": "Public speaking, nerves, pacing, and delivery tips for first-time wedding officiants.", "vows-readings": "Wedding vows, ceremony readings, and wording help for couples and officiants.", "cards-stationery": "Thank-you cards, invitations, and wedding stationery wording and etiquette.",
 };
 ---
 <Base title={`${name} — Officiant HQ`} description={descriptions[category!]}>
   <div class="breadcrumbs"><a href="/">Home</a> › <a href="/blog">Guides</a> › {name}</div>
   <h1>{name}</h1>
   <div class="grid cols3">
-    {posts.map((post) => <PostCard post={post} />)}
+    {posts.length ? posts.map((post) => <PostCard post={post} />) : <p>Guides for this topic are coming soon. Browse <a href="/blog">all guides</a> in the meantime.</p>}
   </div>
 </Base>
