@@ -1,0 +1,25 @@
+---
+import Base from "../../layouts/Base.astro";
+import PostCard from "../../components/PostCard.astro";
+import Pagination from "../../components/Pagination.astro";
+import { CATEGORIES, CATEGORY_DESCRIPTIONS } from "../../config";
+import { getPublishedPosts } from "../../utils";
+export async function getStaticPaths({ paginate }: any) {
+  const all = await getPublishedPosts();
+  return Object.keys(CATEGORIES).flatMap((category) => {
+    const posts = all.filter((p: any) => p.data.category === category);
+    return paginate(posts, { params: { category }, pageSize: 21, props: { category } });
+  });
+}
+const { page, category } = Astro.props;
+const name = CATEGORIES[category as keyof typeof CATEGORIES];
+const posts = page.data;
+const suffix = page.currentPage > 1 ? ` — Page ${page.currentPage}` : "";
+const desc = CATEGORY_DESCRIPTIONS[category as keyof typeof CATEGORY_DESCRIPTIONS];
+---
+<Base title={`${name} — Officiant HQ${suffix}`} description={`${desc}${page.currentPage > 1 ? ` (Page ${page.currentPage})` : ""}`}>
+  <nav class="crumbs sans"><a href="/">Home</a> › <a href="/blog">Guides</a> › {name}</nav>
+  <h1>{name}</h1>
+  {posts.length === 0 ? <p class="sans">Guides in this category are coming soon — check back shortly, or browse <a href="/blog">all guides</a>.</p> : <div class="grid cols3">{posts.map((post: any) => <PostCard post={post} />)}</div>}
+  <Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath={`/${category}`} />
+</Base>
