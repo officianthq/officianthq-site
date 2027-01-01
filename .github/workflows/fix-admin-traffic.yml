@@ -27,10 +27,10 @@ jobs:
           s = s.replace('<div class="stat-label sans">Total pageviews</div>', '<div class="stat-label sans" id="stat-total-label">Total pageviews (all time)</div>')
           s = s.replace('<div class="stat-label sans">Last 7 days</div>', '<div class="stat-label sans" id="stat-7d-label">Last 7 days</div>')
           s = s.replace('<div class="stat-label sans">Today</div>', '<div class="stat-label sans" id="stat-today-label">Today</div>')
-          s = re.sub(r'<div class="chart-title serif">Pageviews</div>', '<div class="chart-title serif" id="chart-title">Pageviews today (hourly)</div><p class="sans" id="traffic-status" style="color:#6b6b5e;font-size:.85rem;margin:.25rem 0 0;">Loading traffic…</p>', s, count=1)
+          s = re.sub(r'<div class="chart-title serif">Pageviews</div>', '<div class="chart-title serif" id="chart-title">Pageviews today (hourly)</div><p class="sans" id="analytics-updated" style="color:#6b6b5e;font-size:.85rem;margin:.25rem 0 0;">Loading traffic…</p>', s, count=1)
           new_js = r'''
             // --- Analytics ---
-            let trafficRows = null;
+            let currentRange = 'daily'; let trafficRows = null;
             let trafficTotal = null;
             let trafficToken = 0;
             const startOfLocalDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
@@ -40,13 +40,13 @@ jobs:
               const since = startOfLocalDay(new Date()); since.setDate(since.getDate() - 29);
               const rows = [];
               for (let from = 0; ; from += 1000) {
-                const { data, error } = await sb.from('pageviews').select('path,referrer,created_at').gte('created_at', since.toISOString()).order('created_at', { ascending: true }).range(from, from + 999);
+                const { data, error } = await supabase.from('pageviews').select('path,referrer,created_at').gte('created_at', since.toISOString()).order('created_at', { ascending: true }).range(from, from + 999);
                 if (error) throw error;
                 rows.push(...(data || []));
                 if (!data || data.length < 1000) break;
               }
               trafficRows = rows;
-              const { count, error: countError } = await sb.from('pageviews').select('*', { count: 'exact', head: true });
+              const { count, error: countError } = await supabase.from('pageviews').select('*', { count: 'exact', head: true });
               trafficTotal = countError ? rows.length : (count ?? rows.length);
             }
             function renderTrafficChart(buckets) {
@@ -56,9 +56,9 @@ jobs:
               chart.innerHTML = buckets.map((b) => `<div class="chart-col" title="${b.title}: ${b.count} pageviews"><div class="chart-bar-wrap"><div class="chart-bar" style="height:${Math.max(2, Math.round((b.count / max) * 100))}%"></div></div><div class="chart-label sans">${b.label}</div></div>`).join('');
             }
             async function loadAnalytics(range = 'daily') {
-              const token = ++trafficToken;
+              currentRange = range; const token = ++trafficToken;
               document.querySelectorAll('.chip[data-range]').forEach((c) => c.classList.toggle('active', c.dataset.range === range));
-              const status = document.getElementById('traffic-status');
+              const status = document.getElementById('analytics-updated');
               if (status) status.textContent = 'Loading traffic…';
               try {
                 await fetchTraffic();
@@ -69,7 +69,7 @@ jobs:
                 const selected = range === 'daily' ? inDays(1) : range === '7d' ? inDays(7) : inDays(30);
                 document.getElementById('stat-total').textContent = trafficTotal.toLocaleString();
                 document.getElementById('stat-7d').textContent = inDays(7).length.toLocaleString();
-                document.getElementById('stat-today').textContent = inDays(1).length.toLocaleString();
+                document.getElementById('stat-today').textContent = inDays(1).length.toLocaleString(); const prev7 = trafficRows.filter((r) => { const t = new Date(r.created_at).getTime(); return t >= todayStart.getTime() - 13 * dayMs && t < todayStart.getTime() - 6 * dayMs; }).length; const last7 = inDays(7).length; const deltaEl = document.getElementById('stat-7d-delta'); if (deltaEl) { if (prev7 > 0) { const pct = Math.round(((last7 - prev7) / prev7) * 100); deltaEl.textContent = `${pct >= 0 ? '+' : ''}${pct}%`; deltaEl.className = `delta ${pct >= 0 ? 'up' : 'down'}`; } else deltaEl.textContent = ''; }
                 const title = document.getElementById('chart-title');
                 let buckets = [];
                 if (range === 'daily') {
@@ -88,9 +88,9 @@ jobs:
                 const tally = (keyFn) => { const m = new Map(); selected.forEach((r) => { const k = keyFn(r); m.set(k, (m.get(k) || 0) + 1); }); return [...m.entries()].sort((a, b) => b[1] - a[1]); };
                 const pages = tally((r) => r.path || '/');
                 const refs = tally((r) => { if (!r.referrer) return 'Direct'; try { return new URL(r.referrer).hostname.replace(/^www\./, ''); } catch { return r.referrer; } });
-                topState.pages = { items: pages, page: 1 };
-                topState.referrers = { items: refs, page: 1 };
-                renderTopList('pages'); renderTopList('referrers');
+                sortedPages = pages; pagesPage = 0;
+                sortedReferrers = refs; referrersPage = 0;
+                renderTopList('top-pages', sortedPages, 0); renderTopList('top-referrers', sortedReferrers, 0);
                 if (!pages.length) document.getElementById('top-pages').innerHTML = '<p class="sans" style="color:#6b6b5e;">No pageviews in this range yet.</p>';
                 if (!refs.length) document.getElementById('top-referrers').innerHTML = '<p class="sans" style="color:#6b6b5e;">No referrers in this range yet.</p>';
                 if (status) status.textContent = `${selected.length.toLocaleString()} pageviews in selected range · ${trafficRows.length.toLocaleString()} in last 30 days · updated ${now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
@@ -118,7 +118,7 @@ jobs:
           npm run build
           grep -q 'data-range="7d"' dist/client/admin/index.html
           grep -q 'data-range="30d"' dist/client/admin/index.html
-          grep -q 'traffic-status' dist/client/admin/index.html
+          grep -q 'analytics-updated' dist/client/admin/index.html
           echo "Admin traffic build verified." >> "$GITHUB_STEP_SUMMARY"
       - name: Commit and push
         run: |
