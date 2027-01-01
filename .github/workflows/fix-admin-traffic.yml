@@ -23,6 +23,7 @@ jobs:
           p = Path('src/pages/admin/index.astro')
           s = p.read_text()
           s = re.sub(r'<div class="chips sans">.*?</div>', '<div class="chips sans" role="group" aria-label="Traffic date range"><button class="chip active" data-range="daily">Daily (today)</button><button class="chip" data-range="7d">7d</button><button class="chip" data-range="30d">30d</button></div>', s, count=1, flags=re.S)
+          
           s = s.replace('<div class="stat-label sans">Total pageviews</div>', '<div class="stat-label sans" id="stat-total-label">Total pageviews (all time)</div>')
           s = s.replace('<div class="stat-label sans">Last 7 days</div>', '<div class="stat-label sans" id="stat-7d-label">Last 7 days</div>')
           s = s.replace('<div class="stat-label sans">Today</div>', '<div class="stat-label sans" id="stat-today-label">Today</div>')
@@ -108,7 +109,7 @@ jobs:
           end = s.index('  const TOP_LIST', start)
           s = s[:start] + new_js.strip() + '\n' + s[end:]
           s = s.replace('</style>', '.chart-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:1;min-width:0;height:100%}.chart-bar-wrap{display:flex;align-items:flex-end;flex:1;width:100%;justify-content:center}.chart-label{font-size:.65rem;color:#6b6b5e;margin-top:.35rem;white-space:nowrap}.chart-empty{display:flex;align-items:center;justify-content:center;width:100%;color:#6b6b5e}\n</style>', 1)
-          p.write_text(s)
+          s = s.replace('>Daily (30d)<', '>Daily (today)<').replace('data-range="weekly">Weekly (12mo)', 'data-range="7d">7d').replace('data-range="monthly">Monthly (12mo)', 'data-range="30d">30d'); p.write_text(s)
           print('Admin traffic patched.')
           PY
       - name: Build and verify
