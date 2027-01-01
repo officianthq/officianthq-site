@@ -1,0 +1,127 @@
+name: Fix admin traffic analytics
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - name: Patch admin traffic tab
+        run: |
+          python3 <<'PY'
+          from pathlib import Path
+          import re
+          p = Path('src/pages/admin/index.astro')
+          s = p.read_text()
+          s = re.sub(r'<div class="chips sans">.*?</div>', '<div class="chips sans" role="group" aria-label="Traffic date range"><button class="chip active" data-range="daily">Daily (today)</button><button class="chip" data-range="7d">7d</button><button class="chip" data-range="30d">30d</button></div>', s, count=1, flags=re.S)
+          s = s.replace('<div class="stat-label sans">Total pageviews</div>', '<div class="stat-label sans" id="stat-total-label">Total pageviews (all time)</div>')
+          s = s.replace('<div class="stat-label sans">Last 7 days</div>', '<div class="stat-label sans" id="stat-7d-label">Last 7 days</div>')
+          s = s.replace('<div class="stat-label sans">Today</div>', '<div class="stat-label sans" id="stat-today-label">Today</div>')
+          s = re.sub(r'<div class="chart-title serif">Pageviews</div>', '<div class="chart-title serif" id="chart-title">Pageviews today (hourly)</div><p class="sans" id="traffic-status" style="color:#6b6b5e;font-size:.85rem;margin:.25rem 0 0;">Loading traffic…</p>', s, count=1)
+          new_js = r'''
+            // --- Analytics ---
+            let trafficRows = null;
+            let trafficTotal = null;
+            let trafficToken = 0;
+            const startOfLocalDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+            const localDayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+            async function fetchTraffic() {
+              if (trafficRows) return;
+              const since = startOfLocalDay(new Date()); since.setDate(since.getDate() - 29);
+              const rows = [];
+              for (let from = 0; ; from += 1000) {
+                const { data, error } = await sb.from('pageviews').select('path,referrer,created_at').gte('created_at', since.toISOString()).order('created_at', { ascending: true }).range(from, from + 999);
+                if (error) throw error;
+                rows.push(...(data || []));
+                if (!data || data.length < 1000) break;
+              }
+              trafficRows = rows;
+              const { count, error: countError } = await sb.from('pageviews').select('*', { count: 'exact', head: true });
+              trafficTotal = countError ? rows.length : (count ?? rows.length);
+            }
+            function renderTrafficChart(buckets) {
+              const chart = document.getElementById('chart');
+              const max = Math.max(1, ...buckets.map((b) => b.count));
+              if (!buckets.some((b) => b.count > 0)) { chart.innerHTML = '<div class="chart-empty sans">No pageviews in this range yet.</div>'; return; }
+              chart.innerHTML = buckets.map((b) => `<div class="chart-col" title="${b.title}: ${b.count} pageviews"><div class="chart-bar-wrap"><div class="chart-bar" style="height:${Math.max(2, Math.round((b.count / max) * 100))}%"></div></div><div class="chart-label sans">${b.label}</div></div>`).join('');
+            }
+            async function loadAnalytics(range = 'daily') {
+              const token = ++trafficToken;
+              document.querySelectorAll('.chip[data-range]').forEach((c) => c.classList.toggle('active', c.dataset.range === range));
+              const status = document.getElementById('traffic-status');
+              if (status) status.textContent = 'Loading traffic…';
+              try {
+                await fetchTraffic();
+                if (token !== trafficToken) return;
+                const now = new Date(); const todayStart = startOfLocalDay(now);
+                const dayMs = 86400000;
+                const inDays = (days) => trafficRows.filter((r) => new Date(r.created_at) >= new Date(todayStart.getTime() - (days - 1) * dayMs));
+                const selected = range === 'daily' ? inDays(1) : range === '7d' ? inDays(7) : inDays(30);
+                document.getElementById('stat-total').textContent = trafficTotal.toLocaleString();
+                document.getElementById('stat-7d').textContent = inDays(7).length.toLocaleString();
+                document.getElementById('stat-today').textContent = inDays(1).length.toLocaleString();
+                const title = document.getElementById('chart-title');
+                let buckets = [];
+                if (range === 'daily') {
+                  if (title) title.textContent = 'Pageviews today (hourly)';
+                  buckets = Array.from({ length: 24 }, (_, h) => ({ label: h % 3 === 0 ? `${h}:00` : '', title: `${String(h).padStart(2, '0')}:00`, count: 0 }));
+                  selected.forEach((r) => { buckets[new Date(r.created_at).getHours()].count++; });
+                } else {
+                  const days = range === '7d' ? 7 : 30;
+                  if (title) title.textContent = `Pageviews — last ${days} days`;
+                  const byDay = new Map();
+                  for (let i = days - 1; i >= 0; i--) { const d = new Date(todayStart.getTime() - i * dayMs); byDay.set(localDayKey(d), { label: days === 7 || i % 5 === 0 || i === 0 ? `${d.getMonth() + 1}/${d.getDate()}` : '', title: localDayKey(d), count: 0 }); }
+                  selected.forEach((r) => { const b = byDay.get(localDayKey(new Date(r.created_at))); if (b) b.count++; });
+                  buckets = [...byDay.values()];
+                }
+                renderTrafficChart(buckets);
+                const tally = (keyFn) => { const m = new Map(); selected.forEach((r) => { const k = keyFn(r); m.set(k, (m.get(k) || 0) + 1); }); return [...m.entries()].sort((a, b) => b[1] - a[1]); };
+                const pages = tally((r) => r.path || '/');
+                const refs = tally((r) => { if (!r.referrer) return 'Direct'; try { return new URL(r.referrer).hostname.replace(/^www\./, ''); } catch { return r.referrer; } });
+                topState.pages = { items: pages, page: 1 };
+                topState.referrers = { items: refs, page: 1 };
+                renderTopList('pages'); renderTopList('referrers');
+                if (!pages.length) document.getElementById('top-pages').innerHTML = '<p class="sans" style="color:#6b6b5e;">No pageviews in this range yet.</p>';
+                if (!refs.length) document.getElementById('top-referrers').innerHTML = '<p class="sans" style="color:#6b6b5e;">No referrers in this range yet.</p>';
+                if (status) status.textContent = `${selected.length.toLocaleString()} pageviews in selected range · ${trafficRows.length.toLocaleString()} in last 30 days · updated ${now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+              } catch (e) {
+                if (token !== trafficToken) return;
+                console.error(e);
+                if (status) status.textContent = 'Could not load traffic data. Please refresh or check the Supabase pageviews table.';
+                document.getElementById('chart').innerHTML = '<div class="chart-empty sans">Traffic data unavailable.</div>';
+                document.getElementById('top-pages').innerHTML = '<p class="sans">No data available.</p>';
+                document.getElementById('top-referrers').innerHTML = '<p class="sans">No data available.</p>';
+              }
+            }
+            document.querySelectorAll('.chip[data-range]').forEach((chip) => chip.addEventListener('click', () => loadAnalytics(chip.dataset.range)));
+          '''
+          start = s.index('  // --- Analytics ---')
+          end = s.index('  const TOP_LIST', start)
+          s = s[:start] + new_js.strip() + '\n' + s[end:]
+          s = s.replace('</style>', '.chart-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:1;min-width:0;height:100%}.chart-bar-wrap{display:flex;align-items:flex-end;flex:1;width:100%;justify-content:center}.chart-label{font-size:.65rem;color:#6b6b5e;margin-top:.35rem;white-space:nowrap}.chart-empty{display:flex;align-items:center;justify-content:center;width:100%;color:#6b6b5e}\n</style>', 1)
+          p.write_text(s)
+          print('Admin traffic patched.')
+          PY
+      - name: Build and verify
+        run: |
+          npm ci
+          npm run build
+          grep -q 'data-range="7d"' dist/client/admin/index.html
+          grep -q 'data-range="30d"' dist/client/admin/index.html
+          grep -q 'traffic-status' dist/client/admin/index.html
+          echo "Admin traffic build verified." >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/pages/admin/index.astro
+          if git diff --cached --quiet; then echo "No changes."; else git commit -m "Fix admin Traffic: daily/7d/30d, full Supabase pagination, totals and empty states"; git push; fi
