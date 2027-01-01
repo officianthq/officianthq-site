@@ -1,7 +1,7 @@
 ---
 title: "Casual Wedding Invitation Wording: 12 Relaxed Examples"
 description: "Twelve relaxed casual wedding invitation wording examples for backyard, barn, beach and brunch weddings, with etiquette tips that keep guests informed."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

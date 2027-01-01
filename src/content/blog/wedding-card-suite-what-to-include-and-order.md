@@ -1,7 +1,7 @@
 ---
 title: "Wedding Card Suite: What to Include and When to Order"
 description: "What to include in a wedding card suite, from save the dates to thank you cards, plus quantities, ordering timeline, proofing, and postage tips."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

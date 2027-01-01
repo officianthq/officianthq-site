@@ -1,7 +1,7 @@
 ---
 title: "Anniversary Card Messages for Parents and Couples: 18 Ideas"
 description: "Anniversary card messages for parents and couples: 18 warm ideas for Mom and Dad, in-laws, friends, and milestone years, ready to copy and sign."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

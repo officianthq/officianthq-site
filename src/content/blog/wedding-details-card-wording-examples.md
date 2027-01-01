@@ -1,7 +1,7 @@
 ---
 title: "Wedding Details Card Wording: 10 Examples for Guests"
 description: "Ten wedding details card wording examples covering reception, travel, dress code, adults-only notes, websites, and weekend events for your guests."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Invitation Wording When Parents Are Hosting"
 description: "Wedding invitation wording when parents are hosting, covering both families, divorced or widowed parents, stepparents, titles and gracious modern alternatives."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

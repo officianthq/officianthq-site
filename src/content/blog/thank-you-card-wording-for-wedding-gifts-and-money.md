@@ -1,7 +1,7 @@
 ---
 title: "Thank You Card Wording for Wedding Gifts and Money"
 description: "Thank you card wording for wedding gifts and money: gracious examples for cash, checks, gift cards, and honeymoon funds, without naming amounts."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

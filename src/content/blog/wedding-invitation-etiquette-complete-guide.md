@@ -1,7 +1,7 @@
 ---
 title: "Wedding Invitation Etiquette: The Complete Guest-Friendly Guide"
 description: "Wedding invitation etiquette made simple: who hosts, when to mail, how to address envelopes, handle plus-ones, dress codes, and RSVP deadlines."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

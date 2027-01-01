@@ -1,7 +1,7 @@
 ---
 title: "Anniversary Card Messages for Husband and Wife: 20 Ideas"
 description: "Anniversary card messages for husband and wife: 20 romantic, funny, and heartfelt ideas for your spouse, plus tips for personalizing every line."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

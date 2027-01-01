@@ -1,7 +1,7 @@
 ---
 title: "Adults-Only Wedding Invitation Wording: 10 Polite Examples"
 description: "Ten polite adults-only wedding invitation wording examples, plus where to place them, envelope rules, exceptions, and how to answer guest questions."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

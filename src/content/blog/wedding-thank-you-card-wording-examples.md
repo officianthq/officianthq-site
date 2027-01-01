@@ -1,7 +1,7 @@
 ---
 title: "Wedding Thank You Card Wording: 15 Examples to Copy"
 description: "Wedding thank you card wording you can copy today: 15 warm examples for gifts, money, attendance, and help, plus timing and signing etiquette."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

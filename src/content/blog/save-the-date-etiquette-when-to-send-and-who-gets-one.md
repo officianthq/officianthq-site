@@ -1,7 +1,7 @@
 ---
 title: "Save the Date Etiquette: When to Send and Who Gets One"
 description: "When to send save the dates, who should receive one, what to include, and how to handle plus-ones, travel, and changing guest lists with grace."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

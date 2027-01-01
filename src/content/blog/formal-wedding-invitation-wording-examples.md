@@ -1,7 +1,7 @@
 ---
 title: "Formal Wedding Invitation Wording: 10 Elegant Examples"
 description: "Ten elegant formal wedding invitation wording examples for church, ballroom and black-tie celebrations, with hosting lines, etiquette and proofing advice."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "RSVP Card Wording: 12 Examples Plus Reply Etiquette"
 description: "Twelve RSVP card wording examples for formal, casual, meal-choice and online replies, plus deadline etiquette and gentle ways to chase late responses."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

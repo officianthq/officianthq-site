@@ -1,7 +1,7 @@
 ---
 title: "Wedding Invitation Wording: 12 Examples for Every Style"
 description: "Twelve original wedding invitation wording examples for formal, casual, modern and family-hosted celebrations, plus etiquette, timing and proofing tips."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle

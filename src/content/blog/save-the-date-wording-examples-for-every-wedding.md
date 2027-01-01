@@ -1,7 +1,7 @@
 ---
 title: "Save the Date Wording: 12 Examples for Every Wedding"
 description: "Save the date wording made simple: 12 examples for formal, casual, destination, and hometown weddings, plus what to include and when to send."
-pubDate: 2027-01-02
+pubDate: 2027-01-01
 updatedDate: 2027-01-02
 category: cards-stationery
 product: bundle
