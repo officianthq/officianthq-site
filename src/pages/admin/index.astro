@@ -112,9 +112,9 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
       <section id="tab-analytics" class="admin-panel">
         <div class="sans" style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem; flex-wrap:wrap; gap:.75rem;">
           <div style="display:flex; gap:.5rem; flex-wrap:wrap;">
-            <button class="chip active" data-range="daily">Daily (30d)</button>
-            <button class="chip" data-range="weekly">Weekly (12mo)</button>
-            <button class="chip" data-range="monthly">Monthly (12mo)</button>
+            <button class="chip active" data-range="daily">Daily (today)</button>
+            <button class="chip" data-range="7d">7d</button>
+            <button class="chip" data-range="30d">30d</button>
           </div>
           <span id="analytics-updated" class="muted" style="font-size:.8rem;"></span>
         </div>
@@ -518,6 +518,7 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
     width: 100%; margin-top: .3rem; padding: .6rem; border: 1px solid var(--border); border-radius: 8px;
     font-family: inherit; font-size: .9rem; box-sizing: border-box;
   }
+.chart-col{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;flex:1;min-width:0;height:100%}.chart-bar-wrap{display:flex;align-items:flex-end;flex:1;width:100%;justify-content:center}.chart-label{font-size:.65rem;color:#6b6b5e;margin-top:.35rem;white-space:nowrap}.chart-empty{display:flex;align-items:center;justify-content:center;width:100%;color:#6b6b5e}
 </style>
 
 <script>
@@ -758,113 +759,81 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
     }, 300);
   });
 
-  // --- Analytics ---
-  let currentRange = "daily";
-  document.querySelectorAll(".chip").forEach((chip) => {
-    chip.addEventListener("click", () => {
-      document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
-      chip.classList.add("active");
-      currentRange = (chip as HTMLElement).dataset.range || "daily";
-      loadAnalytics(currentRange);
-    });
-  });
-
-  function bucketKey(date: Date, range: string) {
-    if (range === "daily") return date.toISOString().slice(0, 10);
-    if (range === "weekly") {
-      const d = new Date(date);
-      const day = (d.getUTCDay() + 6) % 7;
-      d.setUTCDate(d.getUTCDate() - day);
-      return d.toISOString().slice(0, 10);
+// --- Analytics ---
+  let currentRange = 'daily'; let trafficRows = null;
+  let trafficTotal = null;
+  let trafficToken = 0;
+  const startOfLocalDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  const localDayKey = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  async function fetchTraffic() {
+    if (trafficRows) return;
+    const since = startOfLocalDay(new Date()); since.setDate(since.getDate() - 29);
+    const rows = [];
+    for (let from = 0; ; from += 1000) {
+      const { data, error } = await supabase.from('pageviews').select('path,referrer,created_at').gte('created_at', since.toISOString()).order('created_at', { ascending: true }).range(from, from + 999);
+      if (error) throw error;
+      rows.push(...(data || []));
+      if (!data || data.length < 1000) break;
     }
-    return date.toISOString().slice(0, 7);
+    trafficRows = rows;
+    const { count, error: countError } = await supabase.from('pageviews').select('*', { count: 'exact', head: true });
+    trafficTotal = countError ? rows.length : (count ?? rows.length);
   }
-
-  async function loadAnalytics(range: string) {
-    if (!supabase) return;
-    const chartEl = document.getElementById("chart")!;
-    const emptyEl = document.getElementById("analytics-empty")!;
-    const since = new Date();
-    since.setDate(since.getDate() - (range === "daily" ? 30 : 365));
-
-    const { data, error } = await supabase
-      .from("pageviews")
-      .select("path, referrer, created_at")
-      .gte("created_at", since.toISOString())
-      .limit(20000);
-
-    document.getElementById("analytics-updated")!.textContent = `Updated ${new Date().toLocaleTimeString()}`;
-
-    if (error || !data || !data.length) {
-      chartEl.innerHTML = "";
-      emptyEl.style.display = "block";
-      emptyEl.textContent = error
-        ? "Traffic data isn't set up yet — the pageviews table needs to be created (see PIPELINE.md)."
-        : "No traffic data yet — this fills in as visitors arrive.";
-      document.getElementById("stat-total")!.textContent = error ? "–" : "0";
-      document.getElementById("stat-7d")!.textContent = error ? "–" : "0";
-      document.getElementById("stat-today")!.textContent = error ? "–" : "0";
-      document.getElementById("stat-7d-delta")!.textContent = "";
-      document.getElementById("top-pages")!.innerHTML = "";
-      document.getElementById("top-referrers")!.innerHTML = "";
-      return;
-    }
-    emptyEl.style.display = "none";
-
-    const buckets: Record<string, number> = {};
-    for (const row of data) {
-      const key = bucketKey(new Date(row.created_at), range);
-      buckets[key] = (buckets[key] || 0) + 1;
-    }
-    const sortedKeys = Object.keys(buckets).sort();
-    const max = Math.max(...Object.values(buckets), 1);
-    chartEl.innerHTML = sortedKeys
-      .map((k) => {
-        const v = buckets[k];
-        const h = Math.max(2, Math.round((v / max) * 160));
-        return `<div class="chart-bar-wrap"><div class="chart-tooltip">${esc(k)}: ${v} view${v === 1 ? "" : "s"}</div><div class="chart-bar" style="height:${h}px"></div></div>`;
-      })
-      .join("");
-
-    const now = new Date();
-    const todayKey = now.toISOString().slice(0, 10);
-    const sevenDaysAgo = new Date(now);
-    sevenDaysAgo.setDate(sevenDaysAgo.getDate() - 7);
-    const fourteenDaysAgo = new Date(now);
-    fourteenDaysAgo.setDate(fourteenDaysAgo.getDate() - 14);
-
-    const last7 = data.filter((r: any) => new Date(r.created_at) >= sevenDaysAgo).length;
-    const prev7 = data.filter((r: any) => new Date(r.created_at) >= fourteenDaysAgo && new Date(r.created_at) < sevenDaysAgo).length;
-    const today = data.filter((r: any) => r.created_at.slice(0, 10) === todayKey).length;
-
-    document.getElementById("stat-total")!.textContent = String(data.length);
-    document.getElementById("stat-7d")!.textContent = String(last7);
-    document.getElementById("stat-today")!.textContent = String(today);
-
-    const deltaEl = document.getElementById("stat-7d-delta")!;
-    if (prev7 > 0) {
-      const pct = Math.round(((last7 - prev7) / prev7) * 100);
-      deltaEl.textContent = `${pct >= 0 ? "+" : ""}${pct}%`;
-      deltaEl.className = `delta ${pct >= 0 ? "up" : "down"}`;
-    } else {
-      deltaEl.textContent = "";
-    }
-
-    const pageCounts: Record<string, number> = {};
-    const refCounts: Record<string, number> = {};
-    for (const row of data) {
-      pageCounts[row.path] = (pageCounts[row.path] || 0) + 1;
-      const ref = row.referrer ? (() => { try { return new URL(row.referrer).hostname; } catch { return "Direct / none"; } })() : "Direct / none";
-      refCounts[ref] = (refCounts[ref] || 0) + 1;
-    }
-    sortedPages = Object.entries(pageCounts).sort((a, b) => b[1] - a[1]);
-    sortedReferrers = Object.entries(refCounts).sort((a, b) => b[1] - a[1]);
-    pagesPage = 0;
-    referrersPage = 0;
-    renderTopList("top-pages", sortedPages, pagesPage);
-    renderTopList("top-referrers", sortedReferrers, referrersPage);
+  function renderTrafficChart(buckets) {
+    const chart = document.getElementById('chart');
+    const max = Math.max(1, ...buckets.map((b) => b.count));
+    if (!buckets.some((b) => b.count > 0)) { chart.innerHTML = '<div class="chart-empty sans">No pageviews in this range yet.</div>'; return; }
+    chart.innerHTML = buckets.map((b) => `<div class="chart-col" title="${b.title}: ${b.count} pageviews"><div class="chart-bar-wrap"><div class="chart-bar" style="height:${Math.max(2, Math.round((b.count / max) * 100))}%"></div></div><div class="chart-label sans">${b.label}</div></div>`).join('');
   }
-
+  async function loadAnalytics(range = 'daily') {
+    currentRange = range; const token = ++trafficToken;
+    document.querySelectorAll('.chip[data-range]').forEach((c) => c.classList.toggle('active', c.dataset.range === range));
+    const status = document.getElementById('analytics-updated');
+    if (status) status.textContent = 'Loading traffic…';
+    try {
+      await fetchTraffic();
+      if (token !== trafficToken) return;
+      const now = new Date(); const todayStart = startOfLocalDay(now);
+      const dayMs = 86400000;
+      const inDays = (days) => trafficRows.filter((r) => new Date(r.created_at) >= new Date(todayStart.getTime() - (days - 1) * dayMs));
+      const selected = range === 'daily' ? inDays(1) : range === '7d' ? inDays(7) : inDays(30);
+      document.getElementById('stat-total').textContent = trafficTotal.toLocaleString();
+      document.getElementById('stat-7d').textContent = inDays(7).length.toLocaleString();
+      document.getElementById('stat-today').textContent = inDays(1).length.toLocaleString(); const prev7 = trafficRows.filter((r) => { const t = new Date(r.created_at).getTime(); return t >= todayStart.getTime() - 13 * dayMs && t < todayStart.getTime() - 6 * dayMs; }).length; const last7 = inDays(7).length; const deltaEl = document.getElementById('stat-7d-delta'); if (deltaEl) { if (prev7 > 0) { const pct = Math.round(((last7 - prev7) / prev7) * 100); deltaEl.textContent = `${pct >= 0 ? '+' : ''}${pct}%`; deltaEl.className = `delta ${pct >= 0 ? 'up' : 'down'}`; } else deltaEl.textContent = ''; }
+      const title = document.getElementById('chart-title');
+      let buckets = [];
+      if (range === 'daily') {
+        if (title) title.textContent = 'Pageviews today (hourly)';
+        buckets = Array.from({ length: 24 }, (_, h) => ({ label: h % 3 === 0 ? `${h}:00` : '', title: `${String(h).padStart(2, '0')}:00`, count: 0 }));
+        selected.forEach((r) => { buckets[new Date(r.created_at).getHours()].count++; });
+      } else {
+        const days = range === '7d' ? 7 : 30;
+        if (title) title.textContent = `Pageviews — last ${days} days`;
+        const byDay = new Map();
+        for (let i = days - 1; i >= 0; i--) { const d = new Date(todayStart.getTime() - i * dayMs); byDay.set(localDayKey(d), { label: days === 7 || i % 5 === 0 || i === 0 ? `${d.getMonth() + 1}/${d.getDate()}` : '', title: localDayKey(d), count: 0 }); }
+        selected.forEach((r) => { const b = byDay.get(localDayKey(new Date(r.created_at))); if (b) b.count++; });
+        buckets = [...byDay.values()];
+      }
+      renderTrafficChart(buckets);
+      const tally = (keyFn) => { const m = new Map(); selected.forEach((r) => { const k = keyFn(r); m.set(k, (m.get(k) || 0) + 1); }); return [...m.entries()].sort((a, b) => b[1] - a[1]); };
+      const pages = tally((r) => r.path || '/');
+      const refs = tally((r) => { if (!r.referrer) return 'Direct'; try { return new URL(r.referrer).hostname.replace(/^www\./, ''); } catch { return r.referrer; } });
+      sortedPages = pages; pagesPage = 0;
+      sortedReferrers = refs; referrersPage = 0;
+      renderTopList('top-pages', sortedPages, 0); renderTopList('top-referrers', sortedReferrers, 0);
+      if (!pages.length) document.getElementById('top-pages').innerHTML = '<p class="sans" style="color:#6b6b5e;">No pageviews in this range yet.</p>';
+      if (!refs.length) document.getElementById('top-referrers').innerHTML = '<p class="sans" style="color:#6b6b5e;">No referrers in this range yet.</p>';
+      if (status) status.textContent = `${selected.length.toLocaleString()} pageviews in selected range · ${trafficRows.length.toLocaleString()} in last 30 days · updated ${now.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' })}`;
+    } catch (e) {
+      if (token !== trafficToken) return;
+      console.error(e);
+      if (status) status.textContent = 'Could not load traffic data. Please refresh or check the Supabase pageviews table.';
+      document.getElementById('chart').innerHTML = '<div class="chart-empty sans">Traffic data unavailable.</div>';
+      document.getElementById('top-pages').innerHTML = '<p class="sans">No data available.</p>';
+      document.getElementById('top-referrers').innerHTML = '<p class="sans">No data available.</p>';
+    }
+  }
+  document.querySelectorAll('.chip[data-range]').forEach((chip) => chip.addEventListener('click', () => loadAnalytics(chip.dataset.range)));
   const TOP_LIST_PAGE_SIZE = 10;
   let sortedPages: [string, number][] = [];
   let sortedReferrers: [string, number][] = [];
