@@ -1,5 +1,5 @@
 ---
-import { SITE_URL, SITE_NAME, CATEGORIES, GUMROAD_FREE_SAMPLE, GUMROAD_BUNDLE } from "../config";
+import { SITE_URL, SITE_NAME, NAV_CATEGORIES, GUMROAD_FREE_SAMPLE, GUMROAD_BUNDLE } from "../config";
 import Analytics from "../components/Analytics.astro";
 import GoogleAnalytics from "../components/GoogleAnalytics.astro";
 import { getImage } from "../lib/images";
@@ -175,7 +175,7 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
         </button>
         <nav class="main" id="main-nav">
           <a href="/shop">Shop</a>
-          {Object.entries(CATEGORIES).map(([slug, name]) => (
+          {Object.entries(NAV_CATEGORIES).map(([slug, name]) => (
             <a href={`/${slug}`}>{name}</a>
           ))}
           <a href="/products/ceremony-script-bundle" class="cta">Get the Scripts</a>
@@ -213,7 +213,7 @@ const pinterestVerification = await getSiteSetting("pinterest_verification_code"
           <a href="/blog">All Guides</a>
         </div>
         <div>
-          <a href="/about">About</a><br />
+          <a href="/nerves-delivery">Nerves & Delivery</a><br /><a href="/about">About</a><br />
           <a href="/contact">Contact</a><br />
           <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms</a>
         </div>
