@@ -14,7 +14,7 @@ const BLOG_DIR = path.join(__dirname, "..", "src/content/blog");
 const files = fs.readdirSync(BLOG_DIR).filter((f) => f.endsWith(".md"));
 const slugs = new Set(files.map((f) => f.replace(/\.md$/, "")));
 const rootPaths = new Set([
-  "blog", "legal-ordination", "scripts-wording", "ceremony-planning", "nerves-delivery",
+  "blog", "legal-ordination", "scripts-wording", "ceremony-planning", "nerves-delivery", "vows-readings", "cards-stationery",
   "about", "contact", "privacy", "terms",
 ]);
 
