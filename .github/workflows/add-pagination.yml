@@ -106,13 +106,13 @@ jobs:
         run: |
           npm ci
           npm run build
-          test -f dist/ceremony-scripts/index.html
-          test -f dist/ceremony-scripts/2/index.html
-          test -f dist/blog/index.html
-          test -f dist/blog/2/index.html
-          test -f dist/cards-stationery/index.html
-          grep -q 'class="pagination' dist/ceremony-scripts/index.html
-          grep -q 'href="/ceremony-scripts/2"' dist/ceremony-scripts/index.html
+          test -f dist/client/ceremony-scripts/index.html
+          test -f dist/client/ceremony-scripts/2/index.html
+          test -f dist/client/blog/index.html
+          test -f dist/client/blog/2/index.html
+          test -f dist/client/cards-stationery/index.html
+          grep -q 'class="pagination' dist/client/ceremony-scripts/index.html
+          grep -q 'href="/ceremony-scripts/2"' dist/client/ceremony-scripts/index.html
           echo "Pagination build verified." >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit and push
