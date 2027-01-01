@@ -103,6 +103,42 @@ export const PRODUCTS: ShopProduct[] = [
   // the card listings. Thumbnails are watermarked previews only; the clean
   // print-ready PDF is delivered via Gumroad after personalization.
   {
+    slug: "exclusive-midnight-celestial-wedding-invitation",
+    name: "Midnight Celestial Wedding Invitation",
+    price: 49,
+    priceLabel: "$49",
+    description:
+      "Exclusive one-of-one design, sold once only and then retired. Personalized proof in 24–48 hours.",
+    image: "/images/products/ex01-midnight-celestial-invitation-preview.jpg",
+    url: "https://authorityaid.gumroad.com/l/ibtwz",
+    category: "card",
+    badge: "Exclusive — 1 of 1",
+  },
+  {
+    slug: "exclusive-terracotta-boho-arch-wedding-invitation",
+    name: "Terracotta Boho Arch Wedding Invitation",
+    price: 49,
+    priceLabel: "$49",
+    description:
+      "Exclusive one-of-one design, sold once only and then retired. Personalized proof in 24–48 hours.",
+    image: "/images/products/ex02-terracotta-boho-arch-invitation-preview.jpg",
+    url: "https://authorityaid.gumroad.com/l/vlyxh",
+    category: "card",
+    badge: "Exclusive — 1 of 1",
+  },
+  {
+    slug: "exclusive-black-tie-monogram-anniversary-invitation",
+    name: "Black-Tie Monogram Anniversary Invitation",
+    price: 49,
+    priceLabel: "$49",
+    description:
+      "Exclusive one-of-one design, sold once only and then retired. Personalized proof in 24–48 hours.",
+    image: "/images/products/ex03-black-tie-monogram-anniversary-preview.jpg",
+    url: "https://authorityaid.gumroad.com/l/hmaicp",
+    category: "card",
+    badge: "Exclusive — 1 of 1",
+  },
+  {
     slug: "card-suite",
     name: "Wedding Card Suite — Invitation, Save the Date, RSVP & Thank You",
     price: 24,
