@@ -28,7 +28,7 @@ const SILO_LABELS: Record<string, string> = {
 };
 
 let totalInternalLinks = 0;
-let totalWords = 0; let publishedWords = 0;
+let totalWords = 0; let publishedWords = 0; let scheduledWords = 0;
 const linkTargets = new Map<string, number>();
 const LINK_RE = /\]\(\/[a-z0-9\-\/]*\)/g;
 for (const p of posts) {
@@ -39,7 +39,7 @@ for (const p of posts) {
     const target = m.slice(2, -1);
     linkTargets.set(target, (linkTargets.get(target) || 0) + 1);
   }
-  const wordCount = body.split(/\s+/).filter(Boolean).length; totalWords += wordCount; if (p.data.pubDate <= now) publishedWords += wordCount;
+  const wordCount = body.split(/\s+/).filter(Boolean).length; totalWords += wordCount; if (p.data.pubDate <= now) publishedWords += wordCount; else scheduledWords += wordCount;
 }
 const avgWords = posts.length ? Math.round(totalWords / posts.length) : 0;
 const avgLinksPerArticle = posts.length ? (totalInternalLinks / posts.length).toFixed(1) : "0";
@@ -67,7 +67,7 @@ const orphanCount = posts.filter((p) => {
   return !linkTargets.has(target1) && !linkTargets.has(target2);
 }).length;
 
-const stateGuideCount = posts.filter((p) => p.id.startsWith("can-a-friend-officiate-a-wedding-in-")).length; const bundleCount = PRODUCTS.filter((p) => p.category === "bundle").length; const productCount = PRODUCTS.filter((p) => p.category === "product").length; const cardCount = PRODUCTS.filter((p) => p.category === "card").length;
+const stateGuideCount = posts.filter((p) => p.id.startsWith("can-a-friend-officiate-a-wedding-in-")).length;
 
 const staticPageCount = Object.keys(import.meta.glob("../**/*.astro")).filter((path) => !path.includes("[") && !path.includes("/admin/") && !path.endsWith("/404.astro")).length; // static routes under src/pages (incl. blog index); dynamic routes counted below
 const CATEGORY_INDEX_COUNT = Object.keys(siloCounts).length; // /[category] pages
@@ -254,15 +254,15 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
           </div>
           <div class="sstat-tile">
             <div class="sstat-value">{avgWords.toLocaleString()}</div>
-            <div class="sstat-label sans">Avg words / article</div>
+            <div class="sstat-label sans">Avg words / article (all)</div>
           </div>
           <div class="sstat-tile">
             <div class="sstat-value">{publishedWords.toLocaleString()}</div>
-            <div class="sstat-label sans">Total words published</div>
+            <div class="sstat-label sans">Total words published</div><div class="sstat-label sans">+{scheduledWords.toLocaleString()} scheduled · {totalWords.toLocaleString()} total</div>
           </div>
           <div class="sstat-tile">
             <div class="sstat-value">{PRODUCTS.length}</div>
-            <div class="sstat-label sans">Digital products</div><div class="sstat-label sans">{bundleCount} bundles · {productCount} products · {cardCount} cards</div>
+            <div class="sstat-label sans">Digital products</div>
           </div>
           <div class="sstat-tile" class:list={{ "sstat-warn": orphanCount > 0 }}>
             <div class="sstat-value">{orphanCount}</div>
