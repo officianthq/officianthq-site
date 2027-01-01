@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import PostCard from "../../components/PostCard.astro";
 import Pagination from "../../components/Pagination.astro";
-import { CATEGORIES, CATEGORY_DESCRIPTIONS } from "../../config";
+import { CATEGORIES, type CategorySlug } from "../../config";
 import { getPublishedPosts } from "../../utils";
 export async function getStaticPaths({ paginate }: any) {
   const all = await getPublishedPosts();
@@ -12,14 +12,24 @@ export async function getStaticPaths({ paginate }: any) {
   });
 }
 const { page, category } = Astro.props;
-const name = CATEGORIES[category as keyof typeof CATEGORIES];
+const name = CATEGORIES[category as CategorySlug];
 const posts = page.data;
 const suffix = page.currentPage > 1 ? ` — Page ${page.currentPage}` : "";
-const desc = CATEGORY_DESCRIPTIONS[category as keyof typeof CATEGORY_DESCRIPTIONS];
+const descriptions: Record<string, string> = {
+  "scripts-wording": "Ceremony scripts, sample wording, openings, vows, and pronouncements for wedding officiants.",
+  "legal-ordination": "State-by-state legal requirements, online ordination, and marriage license rules for officiants.",
+  "ceremony-planning": "Timelines, rehearsal guides, and planning help for wedding officiants.",
+  "nerves-delivery": "Public speaking, nerves, pacing, and delivery tips for first-time wedding officiants.",
+  "vows-readings": "Wedding vows, ceremony readings, and wording help for couples and officiants.",
+  "cards-stationery": "Thank-you cards, invitations, and wedding stationery wording and etiquette.",
+};
+const desc = descriptions[category];
 ---
 <Base title={`${name} — Officiant HQ${suffix}`} description={`${desc}${page.currentPage > 1 ? ` (Page ${page.currentPage})` : ""}`}>
-  <nav class="crumbs sans"><a href="/">Home</a> › <a href="/blog">Guides</a> › {name}</nav>
+  <div class="breadcrumbs"><a href="/">Home</a> › <a href="/blog">Guides</a> › {name}</div>
   <h1>{name}</h1>
-  {posts.length === 0 ? <p class="sans">Guides in this category are coming soon — check back shortly, or browse <a href="/blog">all guides</a>.</p> : <div class="grid cols3">{posts.map((post: any) => <PostCard post={post} />)}</div>}
+  <div class="grid cols3">
+    {posts.length ? posts.map((post: any) => <PostCard post={post} />) : <p>Guides for this topic are coming soon. Browse <a href="/blog">all guides</a> in the meantime.</p>}
+  </div>
   <Pagination currentPage={page.currentPage} lastPage={page.lastPage} basePath={`/${category}`} />
 </Base>
