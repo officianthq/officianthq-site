@@ -19,7 +19,7 @@ jobs:
         run: |
           python3 <<'PY'
           import pathlib
-          def patch(path, pairs, required=True):
+          def patch(path, pairs, required=False):
               p = pathlib.Path(path); s = p.read_text()
               for old, new in pairs:
                   if old not in s:
