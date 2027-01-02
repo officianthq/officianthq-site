@@ -1,7 +1,7 @@
 ---
 title: "Casual Wedding Officiant Attire: Relaxed but Respectful"
 description: "Casual wedding officiant attire that still looks respectful: outfit formulas for backyard, beach, and barn weddings, plus colors, shoes, and photo tips."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T15:48:00Z
 updatedDate: 2027-01-03
 category: ceremony-planning
 product: checklist

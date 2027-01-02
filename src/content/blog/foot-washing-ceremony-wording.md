@@ -1,7 +1,7 @@
 ---
 title: "Foot Washing Ceremony Wording: A Humble, Moving Ritual"
 description: "Foot washing ceremony wording for officiants: a respectful introduction, three scripts, setup steps, and rehearsal tips for a moving ritual."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T13:40:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

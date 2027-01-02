@@ -1,7 +1,7 @@
 ---
 title: "Foot Washing: Supplies and Setup Checklist"
 description: "A foot washing ceremony supplies and setup checklist for officiants: basin, towels, water temperature, seating, rehearsal, water and wording flow for the day."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T14:02:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

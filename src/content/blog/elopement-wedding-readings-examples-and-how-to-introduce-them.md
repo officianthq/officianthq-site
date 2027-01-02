@@ -1,7 +1,7 @@
 ---
 title: "Elopement Wedding Readings: Examples and How to Introduce Them"
 description: "Elopement wedding readings for a tiny ceremony, with original examples, simple introductions, and placement tips for officiants marrying just two people."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T13:24:00Z
 updatedDate: 2027-01-18
 category: "vows-readings"
 product: scripts

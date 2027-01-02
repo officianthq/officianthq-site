@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Barn Wedding"
 description: "Find out what to wear officiating a barn wedding, balancing rustic style with polish, sturdy shoes for uneven ground, and layers for cool evening air."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T01:34:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

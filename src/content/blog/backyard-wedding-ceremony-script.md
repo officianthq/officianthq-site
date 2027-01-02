@@ -1,7 +1,7 @@
 ---
 title: "Backyard Wedding Ceremony Script: Intimate Wording for Home Weddings"
 description: "A backyard wedding ceremony script with intimate wording for home weddings, plus practical tips on sound, seating, neighbors, and a relaxed flow."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T12:36:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

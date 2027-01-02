@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Vows for Her: Examples and Officiant Framing"
 description: "Modern wedding vows for her: fresh, plain-spoken examples with officiant framing that keeps the tone current, equal, and unmistakably personal."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T16:17:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

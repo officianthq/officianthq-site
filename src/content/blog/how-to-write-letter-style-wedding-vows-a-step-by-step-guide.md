@@ -1,7 +1,7 @@
 ---
 title: "How to Write Letter-Style Wedding Vows: A Step-by-Step Guide"
 description: "How to write letter-style wedding vows step by step: structure, opening lines, promises, length, delivery tips and officiant framing for letter vows."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T15:00:00Z
 updatedDate: 2027-01-20
 category: "vows-readings"
 product: scripts

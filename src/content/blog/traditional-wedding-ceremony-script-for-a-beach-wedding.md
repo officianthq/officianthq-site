@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Ceremony Script for a Beach Wedding"
 description: "A traditional wedding ceremony script for a beach wedding, with classic wording adapted for wind, sand, and guests who need to hear every word."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T22:41:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

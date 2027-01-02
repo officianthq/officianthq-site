@@ -1,7 +1,7 @@
 ---
 title: "Sand Ceremony Script and Wording Examples"
 description: "Use this sand ceremony script and wording examples to blend two colors into one vessel, include family, and keep the moment smooth outdoors."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T23:00:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

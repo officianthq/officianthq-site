@@ -1,7 +1,7 @@
 ---
 title: "Who Can Officiate a Wedding in the US?"
 description: "Who can officiate a wedding in the US? Learn how judges, clergy, ordained friends, and civil officials are authorized, and how to verify rules with the clerk."
-pubDate: 2027-01-10
+pubDate: 2027-01-11T02:28:00Z
 updatedDate: 2027-01-10
 category: legal-ordination
 product: checklist

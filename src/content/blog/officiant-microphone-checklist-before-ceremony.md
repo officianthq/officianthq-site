@@ -1,7 +1,7 @@
 ---
 title: "Officiant Microphone Checklist Before the Ceremony"
 description: "Officiant microphone checklist before the ceremony, covering sound checks, batteries, placement, feedback, and backups so every vow is heard."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T17:56:00Z
 updatedDate: 2027-01-09
 category: nerves-delivery
 product: checklist

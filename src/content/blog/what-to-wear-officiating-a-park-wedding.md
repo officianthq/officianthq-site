@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Park Wedding"
 description: "What to wear officiating a park wedding, with outfit ideas for formal, casual and themed park ceremonies, plus shoes, weather layers and photo-friendly colors."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T02:50:00Z
 updatedDate: 2027-01-12
 category: ceremony-planning
 product: bundle

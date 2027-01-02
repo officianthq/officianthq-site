@@ -4,8 +4,7 @@ title: "Poetic Wedding Readings: Examples and How to Introduce Them"
 
 description: "Poetic wedding readings with original examples, classic public-domain picks, and warm introduction wording your reader can actually deliver with confidence."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T18:31:00Z
 updatedDate: 2027-01-12
 
 category: "vows-readings"

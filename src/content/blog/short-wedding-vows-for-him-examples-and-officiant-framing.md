@@ -1,7 +1,7 @@
 ---
 title: "Short Wedding Vows for Him: Examples and Officiant Framing"
 description: "Short wedding vows for him that still feel complete: brief original examples, timing guidance, and officiant framing for a confident delivery."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T22:02:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

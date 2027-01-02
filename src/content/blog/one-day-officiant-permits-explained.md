@@ -1,7 +1,7 @@
 ---
 title: "One-Day Officiant Permits Explained"
 description: "One-day officiant permits explained: what they are, where this option may exist, who can apply, and how they compare with ordination for a friend officiant."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T19:48:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

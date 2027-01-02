@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for an Elopement: Order and Timing"
 description: "A wedding ceremony outline for an elopement with order and timing for welcome, vows, rings, pronouncement, signing and photos in ten minutes."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T01:14:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

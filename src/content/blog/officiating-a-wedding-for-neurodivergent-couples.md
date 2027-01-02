@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding for Neurodivergent Couples"
 description: "Officiating a wedding for neurodivergent couples means designing for sensory comfort, predictability, and clear communication, so the day feels safe and joyful."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T20:26:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

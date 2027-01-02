@@ -1,7 +1,7 @@
 ---
 title: "Weather Delay Announcement Wording: Romantic Examples for Officiants"
 description: "Weather delay announcement wording with romantic examples for officiants: warm, calm lines for rain delays that keep guests patient and the mood intact."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T00:55:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

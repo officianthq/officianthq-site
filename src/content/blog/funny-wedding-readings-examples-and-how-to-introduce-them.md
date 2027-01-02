@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Readings: Examples and How to Introduce Them"
 description: "Funny wedding readings with original examples and introduction wording: how officiants set up laughter without stealing the couple's spotlight."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T15:00:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

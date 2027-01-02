@@ -1,7 +1,7 @@
 ---
 title: "Unplugged Ceremony Announcement Wording: Traditional Examples for Officiants"
 description: "Unplugged ceremony announcement wording with traditional examples for officiants, plus timing, signage, and how to handle guests who film anyway."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T23:19:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

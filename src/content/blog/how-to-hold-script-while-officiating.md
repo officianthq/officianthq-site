@@ -1,7 +1,7 @@
 ---
 title: "How to Hold Your Script While Officiating"
 description: "How to hold your script while officiating without blocking photos or fumbling pages, with binder, tablet, and microphone techniques that work."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T12:36:00Z
 updatedDate: 2027-01-09
 category: nerves-delivery
 product: checklist

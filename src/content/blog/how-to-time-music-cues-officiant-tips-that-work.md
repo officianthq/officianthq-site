@@ -1,7 +1,7 @@
 ---
 title: "How to Time Music Cues: Officiant Tips That Work"
 description: "How to time music cues as a wedding officiant: processional and recessional signals, DJ handoffs, fade points and rehearsal checks that prevent awkward silence."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T15:58:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

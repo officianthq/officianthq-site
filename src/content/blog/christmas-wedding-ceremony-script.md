@@ -1,7 +1,7 @@
 ---
 title: "Christmas Wedding Ceremony Script and Readings"
 description: "A Christmas wedding ceremony script with festive readings, candlelight wording, family-friendly pacing, and tips for balancing holiday joy with wedding focus."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T13:40:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

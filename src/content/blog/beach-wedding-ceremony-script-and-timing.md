@@ -1,7 +1,7 @@
 ---
 title: "Beach Wedding Ceremony Script and Timing"
 description: "A beach wedding ceremony script and timing guide for friend officiants, with windproof wording, tide-aware flow, and a calm 18-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T11:48:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

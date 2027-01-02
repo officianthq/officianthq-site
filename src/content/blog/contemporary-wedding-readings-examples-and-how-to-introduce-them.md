@@ -4,8 +4,7 @@ title: "Contemporary Wedding Readings: Examples and How to Introduce Them"
 
 description: "Contemporary wedding readings in plain modern language: original examples, where to place them, and introduction wording that sounds natural, not stiff."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T12:26:00Z
 updatedDate: 2027-01-12
 
 category: "vows-readings"

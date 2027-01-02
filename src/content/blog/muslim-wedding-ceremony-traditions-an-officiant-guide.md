@@ -1,7 +1,7 @@
 ---
 title: "Muslim Wedding Ceremony Traditions: An Officiant Guide"
 description: "Understand Muslim wedding traditions including the nikah, mahr, witnesses and walima, and learn what a friend officiant should and should not lead."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T18:12:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

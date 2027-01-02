@@ -1,7 +1,7 @@
 ---
 title: "Knot Tying Ceremony Wording: Tying the Knot, Literally"
 description: "Use this knot tying ceremony wording to tie the knot literally, with setup tips, three rope options, rehearsal cues, and lines for a friend officiant."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T15:48:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

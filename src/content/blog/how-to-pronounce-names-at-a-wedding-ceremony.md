@@ -1,7 +1,7 @@
 ---
 title: "How to Pronounce Names at a Wedding Ceremony: A Practical System"
 description: "How to pronounce names at a wedding ceremony correctly: ask, record, respell phonetically, rehearse aloud, and recover gracefully if you stumble."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T16:52:00Z
 updatedDate: 2027-01-05
 category: nerves-delivery
 product: scripts

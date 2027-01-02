@@ -1,7 +1,7 @@
 ---
 title: "Guest Blessing Ceremony Idea and Wording"
 description: "Guest blessing ceremony idea and wording that invite everyone present to offer a wish, blessing, or spoken promise without putting anyone on the spot."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T14:02:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

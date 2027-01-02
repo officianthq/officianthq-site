@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Same-Sex Wedding: Script, Wording and Practical Tips"
 description: "Officiating a same-sex wedding: inclusive script wording, pronouns and titles, processional options, and practical tips for a joyful ceremony."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T19:29:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

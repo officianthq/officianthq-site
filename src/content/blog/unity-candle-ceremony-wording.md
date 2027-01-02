@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle Ceremony Wording: Scripts for Every Style"
 description: "Unity candle ceremony wording for every style, with short, traditional, interfaith, and family scripts plus practical lighting tips for officiants."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T21:08:00Z
 updatedDate: 2027-01-04
 category: scripts-wording
 product: scripts

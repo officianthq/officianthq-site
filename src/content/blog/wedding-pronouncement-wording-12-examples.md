@@ -1,7 +1,7 @@
 ---
 title: "Wedding Pronouncement Wording: 12 Examples"
 description: "Wedding pronouncement wording in 12 examples, traditional to modern, with the exact moment to say it and how to cue the first kiss without the stress."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T01:14:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

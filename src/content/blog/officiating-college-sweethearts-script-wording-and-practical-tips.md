@@ -1,7 +1,7 @@
 ---
 title: "Officiating College Sweethearts: Script, Wording and Practical Tips"
 description: "Officiating college sweethearts: script wording that honors a young love grown up, story prompts, handling family feelings, and practical ceremony tips."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T20:07:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

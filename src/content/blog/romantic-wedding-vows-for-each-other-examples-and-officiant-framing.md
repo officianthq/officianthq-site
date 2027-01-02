@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Romantic wedding vows for each other with original examples, officiant framing lines, length guidance and tips for reading personal vows aloud with confidence."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T19:29:00Z
 updatedDate: 2027-01-12
 category: "vows-readings"
 product: scripts

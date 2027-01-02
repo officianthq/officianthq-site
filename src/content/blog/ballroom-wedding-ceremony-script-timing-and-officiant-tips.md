@@ -4,8 +4,7 @@ title: "Ballroom Wedding Ceremony: Script, Timing and Officiant Tips"
 
 description: "Ballroom wedding ceremony script, timing and officiant tips: acoustics, entrances, microphone craft, and formal wording that fills a grand room warmly."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T11:29:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

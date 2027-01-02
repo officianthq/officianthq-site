@@ -1,7 +1,7 @@
 ---
 title: "Sand Ceremony: Supplies and Setup Checklist"
 description: "Sand ceremony supplies and setup checklist for officiants: vessels, sand quantities, table staging, wind plans, wording cues, and cleanup afterward."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T21:43:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

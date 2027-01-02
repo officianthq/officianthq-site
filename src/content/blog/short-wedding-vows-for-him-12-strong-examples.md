@@ -1,7 +1,7 @@
 ---
 title: "Short Wedding Vows for Him: 12 Strong Examples"
 description: "Short wedding vows for him with backbone: 12 strong, original examples, delivery tips for nervous grooms, and ways to sound sincere without sounding scripted."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T21:43:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

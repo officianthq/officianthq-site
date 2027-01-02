@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Long Ceremonies: Colors, Shoes and Comfort"
 description: "Officiant attire for long ceremonies: colors, shoes, and comfort strategies for standing, speaking, and staying polished through extended wedding services."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T18:31:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Welcome Wording Examples for Officiants"
 description: "Wedding welcome wording examples for officiants, from warm and traditional to short and funny, plus tips for greeting guests with confidence."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T02:12:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

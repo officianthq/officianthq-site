@@ -1,7 +1,7 @@
 ---
 title: "Ring Warming Ceremony: Script, Wording, and Guest Logistics"
 description: "Use this ring warming ceremony script and wording, plus guest logistics for timing, pouches, attendants, and a smooth ring exchange transition."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T20:04:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

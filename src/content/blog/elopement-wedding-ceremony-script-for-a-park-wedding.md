@@ -1,7 +1,7 @@
 ---
 title: "Elopement Wedding Ceremony Script for a Park Wedding"
 description: "An elopement ceremony script for a park wedding: intimate wording, permit checks, witness roles and a ten-minute structure that feels complete."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T12:26:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

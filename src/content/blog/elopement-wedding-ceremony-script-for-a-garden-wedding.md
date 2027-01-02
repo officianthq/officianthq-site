@@ -1,7 +1,7 @@
 ---
 title: "Elopement Wedding Ceremony Script for a Garden Wedding"
 description: "An elopement wedding ceremony script for a garden wedding: intimate complete wording, witness and permit tips, and officiant guidance for two."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T13:05:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

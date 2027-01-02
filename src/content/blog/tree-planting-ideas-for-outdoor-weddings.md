@@ -1,7 +1,7 @@
 ---
 title: "Tree Planting: Ideas for Outdoor Weddings"
 description: "Tree planting ideas for outdoor weddings, including sapling choices, soil from both homes, wording, and practical tips for keeping the tree alive afterward."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T23:19:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

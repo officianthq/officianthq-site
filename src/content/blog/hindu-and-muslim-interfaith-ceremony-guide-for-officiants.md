@@ -1,7 +1,7 @@
 ---
 title: "Hindu and Muslim Interfaith Ceremony Guide for Officiants"
 description: "Hindu and Muslim interfaith ceremony guide for officiants: respectful structure, family roles, nikah and Hindu rites, and planning a shared celebration."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T14:22:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

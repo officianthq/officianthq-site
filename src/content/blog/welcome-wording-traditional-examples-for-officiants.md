@@ -1,7 +1,7 @@
 ---
 title: "Welcome Wording: Traditional Examples for Officiants"
 description: "Traditional welcome wording for officiants: classic ceremony openings, when to use each, and how to deliver them with warmth instead of stiffness."
-pubDate: 2027-01-11
+pubDate: 2027-01-12T02:31:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

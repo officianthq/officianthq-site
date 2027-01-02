@@ -1,7 +1,7 @@
 ---
 title: "Beach Wedding Ceremony Script: Wording for Sand, Wind, and Waves"
 description: "A beach wedding ceremony script with warm welcome, vow, ring, and pronouncement wording, plus wind, sound, tide, and sand tips for friend officiants."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T13:40:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

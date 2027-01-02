@@ -10,9 +10,11 @@ const posts = await getCollection("blog");
 const now = new Date();
 const publishedPosts = posts.filter((p) => p.data.pubDate <= now);
 const scheduledPosts = posts.filter((p) => p.data.pubDate > now);
+const etDayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });
+const etTimeFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 const scheduledByDate = new Map<string, typeof scheduledPosts>();
 for (const p of [...scheduledPosts].sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf())) {
-  const day = p.data.pubDate.toISOString().slice(0, 10);
+  const day = etDayFmt.format(p.data.pubDate);
   if (!scheduledByDate.has(day)) scheduledByDate.set(day, []);
   scheduledByDate.get(day)!.push(p);
 }
@@ -330,7 +332,7 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
           Paste the verification code Pinterest gives you (Settings → Claim → Claim website →
           "Add HTML tag" method — just the code inside <code>content="..."</code>, not the whole
           tag). Unlike GA above, this one bakes into the page HTML at build time, so it takes
-          effect on the next deploy (automatic within 4 hours, or trigger a manual redeploy in
+          effect on the next deploy (automatic within 1 hour (hourly redeploy), or trigger a manual redeploy in
           Vercel for it to apply immediately).
         </p>
         <form id="pinterest-form" class="sans" style="max-width:24rem;">
@@ -373,13 +375,13 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
         </div>
       </section>
         <section id="tab-scheduled" class="admin-panel" style="display:none;">
-      <p class="muted">Future-dated articles grouped by publish date. Preview reads the full article; the public URL stays 404 until its date.</p>
+      <p class="muted">Future-dated articles grouped by US Eastern publish date, staggered across 6am-10pm ET and live on the hourly redeploy. Preview reads the full article; the public URL stays 404 until its date.</p>
       <div class="pagination scheduled-pagination">         <label class="sans scheduled-pagination-label">Per page           <select id="scheduled-per-page" class="scheduled-pagination-select">             <option value="25" selected>25</option>             <option value="50">50</option>             <option value="100">100</option>           </select>         </label>         <button type="button" id="scheduled-prev" class="scheduled-pagination-btn">Prev</button>         <span class="page-info scheduled-pagination-info" id="scheduled-page-info">Page 1 of 1 · {scheduledPosts.length} articles</span>         <button type="button" id="scheduled-next" class="scheduled-pagination-btn">Next</button>       </div>       {[...scheduledByDate.entries()].map(([day, dayPosts]) => (
         <div style="margin-bottom:1.5rem;">
-          <h3 class="sans">{day} — {dayPosts.length} articles</h3>
+          <h3 class="sans">{day} (ET) — {dayPosts.length} articles</h3>
           {dayPosts.map((p) => (
             <div class="schedule-row sans">
-              <span><strong>{p.data.title}</strong><br /><span class="muted">/blog/{p.id} · {SILO_LABELS[p.data.category] || p.data.category}</span></span>
+              <span><strong>{p.data.title}</strong><br /><span class="muted">{etTimeFmt.format(p.data.pubDate)} · /blog/{p.id} · {SILO_LABELS[p.data.category] || p.data.category}</span></span>
               <a class="btn" href={`/admin/preview/${p.id}`}>Preview</a>
             </div>
           ))} 
@@ -958,7 +960,7 @@ const totalPages = staticPageCount + CATEGORY_INDEX_COUNT + posts.length; // sta
       }
       listBody.innerHTML = items
         .map((it: any) => {
-          const date = it.pubDate ? new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) : "–";
+          const date = it.pubDate ? new Date(it.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" }) : "–";
           return `
           <div class="schedule-row sans">
             <div>

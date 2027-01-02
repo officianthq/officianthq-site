@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "spread": "node scripts/spread-publishing.mjs",
     "preview": "astro preview"
   },
   "dependencies": {

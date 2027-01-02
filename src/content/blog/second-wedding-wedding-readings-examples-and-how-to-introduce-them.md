@@ -1,7 +1,7 @@
 ---
 title: "Second Wedding Wedding Readings: Examples and How to Introduce Them"
 description: "Second wedding readings that honor experience and new beginnings: original examples, introduction wording, and officiant guidance for remarriage."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T22:02:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

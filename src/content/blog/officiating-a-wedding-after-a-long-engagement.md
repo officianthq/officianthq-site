@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding After a Long Engagement"
 description: "Officiating a wedding after a long engagement? Honor the years and life already shared, and celebrate arrival without a single 'finally' joke."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T20:07:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

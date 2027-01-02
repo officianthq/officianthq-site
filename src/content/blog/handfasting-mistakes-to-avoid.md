@@ -1,7 +1,7 @@
 ---
 title: "Handfasting: Mistakes to Avoid"
 description: "Handfasting mistakes to avoid, from tangled cords and rushed wording to cultural missteps, with practical fixes for a smooth unity ritual at any wedding."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T13:43:00Z
 updatedDate: 2027-01-12
 category: ceremony-planning
 product: scripts

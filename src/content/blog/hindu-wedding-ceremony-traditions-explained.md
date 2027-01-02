@@ -1,7 +1,7 @@
 ---
 title: "Hindu Wedding Ceremony Traditions Explained"
 description: "Learn Hindu wedding ceremony traditions, from varmala and kanyadaan to mangal phera and saptapadi, and why a priest should guide the sacred fire rituals."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T15:00:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

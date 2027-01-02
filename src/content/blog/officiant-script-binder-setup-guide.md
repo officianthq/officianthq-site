@@ -1,7 +1,7 @@
 ---
 title: "Officiant Script Binder Setup Guide"
 description: "Officiant script binder setup guide: page layout, large type, cue marks, tabs, backups, and holding your binder so delivery looks calm and professional."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T18:50:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

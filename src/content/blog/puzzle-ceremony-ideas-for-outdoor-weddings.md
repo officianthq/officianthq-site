@@ -1,7 +1,7 @@
 ---
 title: "Puzzle Ceremony: Ideas for Outdoor Weddings"
 description: "Puzzle ceremony ideas for outdoor weddings, with wind-proof setup, piece choices, guest involvement and wording for a unity ritual that works outside."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T18:50:00Z
 updatedDate: 2027-01-12
 category: ceremony-planning
 product: scripts

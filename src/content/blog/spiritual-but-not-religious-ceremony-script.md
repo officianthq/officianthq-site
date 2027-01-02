@@ -1,7 +1,7 @@
 ---
 title: "Spiritual but Not Religious Ceremony Script"
 description: "A spiritual but not religious wedding ceremony script with grounding language, a blessing, vows, and ring wording that honors meaning without doctrine."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T21:24:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

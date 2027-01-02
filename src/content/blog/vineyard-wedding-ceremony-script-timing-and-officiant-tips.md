@@ -1,7 +1,7 @@
 ---
 title: "Vineyard Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Vineyard wedding ceremony script, timing, and officiant tips: golden-hour flow, wine-country wording, sound, shade, and guest comfort handled well."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T00:36:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

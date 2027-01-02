@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Traditional wedding vows for the groom, with classic examples, repeat-after-me options, and officiant framing that honors the familiar wording."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T23:00:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Short Wedding Ceremony Script for a Vineyard Wedding"
 description: "A short wedding ceremony script for a vineyard wedding, with full wording, timing, outdoor logistics, and officiant tips for rows, sun, and wind."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T22:22:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

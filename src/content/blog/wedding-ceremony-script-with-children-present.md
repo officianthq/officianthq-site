@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script With Children Present"
 description: "A wedding ceremony script with children present, including roles for kids, blended-family vows, and wording that keeps children included and comfortable."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T01:14:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

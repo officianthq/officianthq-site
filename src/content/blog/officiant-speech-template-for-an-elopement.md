@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for an Elopement"
 description: "An officiant speech template for an elopement with intimate welcome, vow cues, ring wording and pronouncement lines for just the couple and witnesses."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T18:12:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

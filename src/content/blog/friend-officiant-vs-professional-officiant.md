@@ -1,7 +1,7 @@
 ---
 title: "Friend Officiant vs Professional Officiant: An Honest Comparison"
 description: "Friend officiant vs professional officiant: compare cost, personal touch, legal know-how, and reliability so you can choose the right fit for your wedding day."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T16:52:00Z
 updatedDate: 2027-01-03
 category: ceremony-planning
 product: bundle

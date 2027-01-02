@@ -1,7 +1,7 @@
 ---
 title: "Casual Wedding Ceremony Script for a Barn Wedding"
 description: "A casual wedding ceremony script for a barn wedding, with relaxed wording, guest-friendly pacing, and practical tips for acoustics, seating, and weather."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T11:10:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

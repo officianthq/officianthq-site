@@ -1,7 +1,7 @@
 ---
 title: "Guest Announcement Wording: Short Examples for Officiants"
 description: "Guest announcement wording with short examples for officiants: phones, seating, photos, and reception directions that keep a wedding ceremony running smoothly."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T13:43:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

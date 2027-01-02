@@ -1,7 +1,7 @@
 ---
 title: "Salt Covenant Ceremony Script and Wording"
 description: "Salt covenant ceremony script and wording that explain the ancient symbolism respectfully, with Christian and general versions for friend officiants."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T22:41:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

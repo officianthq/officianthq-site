@@ -1,7 +1,7 @@
 ---
 title: "Backyard Elopement Ceremony Script and Plan"
 description: "A backyard elopement ceremony script with a simple plan, warm wording, ring exchange lines, and practical tips for a small at-home wedding day."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T11:32:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Ideas for Short Ceremonies"
 description: "Wedding ceremony ideas for short ceremonies that still feel personal, including readings, rituals, family moments and a tight fifteen-minute flow."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T00:55:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

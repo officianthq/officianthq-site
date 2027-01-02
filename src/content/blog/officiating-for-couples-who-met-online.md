@@ -1,7 +1,7 @@
 ---
 title: "Officiating for Couples Who Met Online"
 description: "Officiating for couples who met online? Tell their story with warmth, honor long-distance chapters, and write vows celebrating how they found each other."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T22:22:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

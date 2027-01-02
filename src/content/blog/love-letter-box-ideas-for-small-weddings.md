@@ -1,7 +1,7 @@
 ---
 title: "Love Letter Box: Ideas for Small Weddings"
 description: "Love letter box ideas for small weddings, with ceremony wording, setup tips, and ways to include every guest in a keepsake the couple opens years later."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T15:58:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

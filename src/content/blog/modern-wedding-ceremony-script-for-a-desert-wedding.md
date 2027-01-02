@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Ceremony Script for a Desert Wedding"
 description: "A modern wedding ceremony script for a desert wedding, with full wording, heat and wind practicalities, and timing tips for golden-hour vows."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T16:55:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

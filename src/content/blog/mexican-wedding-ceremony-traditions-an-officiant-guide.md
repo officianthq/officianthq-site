@@ -4,8 +4,7 @@ title: "Mexican Wedding Ceremony Traditions: An Officiant Guide"
 
 description: "Mexican wedding ceremony traditions for officiants: lazo, arras, padrinos, Catholic and civil customs, and how to honor them respectfully in the script."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T15:38:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

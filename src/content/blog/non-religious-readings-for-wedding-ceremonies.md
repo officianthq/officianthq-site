@@ -1,7 +1,7 @@
 ---
 title: "Non-Religious Readings for Wedding Ceremonies"
 description: "Find non-religious readings for wedding ceremonies, from public-domain poetry and prose to original secular blessings, with themes, lengths, and placement tips."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T17:14:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

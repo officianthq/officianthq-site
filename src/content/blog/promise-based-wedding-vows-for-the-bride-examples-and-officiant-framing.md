@@ -1,7 +1,7 @@
 ---
 title: "Promise-Based Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Promise-based wedding vows for the bride, with believable examples, officiant framing, and guidance on promises that hold up in real married life."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T20:46:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

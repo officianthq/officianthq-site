@@ -1,7 +1,7 @@
 ---
 title: "Officiating Your Son's Wedding: Script and Tips"
 description: "Officiating your son's wedding: a proud parent's script with welcome and blessing wording, plus tips for welcoming his partner into the family."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T23:16:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Formal Wedding Ceremony Script for a Courthouse Wedding"
 description: "A formal wedding ceremony script for a courthouse wedding: dignified wording, clear consent, vows, rings, and pronouncement for an intimate legal ceremony."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T13:43:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Love Story Speech Examples: Telling Their Story Well"
 description: "Officiant love story speech examples with a simple structure: how they met, what they built, and why it works, plus interview questions and timing tips."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T19:00:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

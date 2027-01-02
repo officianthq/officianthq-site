@@ -1,7 +1,7 @@
 ---
 title: "Ring Exchange Wording: Casual Examples for Officiants"
 description: "Ring exchange wording with casual examples for officiants, including repeat-after-me lines, ring-bearer cues, and warm phrasing for relaxed ceremonies."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T21:43:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

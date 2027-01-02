@@ -1,7 +1,7 @@
 ---
 title: "Fifteen-Minute Wedding Ceremony Script: Full Text"
 description: "A complete fifteen-minute wedding ceremony script with welcome, reading, vows, rings, and pronouncement, plus timing notes for a first-time officiant."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T12:46:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

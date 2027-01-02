@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Vows for Him: 15 Heartfelt Examples"
 description: "Romantic wedding vows for him: 15 heartfelt examples you can personalize, plus delivery tips for grooms, partners, and friend officiants helping them."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T21:08:00Z
 updatedDate: 2027-01-03
 category: "vows-readings"
 product: scripts

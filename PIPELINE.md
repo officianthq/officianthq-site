@@ -33,3 +33,8 @@ You're right that the current articles (~600-900 words) are too thin to rank for
 - 150-keyword plan: `content-plan/keyword-map.csv`
 - 27 articles written (22 published, 5 scheduled)
 - Scheduling: `.github/workflows/daily-redeploy.yml` + Vercel Deploy Hook — publishes future-dated posts automatically
+
+
+## Staggered publishing
+
+Schedule articles with a date-only `pubDate`. The hourly redeploy workflow first runs `scripts/spread-publishing.mjs`, which rewrites each future date-only `pubDate` to a UTC datetime spread evenly across 6am-10pm US Eastern that day (15/day = every ~64 min; 50/day = every ~19 min), commits the change, then triggers the Vercel deploy. Articles that already have a time are never moved. Run `npm run spread -- --dry-run` to preview.

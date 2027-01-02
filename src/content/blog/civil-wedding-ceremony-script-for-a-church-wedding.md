@@ -1,7 +1,7 @@
 ---
 title: "Civil Wedding Ceremony Script for a Church Wedding"
 description: "A civil wedding ceremony script for a church wedding setting, with respectful full wording, venue questions, and guidance on faith boundaries."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T13:05:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

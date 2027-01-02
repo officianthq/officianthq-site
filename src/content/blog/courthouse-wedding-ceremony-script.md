@@ -1,7 +1,7 @@
 ---
 title: "Courthouse Wedding Ceremony Script: Short, Legal, and Personal"
 description: "A courthouse wedding ceremony script that is short, legal, and personal, with welcome, vows, rings, pronouncement, and tips for a friend officiant."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T12:36:00Z
 updatedDate: 2027-01-04
 category: scripts-wording
 product: scripts

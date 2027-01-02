@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle: Supplies and Setup Checklist"
 description: "A unity candle supplies and setup checklist for officiants, covering candle sizes, holders, lighters, wind plans, and who lights what, in what order."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T23:38:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

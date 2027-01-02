@@ -1,7 +1,7 @@
 ---
 title: "Officiant Script Binder Guide: Setup, Tabs, and Backup Plans"
 description: "Build an officiant script binder that survives wind, nerves, and last-minute changes, with tabs, large print, and simple backup plans for wedding day."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T20:04:00Z
 updatedDate: 2027-01-05
 category: nerves-delivery
 product: checklist

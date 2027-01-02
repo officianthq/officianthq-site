@@ -1,7 +1,7 @@
 ---
 title: "Wedding Rehearsal Checklist for Officiants"
 description: "A wedding rehearsal checklist for officiants covering processional order, positions, cues, rings, license, sound, and questions to confirm before the day."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T01:34:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

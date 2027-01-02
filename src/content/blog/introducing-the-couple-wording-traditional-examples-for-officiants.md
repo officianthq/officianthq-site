@@ -1,7 +1,7 @@
 ---
 title: "Introducing the Couple Wording: Traditional Examples for Officiants"
 description: "Introducing the couple wording with traditional examples for officiants, covering names, titles, family forms and the recessional announcement."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T15:19:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

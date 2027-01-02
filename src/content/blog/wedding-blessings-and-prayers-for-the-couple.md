@@ -1,7 +1,7 @@
 ---
 title: "Wedding Blessings and Prayers for the Couple"
 description: "Find wedding blessings and prayers for the couple, from opening and closing prayers to original blessings for secular, blended, and interfaith ceremonies."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T23:58:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

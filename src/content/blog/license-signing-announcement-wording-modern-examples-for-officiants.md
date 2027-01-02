@@ -1,7 +1,7 @@
 ---
 title: "License Signing Announcement Wording: Modern Examples for Officiants"
 description: "Modern license signing announcement wording examples for officiants, with clear lines for witnesses, photos and paperwork moments during or after the ceremony."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T15:19:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Foot Washing Ceremony Script and Wording"
 description: "Foot washing ceremony script and wording centered on humility and service, with practical staging, clothing, and consent checks for officiants."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T12:26:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

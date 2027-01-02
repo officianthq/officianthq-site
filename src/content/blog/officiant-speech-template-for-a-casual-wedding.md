@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Casual Wedding"
 description: "An officiant speech template for a casual wedding: relaxed welcome, love story, vows, rings, and pronouncement wording you can personalize today."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T19:10:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

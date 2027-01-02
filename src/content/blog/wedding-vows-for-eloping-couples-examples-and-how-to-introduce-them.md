@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Eloping Couples: Examples and How to Introduce Them"
 description: "Wedding vows for eloping couples with original examples, officiant introductions for tiny ceremonies, witness tips and intimate wording for two."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T02:12:00Z
 updatedDate: 2027-01-12
 category: "vows-readings"
 product: scripts

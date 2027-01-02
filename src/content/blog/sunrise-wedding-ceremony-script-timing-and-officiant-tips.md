@@ -1,7 +1,7 @@
 ---
 title: "Sunrise Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Sunrise wedding ceremony script and timing, with light planning, guest communication, coffee-and-breakfast flow, and officiant wording for dawn vows."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T00:36:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

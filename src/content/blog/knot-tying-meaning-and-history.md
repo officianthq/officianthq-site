@@ -1,7 +1,7 @@
 ---
 title: "Knot Tying: Meaning and History"
 description: "Knot tying meaning and history for weddings, exploring the symbolism of the unity knot, its varied roots, and how officiants can explain it respectfully."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T15:00:00Z
 updatedDate: 2027-01-12
 category: ceremony-planning
 product: scripts

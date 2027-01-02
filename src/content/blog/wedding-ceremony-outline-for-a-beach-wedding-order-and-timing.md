@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a Beach Wedding: Order and Timing"
 description: "A wedding ceremony outline for a beach wedding with order and timing: processional to recessional in twenty minutes, plus wind, tide, and sound tips."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T01:14:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

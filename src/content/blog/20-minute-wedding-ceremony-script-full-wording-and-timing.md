@@ -1,7 +1,7 @@
 ---
 title: "20-Minute Wedding Ceremony Script: Full Wording and Timing"
 description: "A complete 20-minute wedding ceremony script with full officiant wording and minute-by-minute timing for welcome, reading, vows, rings and pronouncement."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T11:10:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

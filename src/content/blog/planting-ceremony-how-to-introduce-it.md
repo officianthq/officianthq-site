@@ -1,7 +1,7 @@
 ---
 title: "Planting Ceremony: How to Introduce It"
 description: "Planting ceremony: how to introduce it with warm wording, setup tips, timing, and care instructions so the couple's plant thrives after the wedding."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T21:24:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

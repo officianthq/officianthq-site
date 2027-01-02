@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Vows: Classic Wording and How to Use It"
 description: "Traditional wedding vows explained: classic wording, repeat-after-me delivery, respectful modern tweaks, and how a friend officiant leads them well."
-pubDate: 2027-01-03
+pubDate: 2027-01-04T00:20:00Z
 updatedDate: 2027-01-03
 category: "vows-readings"
 product: scripts

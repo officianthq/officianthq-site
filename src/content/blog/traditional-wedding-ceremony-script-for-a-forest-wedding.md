@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Ceremony Script for a Forest Wedding"
 description: "Traditional wedding ceremony script for a forest wedding: full order, classic wording, woodland logistics, sound, seating and officiant tips under the trees."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T22:02:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

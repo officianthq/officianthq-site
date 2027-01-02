@@ -1,7 +1,7 @@
 ---
 title: "Blending Paint: Wording and Script"
 description: "Blending paint wording and script for officiants: a warm introduction, step-by-step pouring cues, color meanings, and a closing line couples can keep."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T11:10:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

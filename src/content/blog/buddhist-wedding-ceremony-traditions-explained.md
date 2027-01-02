@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Wedding Ceremony Traditions Explained"
 description: "Learn Buddhist wedding ceremony traditions, from refuge and precepts to water blessings and merit-making, and when a monk or teacher should guide the rite."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T11:29:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

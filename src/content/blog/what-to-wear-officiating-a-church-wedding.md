@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Church Wedding"
 description: "Learn what to wear officiating a church wedding, from modest necklines and covered shoulders to suits, robes, and shoes that suit a sanctuary setting."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T02:12:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

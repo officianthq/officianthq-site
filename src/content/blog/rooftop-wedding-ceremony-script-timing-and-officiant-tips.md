@@ -1,7 +1,7 @@
 ---
 title: "Rooftop Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Rooftop wedding ceremony script and timing tips for officiants: wind, sun, sound, skyline wording, guest comfort, and a weather backup plan."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T22:02:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

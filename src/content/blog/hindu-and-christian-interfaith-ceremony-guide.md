@@ -1,7 +1,7 @@
 ---
 title: "Hindu and Christian Interfaith Ceremony Guide"
 description: "Plan a Hindu and Christian interfaith ceremony honoring garlands, sacred fire, scripture and vows, with guidance on priests, pastors and family expectations."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T14:41:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

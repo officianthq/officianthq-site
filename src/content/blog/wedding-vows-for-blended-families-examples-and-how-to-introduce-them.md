@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Blended Families: Examples and How to Introduce Them"
 description: "Wedding vows for blended families: tender examples for partners and children, plus officiant introductions that honor every bond without pressure."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T01:53:00Z
 updatedDate: 2027-01-18
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Giving Away Wording for Parents and Family"
 description: "Giving away wording for parents and family, including modern alternatives to who gives this bride, blended family options, and rehearsal tips."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T14:02:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

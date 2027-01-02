@@ -1,7 +1,7 @@
 ---
 title: "Barn Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Barn wedding ceremony script, timing and officiant tips: a warm rustic order of service, sound and lighting in big wooden spaces, weather and comfort advice."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T11:10:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

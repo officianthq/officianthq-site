@@ -1,7 +1,7 @@
 ---
 title: "Sunset Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Plan a sunset wedding ceremony with a warm script, smart start-time math, light and wind tips, and officiant cues for golden-hour vows and photos."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T23:38:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

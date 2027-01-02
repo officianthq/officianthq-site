@@ -1,7 +1,7 @@
 ---
 title: "Wedding Prayer for the Couple: Blessing Wording"
 description: "Wedding prayer for the couple wording you can read aloud, from a classic blessing to short, interfaith, and closing prayers for any ceremony."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T22:12:00Z
 updatedDate: 2027-01-09
 category: scripts-wording
 product: scripts

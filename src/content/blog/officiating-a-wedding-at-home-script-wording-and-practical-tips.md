@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding at Home: Script, Wording and Practical Tips"
 description: "Officiating a wedding at home: script, wording, and practical tips for living-room, backyard, and family-home ceremonies that feel intimate and organized."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T19:48:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Fall Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Fall wedding ceremony script, timing and officiant tips for crisp air, early sunsets, leaf-covered aisles and a warm twenty-minute order of service."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T13:05:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for an Interfaith Wedding"
 description: "Officiant speech template for an interfaith wedding: respectful welcome wording, honoring two traditions without blending them carelessly, and delivery tips."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T19:10:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

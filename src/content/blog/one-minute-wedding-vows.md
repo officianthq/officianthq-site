@@ -1,7 +1,7 @@
 ---
 title: "One-Minute Wedding Vows: 12 Examples Timed to 60 Seconds"
 description: "Twelve one-minute wedding vows examples, each timed to about 60 seconds, covering romantic, funny, simple, and heartfelt styles you can personalize."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T17:56:00Z
 updatedDate: 2027-01-07
 category: "vows-readings"
 product: scripts

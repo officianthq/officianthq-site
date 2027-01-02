@@ -1,7 +1,7 @@
 ---
 title: "Opening Prayer Wording for a Wedding Ceremony"
 description: "Opening prayer wording for a wedding ceremony, with short Christian, interfaith, and inclusive examples an officiant can read with confidence."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T19:00:00Z
 updatedDate: 2027-01-09
 category: scripts-wording
 product: scripts

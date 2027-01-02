@@ -1,7 +1,7 @@
 ---
 title: "Officiating Your Daughter's Wedding: Script and Tips"
 description: "Officiating your daughter's wedding: a tender script for parents, blessing wording, and guidance on balancing parent pride with officiant poise."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T21:08:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

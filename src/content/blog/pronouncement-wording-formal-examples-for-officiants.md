@@ -1,7 +1,7 @@
 ---
 title: "Pronouncement Wording: Formal Examples for Officiants"
 description: "Pronouncement wording with formal examples for officiants: classic, religious, and modern lines to declare a couple married with confidence and polish."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T21:24:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

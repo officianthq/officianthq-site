@@ -1,7 +1,7 @@
 ---
 title: "Sunrise Wedding Ceremony Script and Timing"
 description: "A sunrise wedding ceremony script and timing guide for friend officiants, with dawn flow, coffee-first logistics, and a quiet 15-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T23:19:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

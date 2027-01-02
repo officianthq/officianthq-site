@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Patience: Selections for Officiants"
 description: "Wedding readings about patience: selections for officiants, with original short readings, framing lines, and placement tips for tender, unhurried ceremonies."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T01:14:00Z
 updatedDate: 2027-01-19
 category: "vows-readings"
 product: scripts

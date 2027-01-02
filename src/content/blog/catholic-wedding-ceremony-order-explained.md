@@ -1,7 +1,7 @@
 ---
 title: "Catholic Wedding Ceremony Order Explained"
 description: "Understand the Catholic wedding ceremony order, from Liturgy of the Word to consent and rings, and why a priest or deacon must lead a Catholic wedding."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T11:48:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

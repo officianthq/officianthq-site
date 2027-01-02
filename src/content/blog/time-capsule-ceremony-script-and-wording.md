@@ -1,7 +1,7 @@
 ---
 title: "Time Capsule Ceremony Script and Wording"
 description: "Time capsule ceremony script and wording for sealing letters, photos, and guest notes to open on a future anniversary, with storage guidance."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T23:38:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Moment of Silence Wording: Funny Examples for Officiants"
 description: "Moment of silence wording with funny examples for officiants, used tastefully for phones, nerves, and transitions without mocking remembrance."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T17:34:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

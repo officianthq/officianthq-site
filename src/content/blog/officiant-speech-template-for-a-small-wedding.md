@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Small Wedding"
 description: "Officiant speech template for a small wedding: a complete, adaptable welcome and address written for intimate guest lists, with timing and personalization tips."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T18:50:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

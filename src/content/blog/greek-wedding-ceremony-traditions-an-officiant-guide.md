@@ -1,7 +1,7 @@
 ---
 title: "Greek Wedding Ceremony Traditions: An Officiant Guide"
 description: "Greek wedding ceremony traditions explained for officiants: crowning with stefana, the common cup, Isaiah dance, koumbaros role and respectful script guidance."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T14:22:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

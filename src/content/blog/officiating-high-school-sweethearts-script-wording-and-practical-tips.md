@@ -1,7 +1,7 @@
 ---
 title: "Officiating High School Sweethearts: Script, Wording and Practical Tips"
 description: "Officiating high school sweethearts: script wording that honors a long history without sounding young, plus practical tips for telling their story well."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T19:29:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

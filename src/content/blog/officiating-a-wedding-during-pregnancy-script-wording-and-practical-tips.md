@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding During Pregnancy: Script, Wording and Practical Tips"
 description: "Officiating a wedding during pregnancy: script, wording, and practical tips for celebrating an expectant couple with warmth, privacy, and zero awkward jokes."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T19:48:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

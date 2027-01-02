@@ -1,7 +1,7 @@
 ---
 title: "Sunset Wedding Ceremony: Script and Golden-Hour Timing Guide"
 description: "A sunset wedding ceremony needs careful golden-hour timing. Use this minute-by-minute plan and original script wording to finish in beautiful light."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T23:16:00Z
 updatedDate: 2027-01-03
 category: ceremony-planning
 product: scripts

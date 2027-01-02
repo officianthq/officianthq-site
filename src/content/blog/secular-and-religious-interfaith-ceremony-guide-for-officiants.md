@@ -1,7 +1,7 @@
 ---
 title: "Secular and Religious Interfaith Ceremony Guide for Officiants"
 description: "A secular and religious interfaith ceremony guide for officiants: balancing faith and non-faith partners, readings, rituals and wording everyone can honor."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T23:19:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

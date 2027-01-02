@@ -1,7 +1,7 @@
 ---
 title: "Formal Wedding Ceremony Script for a Ballroom Wedding"
 description: "A formal wedding ceremony script for a ballroom wedding, with polished welcome, vows, ring exchange, pronouncement, and timing cues for a grand room."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T12:46:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Destination Wedding Ceremony Script: Wording for Weddings Away From Home"
 description: "Use this destination wedding ceremony script with warm welcome wording, travel-aware vows, ring exchange lines, and a joyful pronouncement today."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T11:32:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

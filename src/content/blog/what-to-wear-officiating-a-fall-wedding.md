@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Fall Wedding"
 description: "What to wear officiating a fall wedding: colors, layers, shoes, and weatherproof choices that look polished in photos and keep you comfortable outdoors."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T02:50:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Recessional Announcement Wording Examples"
 description: "Wedding recessional announcement wording examples that send guests to cocktails, photos, or the reception without confusion after the ceremony."
-pubDate: 2027-01-09
+pubDate: 2027-01-10T01:24:00Z
 updatedDate: 2027-01-09
 category: scripts-wording
 product: scripts

@@ -4,8 +4,7 @@ title: "Online Ordination vs Church Ordination: Which Should You Choose"
 
 description: "Online ordination vs church ordination compared: time, cost, legal recognition, and which path fits officiating a friend wedding or a ministry calling."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T18:12:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

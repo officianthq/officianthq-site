@@ -1,7 +1,7 @@
 ---
 title: "Script Word Count and Speaking Time Guide"
 description: "Script word count and speaking time guide for officiants: words per minute, section budgets, and how to trim a ceremony script to fit your target length."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T22:22:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

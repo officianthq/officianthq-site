@@ -1,7 +1,7 @@
 ---
 title: "Golden Hour Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Golden hour wedding ceremony script, timing and officiant tips: start times, light, photography flow, and wording for a sunset celebration that ends on cue."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T13:24:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

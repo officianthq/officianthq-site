@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ring Vows: Examples for the Exchange"
 description: "Wedding ring vows examples for the exchange, from classic repeat-after-me lines to modern, short, and funny wording couples can actually say."
-pubDate: 2027-01-09
+pubDate: 2027-01-10T02:28:00Z
 updatedDate: 2027-01-09
 category: "vows-readings"
 product: scripts

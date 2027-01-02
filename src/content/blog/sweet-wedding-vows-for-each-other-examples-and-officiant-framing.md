@@ -1,7 +1,7 @@
 ---
 title: "Sweet Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Sweet wedding vows for each other, with matched examples, gentle officiant framing, timing tips, and simple ways to personalize every line today."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T23:58:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

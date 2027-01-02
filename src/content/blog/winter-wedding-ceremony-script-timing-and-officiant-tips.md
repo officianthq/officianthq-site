@@ -1,7 +1,7 @@
 ---
 title: "Winter Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Winter wedding ceremony script, timing, and officiant tips: cozy wording, early darkness, cold-weather comfort, and holiday-season grace handled well."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T02:50:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

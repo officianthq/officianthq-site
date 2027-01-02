@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Formal Wedding"
 description: "A formal wedding officiant speech template with elegant welcome, reflection on marriage, transitions to vows and rings, pronouncement, and delivery notes."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T16:55:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Lakeside Wedding"
 description: "What to wear officiating a lakeside wedding: colors, fabrics, and shoes that handle docks, grass, breeze, and golden-hour photos with polished ease."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T02:31:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

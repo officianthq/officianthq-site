@@ -1,7 +1,7 @@
 ---
 title: "How to Time Wedding Ceremony Music Cues"
 description: "How to time wedding ceremony music cues for the processional, vows, and recessional, with signals for DJs, musicians, and the wedding party."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T13:40:00Z
 updatedDate: 2027-01-09
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Tree Planting Ceremony Script and Wording"
 description: "Tree planting ceremony script and wording with soil and watering steps, venue-permission checks, and lines for couples who love the outdoors."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T00:17:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

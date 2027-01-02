@@ -1,7 +1,7 @@
 ---
 title: "Oathing Stone Ceremony Idea and Wording"
 description: "Oathing stone ceremony idea and wording for holding a meaningful stone while speaking vows, with sourcing, staging, rehearsal, and keepsake guidance."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T17:34:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

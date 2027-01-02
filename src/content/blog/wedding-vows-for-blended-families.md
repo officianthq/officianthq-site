@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Blended Families: Promises That Include the Kids"
 description: "Find wedding vows for blended families that honor the children, respect their other parent, and promise patience, safety, and steady love with confidence."
-pubDate: 2027-01-07
+pubDate: 2027-01-08T01:24:00Z
 updatedDate: 2027-01-07
 category: "vows-readings"
 product: scripts

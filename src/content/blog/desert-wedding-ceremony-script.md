@@ -1,7 +1,7 @@
 ---
 title: "Desert Wedding Ceremony Script and Timing Tips"
 description: "A desert wedding ceremony script with timing tips for heat and light, water-inspired wording, guest comfort planning, and a safe outdoor backup plan."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T15:48:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

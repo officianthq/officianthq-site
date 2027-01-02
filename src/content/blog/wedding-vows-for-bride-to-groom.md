@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for the Bride to Say to the Groom"
 description: "Wedding vows for the bride to say to the groom: heartfelt examples, a simple structure, and calm delivery tips for speaking from the heart — start here today."
-pubDate: 2027-01-08
+pubDate: 2027-01-09T01:24:00Z
 updatedDate: 2027-01-08
 category: "vows-readings"
 product: scripts

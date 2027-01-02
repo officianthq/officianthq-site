@@ -1,7 +1,7 @@
 ---
 title: "How to Coordinate With the Photographer: Officiant Tips That Work"
 description: "How to coordinate with the wedding photographer as officiant, covering positioning, first kiss, unplugged cues, family photos, and timing tips."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T14:22:00Z
 updatedDate: 2027-01-16
 category: nerves-delivery
 product: checklist

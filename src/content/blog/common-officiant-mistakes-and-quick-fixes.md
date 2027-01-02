@@ -1,7 +1,7 @@
 ---
 title: "Common Officiant Mistakes and Quick Fixes"
 description: "Common officiant mistakes and quick fixes: wrong names, lost place, forgotten rings, license errors, rushing, and calm recoveries guests barely notice."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T12:26:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

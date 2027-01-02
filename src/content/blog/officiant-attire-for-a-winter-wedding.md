@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for a Winter Wedding"
 description: "Plan officiant attire for a winter wedding with warm layers, snow-ready shoes, rich colors for low light, and fabrics that look formal indoors and out."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T18:12:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

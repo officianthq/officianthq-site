@@ -1,7 +1,7 @@
 ---
 title: "Non-Religious Wedding Vows for Her and Him"
 description: "Non-religious wedding vows for her and him: warm secular examples for both partners and tips for a ceremony that still feels solemn and personal."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T17:14:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

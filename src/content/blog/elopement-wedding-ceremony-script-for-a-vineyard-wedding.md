@@ -1,7 +1,7 @@
 ---
 title: "Elopement Wedding Ceremony Script for a Vineyard Wedding"
 description: "An elopement wedding ceremony script for a vineyard wedding, with intimate original wording, witness and license notes, and timing for golden-hour photos."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T12:46:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

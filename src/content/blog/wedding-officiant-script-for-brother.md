@@ -1,7 +1,7 @@
 ---
 title: "Officiating Your Brother's Wedding: Script and Tips"
 description: "Officiating your brother's wedding: a script with the right amount of brotherly humor, heartfelt moments, and practical tips for first-time officiants."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T20:04:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

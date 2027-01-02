@@ -1,7 +1,7 @@
 ---
 title: "Pagan Wedding Ceremony Script and Rituals"
 description: "Build a pagan wedding ceremony script with handfasting, element blessings and vows, written respectfully for the couple's actual path and community."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T20:26:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

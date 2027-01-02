@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With 200 Guests: Script, Wording and Practical Tips"
 description: "Officiating a wedding with 200 guests: script wording, microphone and pacing tips, and crowd management so every single guest feels truly included."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T20:07:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

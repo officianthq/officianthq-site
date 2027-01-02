@@ -1,7 +1,7 @@
 ---
 title: "Unplugged Ceremony Wording Guests Respect"
 description: "Unplugged ceremony wording guests respect: announcement scripts, sign text, and program lines that keep phones away without sounding strict."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T00:17:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

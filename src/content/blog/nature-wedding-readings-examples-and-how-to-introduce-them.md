@@ -1,7 +1,7 @@
 ---
 title: "Nature Wedding Readings: Examples and How to Introduce Them"
 description: "Nature wedding readings for outdoor ceremonies, with original examples, introduction wording, and tips for matching rivers, trees, and seasons to the couple."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T16:55:00Z
 updatedDate: 2027-01-20
 category: "vows-readings"
 product: scripts

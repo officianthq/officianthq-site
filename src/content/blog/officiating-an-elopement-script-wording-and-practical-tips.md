@@ -1,7 +1,7 @@
 ---
 title: "Officiating an Elopement: Script, Wording and Practical Tips"
 description: "Officiating an elopement with confidence: a short script structure, sample wording, witness and license basics, and practical tips for tiny ceremonies."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T19:10:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

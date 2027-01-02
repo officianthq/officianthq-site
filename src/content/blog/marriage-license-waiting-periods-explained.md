@@ -1,7 +1,7 @@
 ---
 title: "Marriage License Waiting Periods Explained"
 description: "Marriage license waiting periods explained: what they are, why they exist, how they affect your wedding date, and what to confirm with your clerk."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T16:17:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

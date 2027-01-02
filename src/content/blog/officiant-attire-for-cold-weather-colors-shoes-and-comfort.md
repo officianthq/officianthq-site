@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Cold Weather: Colors, Shoes and Comfort"
 description: "Officiant attire for cold weather, sorted: warm layers that photograph well, colors to choose and avoid, shoes for frost and snow, and comfort tips."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T17:53:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

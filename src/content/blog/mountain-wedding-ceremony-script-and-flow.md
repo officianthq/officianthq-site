@@ -1,7 +1,7 @@
 ---
 title: "Mountain Wedding Ceremony Script and Flow"
 description: "A mountain wedding ceremony script and flow for friend officiants, with altitude-aware pacing, weather backups, and a crisp 18-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T17:53:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

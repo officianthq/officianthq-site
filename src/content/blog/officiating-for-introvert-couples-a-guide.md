@@ -1,7 +1,7 @@
 ---
 title: "Officiating for Introvert Couples: A Guide"
 description: "Officiating for introvert couples means a ceremony that feels intimate, not performative. Use quiet vows, gentle rituals, and pacing that protects energy."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T22:41:00Z
 updatedDate: 2027-01-16
 category: nerves-delivery
 product: bundle

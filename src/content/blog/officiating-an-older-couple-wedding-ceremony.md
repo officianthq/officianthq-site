@@ -1,7 +1,7 @@
 ---
 title: "Officiating an Older Couple Wedding Ceremony"
 description: "Officiating an older couple wedding ceremony? Plan for comfort, hearing, seating, and pacing while writing vows and readings that celebrate a full, rich life."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T22:02:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

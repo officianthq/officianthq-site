@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Divorced Parents: Script, Wording and Practical Tips"
 description: "Officiating a wedding with divorced parents: neutral wording, seating and processional plans, honoring all parents, and preventing day-of tension."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T18:50:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

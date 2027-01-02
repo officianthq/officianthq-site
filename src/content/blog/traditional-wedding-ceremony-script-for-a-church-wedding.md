@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Ceremony Script for a Church Wedding"
 description: "A traditional wedding ceremony script for a church wedding, with welcome, scripture, vows, rings, and blessing wording a friend officiant can adapt."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T23:38:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

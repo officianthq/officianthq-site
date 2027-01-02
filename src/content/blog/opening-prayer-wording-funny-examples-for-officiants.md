@@ -1,7 +1,7 @@
 ---
 title: "Opening Prayer Wording: Funny Examples for Officiants"
 description: "Opening prayer wording with funny examples for officiants: warm, respectful humor that relaxes guests while keeping the ceremony's meaning intact."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T20:46:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Filipino Wedding Ceremony Traditions: An Officiant Guide"
 description: "Filipino wedding ceremony traditions explained for officiants: arras, veil and cord, sponsors, family roles and how to weave them into a modern service."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T13:24:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

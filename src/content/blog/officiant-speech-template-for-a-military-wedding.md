@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Military Wedding"
 description: "An officiant speech template for a military wedding, with respectful opening, service acknowledgment, vows, and guidance on uniforms, sabers and protocol."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T16:36:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Secular Wedding"
 description: "An officiant speech template for a secular wedding: warm, meaningful wording without religious language, with welcome, story, vows, and closing sections."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T18:31:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

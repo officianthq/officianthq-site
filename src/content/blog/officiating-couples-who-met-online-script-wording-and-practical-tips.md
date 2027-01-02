@@ -1,7 +1,7 @@
 ---
 title: "Officiating Couples Who Met Online: Script, Wording and Practical Tips"
 description: "Officiating couples who met online: script, wording, and practical tips for telling a digital love story with warmth, humor, dignity, and respect."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T20:07:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

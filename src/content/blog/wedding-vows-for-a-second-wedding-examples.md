@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for a Second Wedding: Examples"
 description: "Wedding vows for a second wedding: hopeful original examples that honor the past, welcome blended family, and promise a future built with honesty and gratitude."
-pubDate: 2027-01-11
+pubDate: 2027-01-12T00:55:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

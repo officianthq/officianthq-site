@@ -1,7 +1,7 @@
 ---
 title: "First Kiss Wording: How to Announce It"
 description: "First kiss wording for officiants: how to announce it after the pronouncement, inclusive alternatives to you may kiss the bride, and photo tips."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T13:24:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

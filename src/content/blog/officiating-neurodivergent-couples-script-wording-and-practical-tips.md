@@ -1,7 +1,7 @@
 ---
 title: "Officiating Neurodivergent Couples: Script, Wording and Practical Tips"
 description: "Officiating neurodivergent couples with respect: script wording, sensory planning, rehearsal structure, and practical tips that make the ceremony feel safe."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T20:07:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

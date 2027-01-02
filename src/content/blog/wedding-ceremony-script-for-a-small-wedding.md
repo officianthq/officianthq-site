@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for a Small Wedding"
 description: "A wedding ceremony script for a small wedding, with intimate wording, guest participation ideas, and pacing notes for ceremonies of ten to forty guests."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T23:19:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

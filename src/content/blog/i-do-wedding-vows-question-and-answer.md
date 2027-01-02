@@ -1,7 +1,7 @@
 ---
 title: "\"I Do\" Wedding Vows: Question-and-Answer Scripts for Officiants"
 description: "Use these \"I do\" wedding vows question-and-answer scripts to lead a clear, warm exchange, with traditional, modern, short and personal examples."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T14:44:00Z
 updatedDate: 2027-01-06
 category: "vows-readings"
 product: scripts

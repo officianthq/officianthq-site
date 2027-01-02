@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony for Neurodivergent Couples: Sensory-Friendly Planning"
 description: "Plan a sensory-friendly wedding ceremony for neurodivergent couples with calmer sound, light, pacing, breaks, and clear, predictable wording for officiants."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T22:12:00Z
 updatedDate: 2027-01-06
 category: ceremony-planning
 product: scripts

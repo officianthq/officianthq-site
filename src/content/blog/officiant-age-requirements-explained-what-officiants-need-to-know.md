@@ -1,7 +1,7 @@
 ---
 title: "Officiant Age Requirements Explained: What Officiants Need to Know"
 description: "Officiant age requirements explained in general terms: ordination age, legal capacity, state and county variation, and confirming rules with your clerk."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T17:14:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

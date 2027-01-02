@@ -1,7 +1,7 @@
 ---
 title: "Blending Paint: Supplies and Setup Checklist"
 description: "Blending paint unity ceremony supplies and setup checklist for officiants, covering canvas, colors, pour order, cleanup and guest sightlines."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T11:10:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

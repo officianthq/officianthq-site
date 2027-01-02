@@ -1,7 +1,7 @@
 ---
 title: "Autumn Wedding Ceremony Script: Fall Wording and Seasonal Touches"
 description: "An autumn wedding ceremony script with warm fall wording, seasonal readings, and practical touches for an outdoor ceremony as the leaves turn."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T11:32:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

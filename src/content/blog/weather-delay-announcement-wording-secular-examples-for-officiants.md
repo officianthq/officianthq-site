@@ -1,7 +1,7 @@
 ---
 title: "Weather Delay Announcement Wording: Secular Examples for Officiants"
 description: "Weather delay announcement wording with secular examples for officiants, plus decision timelines, guest comfort, and calm communication during a storm pause."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T23:38:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

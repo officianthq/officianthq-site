@@ -1,7 +1,7 @@
 ---
 title: "Planting Ceremony: Ideas for Outdoor Weddings"
 description: "Planting ceremony ideas for outdoor weddings: tree, herb, and seed rituals with soil symbolism, setup tips, and wording officiants can adapt for any venue."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T21:05:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

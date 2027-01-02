@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for Two Officiants Together"
 description: "A wedding ceremony script for two officiants together, with a clear division of lines, handoff cues, and legal signing guidance for co-officiated weddings."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T00:55:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

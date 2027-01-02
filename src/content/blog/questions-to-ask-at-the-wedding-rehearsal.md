@@ -1,7 +1,7 @@
 ---
 title: "Questions to Ask at the Wedding Rehearsal: The Officiant List"
 description: "Questions to ask at the wedding rehearsal, from processional order and microphones to rings, readings, license signing, and the backup plan today."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T17:56:00Z
 updatedDate: 2027-01-06
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Day-of Checklist and Timeline"
 description: "An officiant day-of checklist and timeline from arrival to license signing, with what to confirm, when to check sound, and how to stay calm and on schedule."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T18:31:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

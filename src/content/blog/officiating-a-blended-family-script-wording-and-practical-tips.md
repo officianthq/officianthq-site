@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Blended Family: Script, Wording and Practical Tips"
 description: "Officiating a blended family wedding with script wording, child-inclusive rituals, language choices and tips for a ceremony everyone feels part of."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T18:31:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

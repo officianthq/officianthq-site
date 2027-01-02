@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a Backyard Wedding: Order and Timing"
 description: "Wedding ceremony outline for a backyard wedding: exact order and timing for a 20-minute ceremony, plus sound, seating, weather and neighbor tips for officiants."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T00:36:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

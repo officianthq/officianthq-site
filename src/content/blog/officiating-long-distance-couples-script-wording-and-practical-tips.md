@@ -4,8 +4,7 @@ title: "Officiating Long-Distance Couples: Script, Wording and Practical Tips"
 
 description: "Officiating long-distance couples: script wording that honors the miles, practical planning across time zones, and a ceremony that celebrates being together."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T17:53:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

@@ -1,7 +1,7 @@
 ---
 title: "Free Script vs Paid Script Bundle: Which Should You Choose"
 description: "Free script vs paid script bundle compared for first-time officiants, covering quality, customization, legal wording, time saved and hidden costs."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T13:24:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

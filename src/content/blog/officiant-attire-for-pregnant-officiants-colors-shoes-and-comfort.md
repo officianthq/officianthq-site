@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Pregnant Officiants: Colors, Shoes and Comfort"
 description: "Officiant attire for pregnant officiants, with flattering colors, supportive shoes, breathable fabrics and planning tips for standing comfortably."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T17:34:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

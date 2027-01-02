@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Winter Wedding"
 description: "What to wear officiating a winter wedding: layers that look formal, footwear for snow and ice, colors that photograph well, and how to stay warm without bulk."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T02:31:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Officiating an Elopement With No Guests"
 description: "Officiating an elopement with no guests? Create a complete, intimate ceremony for two, handle witnesses and license details, and make it momentous."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T21:43:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

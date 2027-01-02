@@ -1,7 +1,7 @@
 ---
 title: "Salt Covenant Ceremony Wording: Meaning and Script"
 description: "Salt covenant ceremony wording with meaning, supplies, setup tips, and a warm ready-to-read script for friend officiants planning a unity ritual."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T20:04:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

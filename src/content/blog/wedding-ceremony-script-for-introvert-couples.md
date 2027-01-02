@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for Introvert Couples"
 description: "A wedding ceremony script for introvert couples, with low-pressure wording, shorter vows, and staging ideas that keep the spotlight gentle and comfortable."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T00:17:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

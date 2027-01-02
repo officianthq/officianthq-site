@@ -1,7 +1,7 @@
 ---
 title: "Unplugged Ceremony Announcement Wording: Casual Examples for Officiants"
 description: "Casual unplugged ceremony announcement wording for officiants: friendly phone-free scripts, sign text, timing tips, and what to say to latecomers."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T01:34:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

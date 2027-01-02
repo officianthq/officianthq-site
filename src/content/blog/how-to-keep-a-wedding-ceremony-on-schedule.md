@@ -1,7 +1,7 @@
 ---
 title: "How to Keep a Wedding Ceremony on Schedule: Timing Tactics"
 description: "Learn how to keep a wedding ceremony on schedule with a timed run sheet, rehearsal cues, buffer time, and calm fixes for common delays today."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T13:40:00Z
 updatedDate: 2027-01-06
 category: ceremony-planning
 product: checklist

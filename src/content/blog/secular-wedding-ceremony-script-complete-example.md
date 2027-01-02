@@ -1,7 +1,7 @@
 ---
 title: "Secular Wedding Ceremony Script: Complete Example"
 description: "A complete secular wedding ceremony script with welcome, reading, vows, and ring exchange, written without religious language for non-religious couples."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T19:48:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

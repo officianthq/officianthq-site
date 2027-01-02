@@ -1,7 +1,7 @@
 ---
 title: "Officiating Your Sister's Wedding: Script and Tips"
 description: "Officiating your sister's wedding: a warm script with sibling touches, what to include and skip, and tips for holding it together on the day."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T22:12:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

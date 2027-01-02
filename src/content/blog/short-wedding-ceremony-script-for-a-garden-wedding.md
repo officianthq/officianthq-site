@@ -1,7 +1,7 @@
 ---
 title: "Short Wedding Ceremony Script for a Garden Wedding"
 description: "A short wedding ceremony script for a garden wedding, with full wording, timing, nature imagery, vows, rings and officiant cues for outdoor celebrations."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T00:17:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Micro Wedding Ceremony"
 description: "Officiating a micro wedding ceremony? Make a tiny guest list feel intentional and luxurious with intimate wording, guest participation, and unhurried pacing."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T17:34:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

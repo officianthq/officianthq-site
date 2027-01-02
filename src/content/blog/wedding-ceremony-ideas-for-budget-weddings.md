@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Ideas for Budget Weddings"
 description: "Wedding ceremony ideas for budget weddings that feel rich, not cheap: friend officiants, meaningful rituals, free venues, and smart places to save."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T00:17:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

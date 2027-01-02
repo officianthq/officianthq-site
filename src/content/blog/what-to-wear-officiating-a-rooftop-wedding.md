@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Rooftop Wedding"
 description: "What to wear officiating a rooftop wedding, covering wind, sun, city formality, safe shoes, colors that photograph well and a backup layer plan."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T02:50:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

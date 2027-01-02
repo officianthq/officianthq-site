@@ -1,7 +1,7 @@
 ---
 title: "Unity Cross: Ideas for Small Weddings"
 description: "Unity cross ideas for small weddings: intimate ways to assemble the cross, involve family, choose readings and place the ritual in a short ceremony."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T00:17:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

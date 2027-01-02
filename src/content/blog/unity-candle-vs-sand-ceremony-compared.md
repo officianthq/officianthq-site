@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle vs Sand Ceremony Compared"
 description: "Unity candle vs sand ceremony: compare symbolism, wind and venue limits, keepsakes, kids and blended families to pick the ritual that fits your day."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T00:17:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

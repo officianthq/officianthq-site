@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With a Dog Involved"
 description: "Officiating a wedding with a dog involved? Plan the dog's role, handler, and exit, and write pet-inclusive wording that keeps everyone joyful and relaxed."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T20:46:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

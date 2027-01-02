@@ -1,7 +1,7 @@
 ---
 title: "Spring Wedding Ceremony Script: Fresh Wording for the Season"
 description: "A spring wedding ceremony script with fresh seasonal wording for the welcome, readings, vows, ring exchange, pronouncement, and joyful closing."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T22:12:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

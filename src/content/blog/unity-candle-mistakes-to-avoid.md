@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle: Mistakes to Avoid"
 description: "Unity candle mistakes to avoid, from wind and wicks to placement, timing and wording, so the ritual stays calm, visible and meaningful for officiants."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T23:58:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

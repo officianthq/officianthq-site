@@ -1,7 +1,7 @@
 ---
 title: "Humanist Wedding Ceremony Script: Meaningful, Non-Religious Wording"
 description: "A complete humanist wedding ceremony script with warm, non-religious wording: welcome, love story, vows, ring exchange, and pronouncement you can adapt."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T14:44:00Z
 updatedDate: 2027-01-04
 category: scripts-wording
 product: scripts

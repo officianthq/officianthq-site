@@ -17,7 +17,7 @@ const { Content } = await render(post);
 const catName = CATEGORIES[post.data.category];
 const heroImage = getImage(post.id);
 const pubLabel = post.data.pubDate.toLocaleDateString("en-US", {
-  weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
+  weekday: "long", year: "numeric", month: "long", day: "numeric", timeZone: "America/New_York",
 });
 ---
 <Base title={`[Preview] ${post.data.title} — ${SITE_NAME}`} description={post.data.description} noindex={true} ogImage={heroImage?.url}>

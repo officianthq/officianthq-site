@@ -1,7 +1,7 @@
 ---
 title: "Salt Covenant: Step-by-Step Guide"
 description: "A salt covenant step-by-step guide for officiants: supplies, setup, exact wording, timing, outdoor tips, and how the couple mixes and keeps the salt."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T22:22:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

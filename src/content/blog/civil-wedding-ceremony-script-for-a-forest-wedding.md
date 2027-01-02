@@ -1,7 +1,7 @@
 ---
 title: "Civil Wedding Ceremony Script for a Forest Wedding"
 description: "A complete civil wedding ceremony script for a forest wedding, with secular wording, vows, ring exchange, pronouncement, and outdoor delivery tips."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T12:26:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

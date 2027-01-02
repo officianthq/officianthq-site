@@ -1,7 +1,7 @@
 ---
 title: "Friend or Professional Officiant: Which to Choose"
 description: "Friend or professional officiant? Compare cost, personalization, legal confidence and reliability so you can choose the right person for your ceremony."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T13:05:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

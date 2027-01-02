@@ -1,7 +1,7 @@
 ---
 title: "Declaration of Intent: Traditional and Modern Wording"
 description: "Declaration of intent wording in traditional and modern styles, with the exact questions to ask each partner and tips for a clear, confident I do."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T13:05:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle vs Sand Ceremony: Which Fits Your Wedding?"
 description: "Unity candle vs sand ceremony compared: meaning, cost, outdoor reliability, keepsakes, and wording, so you can choose the ritual that fits your day."
-pubDate: 2027-01-03
+pubDate: 2027-01-04T01:24:00Z
 updatedDate: 2027-01-03
 category: ceremony-planning
 product: scripts

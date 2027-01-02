@@ -1,7 +1,7 @@
 ---
 title: "Foot Washing: Step-by-Step Guide"
 description: "Foot washing step by step for wedding officiants: supplies, setup, exact wording, timing, and how to keep this humble unity ritual graceful."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T14:02:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

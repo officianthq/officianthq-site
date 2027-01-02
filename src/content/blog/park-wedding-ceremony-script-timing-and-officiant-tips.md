@@ -1,7 +1,7 @@
 ---
 title: "Park Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Park wedding ceremony script, timing and officiant tips: permits, sound, shade, public-space etiquette, and wording for an open-air celebration."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T20:26:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

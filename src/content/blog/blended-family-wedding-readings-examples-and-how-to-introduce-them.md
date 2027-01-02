@@ -1,7 +1,7 @@
 ---
 title: "Blended Family Wedding Readings: Examples and How to Introduce Them"
 description: "Blended family wedding readings with inclusive original examples, child-friendly wording, and introductions that honor every household member."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T11:10:00Z
 updatedDate: 2027-01-16
 category: "vows-readings"
 product: scripts

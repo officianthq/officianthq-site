@@ -1,7 +1,7 @@
 ---
 title: "Closing Words for a Wedding Ceremony"
 description: "Closing words for a wedding ceremony, from blessings and charges to joyful send-offs, placed before the pronouncement for a memorable ending."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T12:07:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

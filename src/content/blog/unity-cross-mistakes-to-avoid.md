@@ -1,7 +1,7 @@
 ---
 title: "Unity Cross: Mistakes to Avoid"
 description: "Unity cross mistakes to avoid: assembly order, peg and pin problems, rehearsal fixes, and calm officiant wording for this Christian unity ritual."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T23:58:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Restaurant Wedding Ceremony Script: Intimate Wording for Small Spaces"
 description: "A restaurant wedding ceremony script with intimate wording for private dining rooms, small guest lists, tight spaces, and a smooth move into dinner."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T21:08:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

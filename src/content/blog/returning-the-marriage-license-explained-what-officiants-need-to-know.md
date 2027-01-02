@@ -1,7 +1,7 @@
 ---
 title: "Returning the Marriage License Explained: What Officiants Need to Know"
 description: "Returning the marriage license explained for officiants: who files it, deadlines in general, copies, common errors, and confirming rules with your clerk."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T21:24:00Z
 updatedDate: 2027-01-18
 category: legal-ordination
 product: checklist

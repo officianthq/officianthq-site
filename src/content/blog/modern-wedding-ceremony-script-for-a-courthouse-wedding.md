@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Ceremony Script for a Courthouse Wedding"
 description: "A modern wedding ceremony script for a courthouse wedding: short welcome, vows, rings and pronouncement wording that fits appointments and small guest lists."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T17:14:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

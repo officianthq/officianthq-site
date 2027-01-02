@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle Script and Wording Examples"
 description: "This unity candle script and wording examples cover who lights the tapers, what to say, and how to protect the flame at indoor or outdoor weddings."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T00:36:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

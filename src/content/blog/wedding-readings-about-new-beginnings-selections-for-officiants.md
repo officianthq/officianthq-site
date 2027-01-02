@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About New Beginnings: Selections for Officiants"
 description: "Wedding readings about new beginnings for officiants: original selections on fresh starts, hope, and the road ahead, with introduction wording."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T01:53:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

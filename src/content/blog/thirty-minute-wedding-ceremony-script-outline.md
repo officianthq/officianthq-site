@@ -1,7 +1,7 @@
 ---
 title: "Thirty-Minute Wedding Ceremony Script Outline"
 description: "A thirty-minute wedding ceremony script outline with timed sections, two readings, a unity ritual, and notes on keeping a longer ceremony engaging."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T21:43:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

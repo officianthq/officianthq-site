@@ -1,7 +1,7 @@
 ---
 title: "Backyard Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Backyard wedding ceremony script, timing and officiant tips: flow, sound, shade, neighbor-friendly planning, and wording that fits a home celebration."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T11:29:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

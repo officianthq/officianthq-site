@@ -1,7 +1,7 @@
 ---
 title: "Secular Wedding Ceremony Script for a Barn Wedding"
 description: "A secular wedding ceremony script for a barn wedding: warm, non-religious wording that fits timber, string lights, and a couple who want it real."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T20:26:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

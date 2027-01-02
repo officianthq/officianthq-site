@@ -1,7 +1,7 @@
 ---
 title: "Desert Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Desert wedding ceremony script and timing tips for officiants, with heat-smart pacing, shade, water, windproof pages and a golden-hour order of service."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T12:46:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

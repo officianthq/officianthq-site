@@ -1,7 +1,7 @@
 ---
 title: "Jewish Wedding Ceremony Traditions Explained"
 description: "Learn Jewish wedding ceremony traditions, from chuppah and ketubah to the seven blessings and breaking the glass, with notes on when a rabbi should lead."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T17:14:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

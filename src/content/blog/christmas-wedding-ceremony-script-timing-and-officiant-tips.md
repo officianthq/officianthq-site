@@ -4,8 +4,7 @@ title: "Christmas Wedding Ceremony: Script, Timing and Officiant Tips"
 
 description: "Christmas wedding ceremony script, timing and officiant tips: weaving the season in gracefully, candlelight, readings, and holiday logistics to plan for."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T11:48:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

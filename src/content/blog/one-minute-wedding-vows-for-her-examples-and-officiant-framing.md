@@ -1,7 +1,7 @@
 ---
 title: "One-Minute Wedding Vows for Her: Examples and Officiant Framing"
 description: "One-minute wedding vows for her: short, complete examples around 130 words, plus officiant framing that makes a brief vow feel full and intentional."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T20:26:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

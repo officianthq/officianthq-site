@@ -1,7 +1,7 @@
 ---
 title: "Complete Wedding Ceremony Script Example, Start to Finish"
 description: "A complete wedding ceremony script example from welcome to pronouncement, with timing notes and wording you can adapt for a first-time officiant."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T11:32:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

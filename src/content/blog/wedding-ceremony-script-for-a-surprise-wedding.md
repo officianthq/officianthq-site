@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for a Surprise Wedding"
 description: "A wedding ceremony script for a surprise wedding, with the reveal announcement, guest guidance, and a full short script for couples marrying their party guests."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T23:38:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

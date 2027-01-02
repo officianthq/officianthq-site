@@ -1,7 +1,7 @@
 ---
 title: "How to Lead a Rehearsal: Officiant Tips That Work"
 description: "How to lead a wedding rehearsal as officiant, with a 30-minute run order, processional cues, ring handoff, license check and calm crowd control."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T15:38:00Z
 updatedDate: 2027-01-15
 category: nerves-delivery
 product: checklist

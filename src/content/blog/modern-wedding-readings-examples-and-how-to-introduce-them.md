@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Readings: Examples and How to Introduce Them"
 description: "Modern wedding readings: examples and how to introduce them, with original short readings, framing lines, and tips for choosing a reader who shines."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T17:53:00Z
 updatedDate: 2027-01-19
 category: "vows-readings"
 product: scripts

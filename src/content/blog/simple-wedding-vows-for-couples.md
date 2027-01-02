@@ -1,7 +1,7 @@
 ---
 title: "Simple Wedding Vows for Couples Who Want It Short"
 description: "Simple wedding vows for couples who want it short: clear examples under a minute, repeat-after-me options, and tips to keep short vows meaningful."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T16:52:00Z
 updatedDate: 2027-01-08
 category: "vows-readings"
 product: scripts

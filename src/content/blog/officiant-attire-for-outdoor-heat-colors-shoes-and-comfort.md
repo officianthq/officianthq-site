@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Outdoor Heat: Colors, Shoes and Comfort"
 description: "Officiant attire for outdoor heat: breathable fabrics, colors that hide sweat, shoes for grass and sand, and comfort tricks for summer ceremonies."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T18:31:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Repeat-After-Me Wedding Vows: 10 Scripts for Officiants"
 description: "Repeat-after-me wedding vows made simple: 10 ready-to-read scripts for officiants, plus chunking, pacing, and delivery tips for nervous couples."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T19:00:00Z
 updatedDate: 2027-01-06
 category: "vows-readings"
 product: scripts

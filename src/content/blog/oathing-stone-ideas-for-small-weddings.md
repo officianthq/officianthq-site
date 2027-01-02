@@ -1,7 +1,7 @@
 ---
 title: "Oathing Stone: Ideas for Small Weddings"
 description: "Oathing stone ideas for small weddings: Celtic-inspired vow ritual explained, officiant wording, guest stone variations, and keepsake tips today."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T16:36:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

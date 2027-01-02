@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Ceremony Script for a Backyard Wedding"
 description: "A romantic backyard wedding ceremony script with full officiant wording, vows, ring exchange and timing tips for an intimate garden celebration at home."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T22:02:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

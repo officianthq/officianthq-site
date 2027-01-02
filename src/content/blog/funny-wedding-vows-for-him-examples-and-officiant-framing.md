@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Vows for Him: Examples and Officiant Framing"
 description: "Funny wedding vows for him with original examples, officiant framing, joke rules and delivery tips that keep the room laughing and the promises real."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T13:24:00Z
 updatedDate: 2027-01-16
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Handfasting Wording for a Modern Ceremony"
 description: "Modern handfasting wording with a full script, cord-color ideas, and tying steps a first-time officiant can rehearse and deliver with confidence."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T15:00:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

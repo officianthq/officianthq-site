@@ -1,7 +1,7 @@
 ---
 title: "Officiant Stage Fright: Practical Fixes"
 description: "Officiant stage fright has practical fixes: shrink the audience in your mind, anchor your body, mark your script, and plan recoveries before the day."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T19:29:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

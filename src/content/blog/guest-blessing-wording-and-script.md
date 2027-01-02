@@ -1,7 +1,7 @@
 ---
 title: "Guest Blessing: Wording and Script"
 description: "Guest blessing wording and a ready script for officiants: a warm call-and-response, secular and faith-friendly versions, and timing tips that keep it smooth."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T15:00:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

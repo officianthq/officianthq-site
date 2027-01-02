@@ -1,7 +1,7 @@
 ---
 title: "How to Coordinate With the Wedding Planner: Officiant Tips That Work"
 description: "Coordinate with the wedding planner as officiant: timelines, cues, rehearsal roles and day-of communication that keep the ceremony calm and on time."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T16:17:00Z
 updatedDate: 2027-01-17
 category: nerves-delivery
 product: checklist

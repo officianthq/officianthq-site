@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Modern wedding vows for the groom: fresh, equal-partnership examples plus officiant framing that keeps the ceremony relaxed, clear, and personal."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T17:34:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

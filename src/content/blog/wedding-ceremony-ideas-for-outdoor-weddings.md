@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Ideas for Outdoor Weddings"
 description: "Wedding ceremony ideas for outdoor weddings: unity rituals, readings, guest participation and officiant tips for gardens, beaches, forests and fields."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T00:55:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

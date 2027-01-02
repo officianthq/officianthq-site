@@ -1,7 +1,7 @@
 ---
 title: "Declaration of Intent Wording: Romantic Examples for Officiants"
 description: "Declaration of intent wording with romantic examples for officiants, plus guidance on legal clarity, pacing, and where the declaration sits in the ceremony."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T12:46:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

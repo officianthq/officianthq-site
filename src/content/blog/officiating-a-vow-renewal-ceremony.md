@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Vow Renewal Ceremony"
 description: "Officiating a vow renewal ceremony? Celebrate years of marriage with renewed promises, family participation, and wording honoring the life already built."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T19:48:00Z
 updatedDate: 2027-01-16
 category: "vows-readings"
 product: bundle

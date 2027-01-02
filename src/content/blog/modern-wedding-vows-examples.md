@@ -1,7 +1,7 @@
 ---
 title: "Modern Wedding Vows: 15 Fresh Examples for Today's Couples"
 description: "Modern wedding vows made simple: 15 fresh, original examples for romantic, short, funny, and equal-partnership ceremonies, plus tips to personalize them."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T15:48:00Z
 updatedDate: 2027-01-04
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Religious Wedding"
 description: "An officiant speech template for a religious wedding: opening prayer, scripture, vows, rings, and blessing wording with respectful, tradition-aware guidance."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T18:50:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

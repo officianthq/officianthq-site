@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for a Fall Wedding"
 description: "Choose officiant attire for a fall wedding with autumn colors, versatile layers for shifting temperatures, and shoes ready for leaves, lawns, and early sunsets."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T17:34:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

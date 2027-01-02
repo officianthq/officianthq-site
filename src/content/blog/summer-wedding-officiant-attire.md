@@ -1,7 +1,7 @@
 ---
 title: "Summer Wedding Officiant Attire: Stay Cool, Look Sharp"
 description: "Summer wedding officiant attire that keeps you cool and polished, with fabric, color, and shoe choices for beach, garden, and barn ceremonies."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T20:04:00Z
 updatedDate: 2027-01-09
 category: ceremony-planning
 product: bundle

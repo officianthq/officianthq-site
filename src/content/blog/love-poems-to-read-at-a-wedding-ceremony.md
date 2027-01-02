@@ -1,7 +1,7 @@
 ---
 title: "Love Poems to Read at a Wedding Ceremony"
 description: "Discover love poems to read at a wedding ceremony, from Shakespeare and Browning to Dickinson and Whitman, with lengths, themes, and delivery guidance."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T16:17:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

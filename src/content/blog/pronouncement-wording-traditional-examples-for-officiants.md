@@ -1,7 +1,7 @@
 ---
 title: "Pronouncement Wording: Traditional Examples for Officiants"
 description: "Pronouncement wording with traditional examples for officiants: dignified lines, correct name order, and delivery tips for the ceremony's joyful peak."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T21:24:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

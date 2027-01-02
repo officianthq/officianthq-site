@@ -1,7 +1,7 @@
 ---
 title: "Hindu Wedding Ceremony Traditions: An Officiant Guide"
 description: "Hindu wedding ceremony traditions explained for officiants, including mandap, varmala, sacred fire, saptapadi, family roles, and respectful guidance."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T13:43:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

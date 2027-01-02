@@ -1,7 +1,7 @@
 ---
 title: "Ring Warming Ceremony Wording for Guests"
 description: "Ring warming ceremony wording for guests, with clear instructions for passing the rings safely, timing guidance, and options for large guest lists."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T22:02:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

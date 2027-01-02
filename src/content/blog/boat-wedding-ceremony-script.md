@@ -1,7 +1,7 @@
 ---
 title: "Boat Wedding Ceremony Script: Wording for Weddings on the Water"
 description: "Boat wedding ceremony script with nautical wording, safety and sound tips, license notes, and a full order of service for weddings on the water."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T12:36:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

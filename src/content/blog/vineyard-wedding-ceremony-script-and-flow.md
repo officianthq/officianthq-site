@@ -1,7 +1,7 @@
 ---
 title: "Vineyard Wedding Ceremony Script and Flow"
 description: "A vineyard wedding ceremony script and flow for friend officiants, with harvest-season wording, golden timing, and an elegant 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T00:55:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

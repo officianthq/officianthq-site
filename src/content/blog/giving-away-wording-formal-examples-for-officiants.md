@@ -1,7 +1,7 @@
 ---
 title: "Giving Away Wording: Formal Examples for Officiants"
 description: "Giving away wording with formal examples for officiants, including traditional, both-parents, and modern blessing alternatives that honor family with grace."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T13:43:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Vow Introduction Wording: Formal Examples for Officiants"
 description: "Vow introduction wording with formal examples for officiants, delivery guidance, transitions for personal or traditional vows, and common mistakes."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T01:14:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

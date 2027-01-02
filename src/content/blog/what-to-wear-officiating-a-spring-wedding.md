@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Spring Wedding"
 description: "What to wear officiating a spring wedding: colors, fabrics, layers, and shoes for changeable weather, gardens, and ballrooms, without upstaging the couple."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T02:12:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "First Kiss Announcement Wording for Officiants"
 description: "First kiss announcement wording for officiants, with classic, modern, and light lines, plus staging tips so the moment photographs beautifully."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T11:32:00Z
 updatedDate: 2027-01-09
 category: scripts-wording
 product: scripts

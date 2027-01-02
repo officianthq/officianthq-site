@@ -1,7 +1,7 @@
 ---
 title: "Time Capsule: How to Introduce It"
 description: "How to introduce a wedding time capsule: officiant wording, what couples seal inside, when to open it, and how guests can add notes of their own."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T23:38:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

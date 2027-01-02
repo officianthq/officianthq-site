@@ -1,7 +1,7 @@
 ---
 title: "Ring Exchange Wording: Traditional and Modern"
 description: "Ring exchange wording in traditional and modern styles, with exact lines for placing each ring, handling fumbles, and including children step by step."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T22:22:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

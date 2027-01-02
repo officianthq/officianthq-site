@@ -1,7 +1,7 @@
 ---
 title: "Short Wedding Ceremony Script for a Home Wedding"
 description: "A short wedding ceremony script for a home wedding: complete warm wording, timing, room setup and officiant tips for an intimate living-room celebration."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T22:41:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

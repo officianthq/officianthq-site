@@ -1,7 +1,7 @@
 ---
 title: "Colors to Avoid as a Wedding Officiant (and What to Wear Instead)"
 description: "Learn which colors to avoid as a wedding officiant, from white and bridesmaid shades to neon, plus flattering neutrals to wear instead with confidence."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T11:32:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: checklist

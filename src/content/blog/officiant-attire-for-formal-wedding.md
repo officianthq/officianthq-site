@@ -1,7 +1,7 @@
 ---
 title: "Formal Wedding Officiant Attire Guide"
 description: "Formal wedding officiant attire guide covering black tie, suits, gowns, colors, and shoes so you match the ceremony without upstaging the couple."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T15:48:00Z
 updatedDate: 2027-01-09
 category: ceremony-planning
 product: bundle

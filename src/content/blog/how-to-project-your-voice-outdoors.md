@@ -1,7 +1,7 @@
 ---
 title: "How to Project Your Voice Outdoors"
 description: "How to project your voice outdoors as an officiant: breath support, pacing, positioning, and wind tricks so back-row guests hear every word clearly."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T15:38:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

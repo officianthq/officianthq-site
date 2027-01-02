@@ -1,7 +1,7 @@
 ---
 title: "Pagan and Christian Interfaith Ceremony Guide for Officiants"
 description: "A Pagan and Christian interfaith ceremony guide for officiants, with handfasting, scripture, nature symbolism, family concerns and respectful wording."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T20:46:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

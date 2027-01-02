@@ -1,7 +1,7 @@
 ---
 title: "Blending Paint Unity Ceremony Wording"
 description: "Blending paint unity ceremony wording for pouring or brushing two colors into one artwork, with mess control, color testing, and drying guidance."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T11:48:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

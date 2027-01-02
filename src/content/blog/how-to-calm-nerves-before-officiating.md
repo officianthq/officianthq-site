@@ -1,7 +1,7 @@
 ---
 title: "How to Calm Nerves Before Officiating"
 description: "Learn how to calm nerves before officiating with a simple night-before plan, breathing reset, rehearsal habits, and calm first-minute delivery tips."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T14:41:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

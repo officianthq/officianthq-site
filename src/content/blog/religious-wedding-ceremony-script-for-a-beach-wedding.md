@@ -1,7 +1,7 @@
 ---
 title: "Religious Wedding Ceremony Script for a Beach Wedding"
 description: "A religious wedding ceremony script for a beach wedding, blending prayer and scripture with practical wording for wind, waves, and outdoor guests."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T22:02:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

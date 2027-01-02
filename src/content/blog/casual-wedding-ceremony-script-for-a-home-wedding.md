@@ -1,7 +1,7 @@
 ---
 title: "Casual Wedding Ceremony Script for a Home Wedding"
 description: "A casual wedding ceremony script for a home wedding, with relaxed full wording, small-space staging, neighbor-friendly logistics, and officiant tips."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T12:46:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

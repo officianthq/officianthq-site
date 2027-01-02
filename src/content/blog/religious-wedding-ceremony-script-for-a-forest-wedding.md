@@ -1,7 +1,7 @@
 ---
 title: "Religious Wedding Ceremony Script for a Forest Wedding"
 description: "A religious wedding ceremony script for a forest wedding: scripture, prayer, vows and blessing wording that honors faith and nature with practical outdoor tips."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T21:43:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

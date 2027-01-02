@@ -4,8 +4,7 @@ title: "How to Announce the Reception Transition: Officiant Tips That Work"
 
 description: "How to announce the reception transition as officiant: exact wording for cocktail hour, photos, room flips, and sending guests exactly where they need to go."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T14:02:00Z
 updatedDate: 2027-01-12
 
 category: nerves-delivery

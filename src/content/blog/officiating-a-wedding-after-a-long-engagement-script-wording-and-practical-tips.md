@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding After a Long Engagement: Script, Wording and Practical Tips"
 description: "Officiating a wedding after a long engagement: script wording that celebrates patience without teasing, plus practical tips for the big day."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T19:48:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

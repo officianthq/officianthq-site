@@ -1,7 +1,7 @@
 ---
 title: "Irish Wedding Traditions for Officiants"
 description: "Learn Irish wedding traditions for officiants, from Claddagh rings and handfasting to blessings, music and the reception celebration, explained with warmth."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T16:36:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

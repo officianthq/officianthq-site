@@ -1,7 +1,7 @@
 ---
 title: "Love Letter Box: How to Introduce It"
 description: "How to introduce a love letter box ceremony: officiant script, what goes inside, when to open it, wine box variations, rehearsal tips, and cues."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T15:38:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

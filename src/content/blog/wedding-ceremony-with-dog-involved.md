@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony With a Dog Involved: Roles and Wording"
 description: "Plan a wedding ceremony with a dog involved: sweet roles, exact officiant wording, rehearsal tips, and a calm backup plan for the big moment."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T22:12:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: scripts

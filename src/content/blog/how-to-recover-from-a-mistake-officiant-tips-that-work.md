@@ -4,8 +4,7 @@ title: "How to Recover From a Mistake: Officiant Tips That Work"
 
 description: "How to recover from a mistake while officiating: the pause-smile-continue method, fixes for wrong names and dropped rings, and keeping the room with you."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T14:22:00Z
 updatedDate: 2027-01-12
 
 category: nerves-delivery

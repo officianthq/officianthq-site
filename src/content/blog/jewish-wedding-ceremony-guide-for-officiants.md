@@ -1,7 +1,7 @@
 ---
 title: "Jewish Wedding Ceremony Guide for Friend Officiants"
 description: "A Jewish wedding ceremony guide for friend officiants explaining the chuppah, ketubah, rabbi roles, blessings, and respectful friend support."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T19:00:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: bundle

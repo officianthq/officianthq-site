@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Commitment: Selections for Officiants"
 description: "Wedding readings about commitment for officiants: how to choose selections on promise and perseverance, introduction wording, and pairing readings with vows."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T01:34:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

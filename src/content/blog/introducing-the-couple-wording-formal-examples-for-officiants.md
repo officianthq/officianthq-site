@@ -1,7 +1,7 @@
 ---
 title: "Introducing the Couple Wording: Formal Examples for Officiants"
 description: "Formal wording for introducing the couple as officiant: pronouncement and presentation examples, name order, and handling titles with grace."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T15:19:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

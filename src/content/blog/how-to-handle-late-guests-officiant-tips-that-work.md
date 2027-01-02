@@ -1,7 +1,7 @@
 ---
 title: "How to Handle Late Guests: Officiant Tips That Work"
 description: "How to handle late guests as an officiant: start-time decisions, graceful announcements, seating stragglers quietly and protecting the ceremony flow."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T15:00:00Z
 updatedDate: 2027-01-11
 category: nerves-delivery
 product: checklist

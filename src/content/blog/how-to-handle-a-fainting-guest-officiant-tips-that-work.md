@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Fainting Guest: Officiant Tips That Work"
 description: "How to handle a fainting guest as officiant, with calm pause wording, safety steps, when to call for help, and how to resume the ceremony gracefully."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T15:19:00Z
 updatedDate: 2027-01-15
 category: nerves-delivery
 product: checklist

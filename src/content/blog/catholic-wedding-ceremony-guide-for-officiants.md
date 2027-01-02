@@ -1,7 +1,7 @@
 ---
 title: "Catholic Wedding Ceremony Guide for Friend Officiants"
 description: "A Catholic wedding ceremony guide for friend officiants explaining priest and deacon roles, Mass versus ceremony, and respectful support."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T12:36:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a 30-Minute Ceremony: Order and Timing"
 description: "Wedding ceremony outline for a 30-minute ceremony: exact order and timing for processional, readings, vows, rings, unity ritual, and pronouncement."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T00:36:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

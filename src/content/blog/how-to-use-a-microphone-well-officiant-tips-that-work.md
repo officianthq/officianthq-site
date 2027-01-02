@@ -1,7 +1,7 @@
 ---
 title: "How to Use a Microphone Well: Officiant Tips That Work"
 description: "How to use a microphone well as a wedding officiant: placement, distance, sound checks, handheld and lavalier tips, and calm fixes for feedback."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T15:38:00Z
 updatedDate: 2027-01-18
 category: nerves-delivery
 product: checklist

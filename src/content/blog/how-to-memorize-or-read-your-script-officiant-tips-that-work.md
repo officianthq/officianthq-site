@@ -1,7 +1,7 @@
 ---
 title: "How to Memorize or Read Your Script: Officiant Tips That Work"
 description: "Memorize or read your officiant script? Practical tips on binder setup, eye contact, rehearsal drills and recovering gracefully when you lose your place."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T16:17:00Z
 updatedDate: 2027-01-13
 category: nerves-delivery
 product: checklist

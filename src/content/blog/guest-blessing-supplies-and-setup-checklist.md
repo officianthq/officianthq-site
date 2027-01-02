@@ -1,7 +1,7 @@
 ---
 title: "Guest Blessing: Supplies and Setup Checklist"
 description: "Guest blessing supplies and setup checklist: stones, cards, cords, and stations, with quantities, placement, and officiant cues for a smooth ceremony moment."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T14:22:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

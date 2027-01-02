@@ -1,7 +1,7 @@
 ---
 title: "Summer Wedding Ceremony Tips for Officiants: Heat, Sun, and Timing"
 description: "Summer wedding ceremony tips for officiants: beat heat and glare, time the ceremony well, keep guests comfortable, and protect your voice, script, and timing."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T19:00:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Officiating an Older Couple: Script, Wording and Practical Tips"
 description: "Officiating an older couple with warm script wording, seating and hearing tips, family sensitivity, and vows that honor a full life already lived."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T19:29:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

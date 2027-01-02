@@ -1,7 +1,7 @@
 ---
 title: "Blessing Wording: Modern Examples for Officiants"
 description: "Blessing wording with modern examples for officiants, including secular, interfaith and closing blessings that feel warm without sounding dated."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T11:29:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

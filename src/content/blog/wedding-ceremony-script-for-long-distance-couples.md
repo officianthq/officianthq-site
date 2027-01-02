@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for Long-Distance Couples"
 description: "A wedding ceremony script for long-distance couples, honoring time zones, goodbyes, and reunions with heartfelt vows about finally sharing one home together."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T00:36:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Military Wedding Ceremony Script: Traditions, Wording, and Honors"
 description: "A military wedding ceremony script with respectful wording, saber arch and uniform guidance, honors to include, and how to coordinate with the couple."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T16:52:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

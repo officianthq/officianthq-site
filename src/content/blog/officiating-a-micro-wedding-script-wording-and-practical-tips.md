@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Micro Wedding: Script, Wording and Practical Tips"
 description: "Officiating a micro wedding: script, wording, and practical tips for intimate ceremonies with a handful of guests, clear staging, and outsized emotion."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T19:29:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

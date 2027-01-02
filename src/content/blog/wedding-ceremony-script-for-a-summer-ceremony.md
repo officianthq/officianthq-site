@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for a Summer Ceremony"
 description: "A wedding ceremony script for a summer ceremony with bright welcome wording, short vows, ring exchange lines and heat-smart officiant timing tips."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T01:34:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

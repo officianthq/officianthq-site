@@ -1,7 +1,7 @@
 ---
 title: "What to Say When Guests Are Late: Officiant Scripts That Buy Time"
 description: "What to say when guests are late to the ceremony: calm, kind officiant scripts that buy time, settle seated guests, and keep the start on track."
-pubDate: 2027-01-03
+pubDate: 2027-01-04T02:28:00Z
 updatedDate: 2027-01-03
 category: nerves-delivery
 product: scripts

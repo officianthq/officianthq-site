@@ -1,7 +1,7 @@
 ---
 title: "5-Minute Wedding Ceremony Script: The Complete Short Version"
 description: "A complete 5-minute wedding ceremony script with timed sections: welcome, vows, rings, and pronouncement, plus tips for keeping a short ceremony warm."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T12:36:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

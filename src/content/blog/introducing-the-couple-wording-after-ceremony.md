@@ -1,7 +1,7 @@
 ---
 title: "Introducing the Couple After the Ceremony: Wording"
 description: "Introducing the couple after the ceremony wording for every name choice, from Mr. and Mrs. to first names only, plus recessional cues that work."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T14:44:00Z
 updatedDate: 2027-01-09
 category: scripts-wording
 product: scripts

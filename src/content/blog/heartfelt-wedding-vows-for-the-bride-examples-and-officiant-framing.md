@@ -1,7 +1,7 @@
 ---
 title: "Heartfelt Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Heartfelt wedding vows for the bride, with original examples, gentle officiant framing lines, and delivery tips for a first-time friend officiant."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T14:22:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

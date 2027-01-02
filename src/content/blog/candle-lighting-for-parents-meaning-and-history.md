@@ -1,7 +1,7 @@
 ---
 title: "Candle Lighting for Parents: Meaning and History"
 description: "Candle lighting for parents at weddings: what it means, where the tradition came from, and how officiants introduce it with warmth and clarity."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T12:26:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

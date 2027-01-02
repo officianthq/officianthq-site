@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Vows for Her: Classic Wording"
 description: "Traditional wedding vows for her in classic wording: timeless options, what each phrase means, and respectful ways to personalize without losing the feel."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T23:00:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

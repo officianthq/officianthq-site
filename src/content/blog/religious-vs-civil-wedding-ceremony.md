@@ -1,7 +1,7 @@
 ---
 title: "Religious vs Civil Wedding Ceremony"
 description: "Religious vs civil wedding ceremony: compare meaning, officiants, venue rules, readings and legal steps so you can choose a ceremony that honors your beliefs."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T21:05:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

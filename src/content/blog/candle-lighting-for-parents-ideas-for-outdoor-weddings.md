@@ -1,7 +1,7 @@
 ---
 title: "Candle Lighting for Parents: Ideas for Outdoor Weddings"
 description: "Candle lighting for parents at outdoor weddings: windproof ideas, LED alternatives, officiant wording, honoring living and deceased parents with care."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T11:29:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Marriage License Witness Rules Explained: What Officiants Need to Know"
 description: "Marriage license witness rules explained for officiants, including who can witness, signing order, elopement planning, and clerk confirmation tips."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T15:58:00Z
 updatedDate: 2027-01-16
 category: legal-ordination
 product: checklist

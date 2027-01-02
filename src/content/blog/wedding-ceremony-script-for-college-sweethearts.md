@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for College Sweethearts"
 description: "A wedding ceremony script for college sweethearts, with a campus love story, playful but heartfelt vows, and wording that honors growing up together."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T23:58:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

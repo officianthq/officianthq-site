@@ -1,7 +1,7 @@
 ---
 title: "Anniversary Box: Wording and Script"
 description: "Anniversary box wording and a ready-to-adapt script, with what to seal inside, when to open it, and setup tips for a calm, meaningful unity moment."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T11:10:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Rooftop Wedding Ceremony Script and Logistics"
 description: "A rooftop wedding ceremony script with city-view wording, wind and sound logistics, guest flow tips, and a weather backup plan for officiants."
-pubDate: 2027-01-10
+pubDate: 2027-01-11T00:20:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

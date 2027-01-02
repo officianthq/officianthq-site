@@ -1,7 +1,7 @@
 ---
 title: "Vow Renewal Wedding Ceremony Script for a Mountain Wedding"
 description: "A vow renewal ceremony script for a mountain wedding: reflective wording for couples marking years together, adapted for altitude and weather."
-pubDate: 2027-01-11
+pubDate: 2027-01-12T00:17:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

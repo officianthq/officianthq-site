@@ -1,7 +1,7 @@
 ---
 title: "How to End the Ceremony Smoothly: Officiant Tips That Work"
 description: "How to end the ceremony smoothly as an officiant: pronouncement, kiss, recessional directions, license signing and a clean handoff to the reception."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T14:41:00Z
 updatedDate: 2027-01-11
 category: nerves-delivery
 product: checklist

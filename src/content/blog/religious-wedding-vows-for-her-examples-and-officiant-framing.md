@@ -1,7 +1,7 @@
 ---
 title: "Religious Wedding Vows for Her: Examples and Officiant Framing"
 description: "Religious wedding vows for her: reverent original examples rooted in faith, scripture-friendly framing, and officiant guidance for sacred ceremonies."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T21:05:00Z
 updatedDate: 2027-01-18
 category: "vows-readings"
 product: scripts

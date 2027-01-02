@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Friendship and Love"
 description: "Explore wedding readings about friendship and love, from public-domain poems to original pieces for partners who are also best friends, with delivery tips."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T00:36:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

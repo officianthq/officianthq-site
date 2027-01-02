@@ -1,7 +1,7 @@
 ---
 title: "Poetic Wedding Vows for Each Other: Examples and Officiant Framing"
 description: "Poetic wedding vows for each other, with original lyrical examples for both partners, pacing tips, and officiant framing that lets imagery breathe."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T20:46:00Z
 updatedDate: 2027-01-19
 category: "vows-readings"
 product: scripts

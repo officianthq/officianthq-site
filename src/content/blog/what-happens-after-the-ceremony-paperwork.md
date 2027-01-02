@@ -1,7 +1,7 @@
 ---
 title: "What Happens After the Ceremony: Paperwork"
 description: "What happens after the ceremony: paperwork steps for officiants and couples, from signing and filing the license to certified copies and name-change updates."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T02:31:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

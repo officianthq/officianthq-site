@@ -1,7 +1,7 @@
 ---
 title: "Moment of Silence Wording: Religious Examples for Officiants"
 description: "Religious moment of silence wording for wedding officiants: prayerful introductions, remembrance lines and closings that honor loved ones with reverence."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T17:53:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

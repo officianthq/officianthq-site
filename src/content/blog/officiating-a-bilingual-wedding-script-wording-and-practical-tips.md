@@ -4,8 +4,7 @@ title: "Officiating a Bilingual Wedding: Script, Wording and Practical Tips"
 
 description: "Officiating a bilingual wedding: how to weave two languages through the ceremony, work with a translator, and keep every guest included and oriented."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T17:14:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

@@ -1,7 +1,7 @@
 ---
 title: "Civil Wedding Ceremony Script for a Beach Wedding"
 description: "A civil wedding ceremony script for a beach wedding, with secular wording, tide and wind practicalities, and a relaxed fifteen-minute structure."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T11:48:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

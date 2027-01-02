@@ -1,7 +1,7 @@
 ---
 title: "Heartfelt Wedding Vows: 12 Examples That Feel Personal"
 description: "Heartfelt wedding vows examples that sound personal, not copied: 12 original options plus a simple formula to make any of them truly yours — start here today."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T12:36:00Z
 updatedDate: 2027-01-08
 category: "vows-readings"
 product: scripts

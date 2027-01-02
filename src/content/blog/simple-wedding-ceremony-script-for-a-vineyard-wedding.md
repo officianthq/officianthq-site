@@ -1,7 +1,7 @@
 ---
 title: "Simple Wedding Ceremony Script for a Vineyard Wedding"
 description: "A simple wedding ceremony script for a vineyard wedding: clean, unhurried wording that lets the rows, light, and couple do the heavy lifting."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T22:22:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

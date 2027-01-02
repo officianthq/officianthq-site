@@ -1,7 +1,7 @@
 ---
 title: "Wine Box: Ideas for Small Weddings"
 description: "Wine box ideas for small weddings: intimate unity ceremony variations, letter wording, setup tips, and officiant script lines for a cozy celebration."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T02:50:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

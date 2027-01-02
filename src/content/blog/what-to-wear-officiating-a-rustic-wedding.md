@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Rustic Wedding"
 description: "What to wear officiating a rustic wedding: barn and farm-appropriate colors, fabrics and footwear that look polished without looking overdressed."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T02:31:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

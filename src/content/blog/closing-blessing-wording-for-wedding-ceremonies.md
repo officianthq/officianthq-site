@@ -1,7 +1,7 @@
 ---
 title: "Closing Blessing Wording for Wedding Ceremonies: 12 Examples"
 description: "Closing blessing wording for wedding ceremonies, with 12 original examples for religious, secular, interfaith, short, and joyful celebrations to read aloud."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T11:32:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

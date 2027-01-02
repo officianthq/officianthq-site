@@ -1,7 +1,7 @@
 ---
 title: "What to Bring on the Wedding Day"
 description: "What to bring on the wedding day as an officiant: script copies, license plan, pen, water, tissues, backup outfit items, and small emergency supplies."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T02:12:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

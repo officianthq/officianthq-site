@@ -1,7 +1,7 @@
 ---
 title: "20-Minute Wedding Ceremony Script: The Full-Length Guide"
 description: "A 20-minute wedding ceremony script with an exact timing breakdown, sample wording for every section, and pacing tips for first-time officiants."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T20:04:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

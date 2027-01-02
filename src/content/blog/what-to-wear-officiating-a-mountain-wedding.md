@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Mountain Wedding"
 description: "What to wear officiating a mountain wedding: layers, footwear, colors, and weather-proof polish so you look right and stay comfortable at altitude."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T02:31:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

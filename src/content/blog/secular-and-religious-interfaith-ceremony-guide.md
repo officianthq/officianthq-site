@@ -1,7 +1,7 @@
 ---
 title: "Secular and Religious Interfaith Ceremony Guide"
 description: "Plan a secular and religious interfaith ceremony where one partner's faith and the other's humanist values both feel honored, without forcing either to pretend."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T22:22:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Ceremony Timing Calculator: A Practical Guide for Officiants"
 description: "Ceremony timing calculator guide for officiants, with minutes per section, word-count math, rehearsal timing, and buffers for a smooth wedding flow."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T12:07:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: checklist

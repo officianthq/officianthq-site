@@ -1,7 +1,7 @@
 ---
 title: "Microphone Tips for Wedding Officiants"
 description: "Microphone tips for wedding officiants: handheld vs lavalier, sound checks, distance, wind, vow handoffs, and avoiding feedback during the ceremony."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T17:34:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

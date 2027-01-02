@@ -1,7 +1,7 @@
 ---
 title: "How to Introduce the Vows: Officiant Wording"
 description: "How to introduce the vows with officiant wording for personal, traditional, and repeat-after-me vows, plus cues that keep the moment calm with confidence."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T15:58:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

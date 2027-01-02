@@ -1,7 +1,7 @@
 ---
 title: "Boat Wedding Ceremony Script and Flow"
 description: "A boat wedding ceremony script and flow for friend officiants, with motion-aware wording, captain coordination, and a compact 15-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T12:07:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

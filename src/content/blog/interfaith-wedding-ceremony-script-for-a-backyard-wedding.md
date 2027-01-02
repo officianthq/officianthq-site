@@ -1,7 +1,7 @@
 ---
 title: "Interfaith Wedding Ceremony Script for a Backyard Wedding"
 description: "An interfaith wedding ceremony script for a backyard wedding, with full wording, two-tradition structure, family blessings, vows, rings and timing."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T15:00:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

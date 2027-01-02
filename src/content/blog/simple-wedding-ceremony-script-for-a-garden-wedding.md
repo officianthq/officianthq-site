@@ -1,7 +1,7 @@
 ---
 title: "Simple Wedding Ceremony Script for a Garden Wedding"
 description: "A simple wedding ceremony script for a garden wedding, with a warm welcome, short vows, ring wording, pronouncement and practical outdoor tips."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T22:41:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

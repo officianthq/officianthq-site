@@ -1,7 +1,7 @@
 ---
 title: "How to Choose a Unity Ceremony: 10 Options Compared"
 description: "Learn how to choose a unity ceremony that fits your venue, season, and story, comparing 10 options from sand and candles to handfasting and wine."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T13:40:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: scripts

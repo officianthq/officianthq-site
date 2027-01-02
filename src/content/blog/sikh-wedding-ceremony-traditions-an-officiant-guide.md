@@ -1,7 +1,7 @@
 ---
 title: "Sikh Wedding Ceremony Traditions: An Officiant Guide"
 description: "Sikh wedding ceremony traditions explained for officiants: Anand Karaj, Laavaan, the Guru Granth Sahib, roles, etiquette, and respectful guest guidance."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T22:22:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

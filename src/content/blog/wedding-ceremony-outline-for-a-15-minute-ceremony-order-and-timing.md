@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a 15-Minute Ceremony: Order and Timing"
 description: "A wedding ceremony outline for a 15-minute ceremony: exact order, minute-by-minute timing, and what to include or cut for a short, complete wedding."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T01:34:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

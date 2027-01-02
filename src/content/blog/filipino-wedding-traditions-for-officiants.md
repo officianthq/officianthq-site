@@ -1,7 +1,7 @@
 ---
 title: "Filipino Wedding Traditions for Officiants"
 description: "Learn Filipino wedding traditions for officiants, from arrhae, veil and cord to ninongs, ninangs and the money dance, explained respectfully for every guest."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T13:43:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "Backyard Wedding Ceremony Script and Flow"
 description: "A backyard wedding ceremony script and flow for friend officiants, with homey wording, neighbor-aware timing, and a relaxed 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T11:10:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

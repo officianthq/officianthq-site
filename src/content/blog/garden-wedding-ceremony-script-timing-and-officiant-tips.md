@@ -4,8 +4,7 @@ title: "Garden Wedding Ceremony: Script, Timing and Officiant Tips"
 
 description: "Garden wedding ceremony script, timing and officiant tips: shade, sound, bugs, processional paths, and wording that lets the setting do half the work."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T13:24:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

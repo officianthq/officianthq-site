@@ -1,7 +1,7 @@
 ---
 title: "Jewish and Christian Interfaith Ceremony Guide for Officiants"
 description: "Jewish and Christian interfaith ceremony guide for officiants: chuppah, blessings, readings, co-officiating, and honoring both families with balance."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T15:38:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

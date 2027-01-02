@@ -1,7 +1,7 @@
 ---
 title: "Traditional Wedding Vows for Him: Classic Wording"
 description: "Traditional wedding vows for him in classic wording: timeless groom options, phrase-by-phrase notes, and how to stay formal without sounding distant."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T23:19:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

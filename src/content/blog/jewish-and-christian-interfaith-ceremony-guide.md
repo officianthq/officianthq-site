@@ -1,7 +1,7 @@
 ---
 title: "Jewish and Christian Interfaith Ceremony Guide"
 description: "Plan a Jewish and Christian interfaith ceremony that honors chuppah, blessings, readings and vows, with guidance on rabbis, clergy and family expectations."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T16:55:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

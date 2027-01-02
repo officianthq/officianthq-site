@@ -1,7 +1,7 @@
 ---
 title: "Casual Wedding Ceremony Script for a Lakeside Wedding"
 description: "A relaxed casual wedding ceremony script for a lakeside wedding, with easygoing welcome, vows, rings, pronouncement, and tips for wind, sun, and sound."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T11:48:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

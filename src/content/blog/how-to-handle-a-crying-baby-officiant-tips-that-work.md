@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Crying Baby: Officiant Tips That Work"
 description: "How to handle a crying baby during a wedding ceremony: officiant lines, seating plans, parent communication, and keeping vows audible with grace."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T14:22:00Z
 updatedDate: 2027-01-20
 category: nerves-delivery
 product: checklist

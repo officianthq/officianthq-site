@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle vs Sand Ceremony: Which Should You Choose"
 description: "Unity candle vs sand ceremony compared for officiants: wind, venue rules, keepsakes, children, setup and wording to help couples choose the right ritual."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T23:38:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

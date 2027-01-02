@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a 10-Minute Ceremony: Order and Timing"
 description: "A 10-minute wedding ceremony outline with exact order and timing for each part, word counts, what to cut, and rehearsal tips for a short ceremony."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T01:53:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

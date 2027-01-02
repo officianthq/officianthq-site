@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Black-Tie Wedding"
 description: "What to wear officiating a black-tie wedding: tuxedo or gown guidance, colors, accessories, and how formal an officiant should look in photos."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T02:12:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

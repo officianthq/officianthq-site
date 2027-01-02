@@ -1,7 +1,7 @@
 ---
 title: "Marriage License Witness Rules Explained"
 description: "Marriage license witness rules explained: how many witnesses, who can serve, age and presence requirements, and what witnesses actually sign after the ceremony."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T16:36:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

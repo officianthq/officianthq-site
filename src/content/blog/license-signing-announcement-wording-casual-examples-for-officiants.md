@@ -1,7 +1,7 @@
 ---
 title: "License Signing Announcement Wording: Casual Examples for Officiants"
 description: "License signing announcement wording with casual examples for officiants: relaxed lines guiding witnesses, guests, and photos without killing the celebration."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T17:14:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

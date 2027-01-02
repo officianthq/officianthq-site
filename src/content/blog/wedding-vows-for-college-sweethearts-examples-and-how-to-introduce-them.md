@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for College Sweethearts: Examples and How to Introduce Them"
 description: "Wedding vows for college sweethearts, with original examples honoring dorm days and growing up together, plus officiant introductions that charm every guest."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T01:53:00Z
 updatedDate: 2027-01-19
 category: "vows-readings"
 product: scripts

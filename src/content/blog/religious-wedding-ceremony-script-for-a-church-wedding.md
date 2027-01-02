@@ -1,7 +1,7 @@
 ---
 title: "Religious Wedding Ceremony Script for a Church Wedding"
 description: "A religious wedding ceremony script for a church wedding, with reverent wording, scripture options, and guidance on working with the host congregation."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T22:02:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

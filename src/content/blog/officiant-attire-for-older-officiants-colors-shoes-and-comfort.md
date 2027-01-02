@@ -4,8 +4,7 @@ title: "Officiant Attire for Older Officiants: Colors, Shoes and Comfort"
 
 description: "Officiant attire for older officiants made simple: flattering colors, supportive shoes, layers, glasses and comfort fixes that still look polished in photos."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T16:17:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

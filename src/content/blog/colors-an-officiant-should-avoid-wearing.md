@@ -1,7 +1,7 @@
 ---
 title: "Colors an Officiant Should Avoid Wearing"
 description: "Learn the colors an officiant should avoid wearing, from white and wedding-party matches to neon and camera-unfriendly shades, plus what to wear instead."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T12:07:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

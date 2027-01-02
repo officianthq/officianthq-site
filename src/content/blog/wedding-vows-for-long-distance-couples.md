@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Long-Distance Couples: 10 Examples"
 description: "Wedding vows for long-distance couples: 10 original examples honoring time zones, screens, airports and finally choosing one home together today."
-pubDate: 2027-01-07
+pubDate: 2027-01-08T02:28:00Z
 updatedDate: 2027-01-07
 category: "vows-readings"
 product: scripts

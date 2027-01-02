@@ -1,7 +1,7 @@
 ---
 title: "Giving Away Wording: Traditional Examples for Officiants"
 description: "Traditional giving away wording for officiants, with classic questions, family responses and respectful alternatives for modern parents and stepfamilies."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T14:22:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

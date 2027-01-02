@@ -1,7 +1,7 @@
 ---
 title: "Five-Minute Elopement Script for Two Witnesses"
 description: "A five-minute elopement script for two witnesses, with exact wording for the welcome, vows, rings, pronouncement, and signing the marriage license."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T13:05:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

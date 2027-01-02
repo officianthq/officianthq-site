@@ -1,7 +1,7 @@
 ---
 title: "Free or Paid Ceremony Script: Which Is Better"
 description: "Free or paid ceremony script: compare quality, customization, legal wording and your time to decide whether a downloaded script is enough for the big day."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T12:46:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

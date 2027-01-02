@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Ballroom Wedding"
 description: "What to wear officiating a ballroom wedding, with dress-code guidance for men and women, colors that photograph well, and comfort tips for long ceremonies."
-pubDate: 2027-01-11
+pubDate: 2027-01-12T02:50:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

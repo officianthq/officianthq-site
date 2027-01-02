@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Forest Wedding"
 description: "What to wear officiating a forest wedding: colors that photograph well among trees, footwear for uneven ground, layers for shade, and what to avoid wearing."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T02:12:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

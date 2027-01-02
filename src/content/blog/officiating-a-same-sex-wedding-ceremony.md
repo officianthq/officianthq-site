@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Same-Sex Wedding Ceremony"
 description: "Officiating a same-sex wedding ceremony? Use inclusive language, equal roles, and joyful wording that centers the couple, with tips for family and vows."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T18:31:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

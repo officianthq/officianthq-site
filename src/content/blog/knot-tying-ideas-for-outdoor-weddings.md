@@ -1,7 +1,7 @@
 ---
 title: "Knot Tying: Ideas for Outdoor Weddings"
 description: "Knot tying ideas for outdoor weddings, with cord choices, wind-proof setup, simple wording and rehearsal tips a first-time officiant can use confidently."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T15:38:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

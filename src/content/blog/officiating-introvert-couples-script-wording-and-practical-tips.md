@@ -1,7 +1,7 @@
 ---
 title: "Officiating Introvert Couples: Script, Wording and Practical Tips"
 description: "Officiating introvert couples with gentle script wording, low-spotlight ceremony design, vow options for shy speakers and tips that protect their energy."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T19:10:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

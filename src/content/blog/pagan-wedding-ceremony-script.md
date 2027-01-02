@@ -1,7 +1,7 @@
 ---
 title: "Pagan Wedding Ceremony Script: Nature-Based Wording and Rituals"
 description: "A respectful pagan wedding ceremony script with nature-based opening, handfasting, vows, ring exchange, and closing words a friend officiant can adapt."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T19:00:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

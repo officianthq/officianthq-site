@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Military Wedding Ceremony"
 description: "Officiating a military wedding ceremony? Coordinate uniforms, sabers, and chaplains with respect, and write wording that honors service, family, and love."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T17:53:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

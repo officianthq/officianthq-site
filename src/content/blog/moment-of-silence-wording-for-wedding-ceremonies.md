@@ -1,7 +1,7 @@
 ---
 title: "Moment of Silence Wording for Wedding Ceremonies: Honoring Absent Loved Ones"
 description: "Moment of silence wording for wedding ceremonies, with gentle scripts for honoring absent loved ones, timing tips, and ways to return to joy."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T16:52:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

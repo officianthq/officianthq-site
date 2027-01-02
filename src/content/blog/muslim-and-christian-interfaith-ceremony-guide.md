@@ -1,7 +1,7 @@
 ---
 title: "Muslim and Christian Interfaith Ceremony Guide"
 description: "Plan a Muslim and Christian interfaith ceremony honoring the nikah, scripture, vows and both families, with guidance on imams, pastors and shared celebrations."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T18:12:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

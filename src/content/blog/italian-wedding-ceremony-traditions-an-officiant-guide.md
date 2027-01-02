@@ -1,7 +1,7 @@
 ---
 title: "Italian Wedding Ceremony Traditions: An Officiant Guide"
 description: "Italian wedding ceremony traditions for officiants: confetti, bomboniere, family blessings, music and food customs, explained respectfully for modern couples."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T16:17:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

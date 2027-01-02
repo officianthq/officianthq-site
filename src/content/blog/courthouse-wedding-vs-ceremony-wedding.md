@@ -1,7 +1,7 @@
 ---
 title: "Courthouse Wedding vs Ceremony Wedding"
 description: "Courthouse wedding vs ceremony wedding: compare cost, guests, personalization, paperwork and celebration options to choose the wedding format that fits you."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T12:07:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

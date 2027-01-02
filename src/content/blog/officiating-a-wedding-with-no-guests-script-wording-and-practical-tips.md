@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With No Guests: Script, Wording and Practical Tips"
 description: "Officiating a wedding with no guests, with intimate script wording, witness and license guidance, photo tips, and ways to mark the moment. today."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T21:24:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

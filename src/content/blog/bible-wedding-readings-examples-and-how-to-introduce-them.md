@@ -1,7 +1,7 @@
 ---
 title: "Bible Wedding Readings: Examples and How to Introduce Them"
 description: "Bible wedding readings with examples and introduction wording: beloved passages, choosing by tone, translations, and coaching readers for smooth delivery."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T11:29:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

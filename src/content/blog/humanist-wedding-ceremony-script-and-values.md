@@ -1,7 +1,7 @@
 ---
 title: "Humanist Wedding Ceremony Script and Values"
 description: "Write a humanist wedding ceremony script grounded in reason, compassion and shared values, with vows, readings and rituals that need no religious language."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T16:17:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

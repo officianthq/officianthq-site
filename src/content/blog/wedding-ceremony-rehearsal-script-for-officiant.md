@@ -1,7 +1,7 @@
 ---
 title: "Wedding Rehearsal Script for the Officiant"
 description: "Wedding rehearsal script for the officiant, with exact words to run the practice, cue the wedding party, and finish in thirty calm minutes flat."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T21:08:00Z
 updatedDate: 2027-01-09
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings for Blended Families: 10 Inclusive Choices"
 description: "Wedding readings for blended families: 10 inclusive, original choices that welcome children and honor every bond, with officiant tips for introducing each one."
-pubDate: 2027-01-05
+pubDate: 2027-01-06T00:20:00Z
 updatedDate: 2027-01-05
 category: "vows-readings"
 product: scripts

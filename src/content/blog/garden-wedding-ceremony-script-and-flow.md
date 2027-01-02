@@ -1,7 +1,7 @@
 ---
 title: "Garden Wedding Ceremony Script and Flow"
 description: "A garden wedding ceremony script and flow for friend officiants, with floral, seasonal wording, shade-aware timing, and a gentle 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T15:38:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

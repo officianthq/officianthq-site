@@ -1,7 +1,7 @@
 ---
 title: "Closing Words Wording: Secular Examples for Officiants"
 description: "Closing words wording with secular examples for officiants: warm, inclusive endings, pronouncement transitions, and recessional cues without religious language."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T12:26:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

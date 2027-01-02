@@ -1,7 +1,7 @@
 ---
 title: "Courthouse Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Courthouse wedding ceremony: script, timing, and officiant tips for brief civil ceremonies, license signing, witnesses, and making it feel personal."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T12:26:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

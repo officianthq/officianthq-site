@@ -1,7 +1,7 @@
 ---
 title: "Christian Wedding Vows: 12 Faith-Based Examples"
 description: "Twelve original Christian wedding vows examples for couples and friend officiants, from traditional covenant wording to short repeat-after-me promises."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T13:40:00Z
 updatedDate: 2027-01-05
 category: "vows-readings"
 product: scripts

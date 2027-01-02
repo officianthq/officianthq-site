@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Large Wedding"
 description: "An officiant speech template for a large wedding: welcome, love story, vows, and closing structure that holds a big room with warmth and clear pacing."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T18:12:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

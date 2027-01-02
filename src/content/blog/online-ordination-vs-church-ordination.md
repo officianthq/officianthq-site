@@ -1,7 +1,7 @@
 ---
 title: "Online Ordination vs Church Ordination"
 description: "Online ordination vs church ordination: compare training, authority, recognition and wedding readiness so a friend officiant chooses the right path."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T20:07:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

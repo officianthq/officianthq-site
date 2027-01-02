@@ -1,7 +1,7 @@
 ---
 title: "Forest Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A forest wedding ceremony script with timing and officiant tips: woodland wording, sound and light planning, and beautiful nature-honoring rituals."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T14:41:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

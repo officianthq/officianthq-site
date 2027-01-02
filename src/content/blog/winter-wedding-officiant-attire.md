@@ -1,7 +1,7 @@
 ---
 title: "Winter Wedding Officiant Attire: Warm Layers That Still Look Sharp"
 description: "Winter wedding officiant attire that keeps you warm outdoors without looking bulky: base layers, coats, footwear, gloves, and a day-of packing plan."
-pubDate: 2027-01-05
+pubDate: 2027-01-06T02:28:00Z
 updatedDate: 2027-01-05
 category: ceremony-planning
 product: checklist

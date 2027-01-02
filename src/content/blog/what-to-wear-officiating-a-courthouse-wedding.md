@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Courthouse Wedding"
 description: "Discover what to wear officiating a courthouse wedding, from smart professional outfits to comfortable shoes for security lines, waiting rooms, and photos."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T02:31:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

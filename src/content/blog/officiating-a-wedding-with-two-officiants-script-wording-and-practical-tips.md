@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Two Officiants: Script, Wording and Practical Tips"
 description: "Officiating a wedding with two officiants, with role division, handoff wording, rehearsal choreography and signing tips so both voices feel unified."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T18:50:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: bundle

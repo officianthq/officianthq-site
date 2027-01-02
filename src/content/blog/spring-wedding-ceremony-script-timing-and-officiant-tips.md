@@ -1,7 +1,7 @@
 ---
 title: "Spring Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A spring wedding ceremony script with realistic timing, fresh seasonal wording, weather backups and officiant tips for outdoor light, wind and pollen."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T23:00:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "How to Work With a DJ: Officiant Tips That Work"
 description: "How to work with a DJ as an officiant: ceremony sound checks, music cues, microphone handoffs, timeline teamwork and backup plans that keep guests hearing."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T16:36:00Z
 updatedDate: 2027-01-13
 category: nerves-delivery
 product: checklist

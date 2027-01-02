@@ -1,7 +1,7 @@
 ---
 title: "Intimate Wedding Ceremony Script for a Small Gathering"
 description: "An intimate wedding ceremony script for a small gathering: warm welcome, personal vows, ring exchange, and pronouncement written for close-knit guests."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T13:40:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

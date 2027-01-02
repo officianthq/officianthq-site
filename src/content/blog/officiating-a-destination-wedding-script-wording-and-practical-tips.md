@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Destination Wedding: Script, Wording and Practical Tips"
 description: "Officiating a destination wedding: script wording, legal versus symbolic options, travel logistics, and practical tips for a friend officiant abroad."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T19:29:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

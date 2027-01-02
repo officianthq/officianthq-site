@@ -1,7 +1,7 @@
 ---
 title: "Unity Ceremony Introduction Wording Examples"
 description: "Unity ceremony introduction wording examples for candle, sand, handfasting, and more, with setup cues and lines that explain the symbolism for any ceremony."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T23:58:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Hindu and Christian Interfaith Ceremony Guide for Officiants"
 description: "A Hindu and Christian interfaith ceremony guide for officiants: blending rituals respectfully, sequencing traditions, family roles and legal basics."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T14:02:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

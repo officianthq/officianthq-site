@@ -1,7 +1,7 @@
 ---
 title: "Officiant Registration Rules Explained"
 description: "Officiant registration rules explained: where registration may be required, what documents clerks ask for, and how friend officiants confirm before the wedding."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T17:53:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

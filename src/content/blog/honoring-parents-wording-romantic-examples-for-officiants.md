@@ -1,7 +1,7 @@
 ---
 title: "Honoring Parents Wording: Romantic Examples for Officiants"
 description: "Honoring parents wording with romantic examples for officiants, including thank-you lines and blessing invitations to include parents tenderly."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T14:22:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

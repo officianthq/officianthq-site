@@ -1,7 +1,7 @@
 ---
 title: "Ethiopian Wedding Ceremony Traditions: An Officiant Guide"
 description: "Explore Ethiopian wedding traditions, from the melsi and kelekel to coffee ceremony and eskista dancing, with respectful guidance for a friend officiant."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T13:24:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: bundle

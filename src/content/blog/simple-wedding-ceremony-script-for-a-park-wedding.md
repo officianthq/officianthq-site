@@ -1,7 +1,7 @@
 ---
 title: "Simple Wedding Ceremony Script for a Park Wedding"
 description: "A simple wedding ceremony script for a park wedding, with relaxed welcome, vows, ring exchange and closing wording that works outdoors for new officiants."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T21:05:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

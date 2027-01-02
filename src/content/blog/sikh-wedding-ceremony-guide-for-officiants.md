@@ -1,7 +1,7 @@
 ---
 title: "Sikh Wedding Ceremony Guide for Friend Officiants"
 description: "A Sikh wedding ceremony guide for friend officiants explaining Anand Karaj, the Guru Granth Sahib, laavan hymns, gurdwara etiquette, and respectful support."
-pubDate: 2027-01-10
+pubDate: 2027-01-11T01:24:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: bundle

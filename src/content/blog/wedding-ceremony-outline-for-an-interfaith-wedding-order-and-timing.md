@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for an Interfaith Wedding: Order and Timing"
 description: "A wedding ceremony outline for an interfaith wedding: order, timing, readings, rituals, and officiant cues that honor both traditions respectfully."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T00:17:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

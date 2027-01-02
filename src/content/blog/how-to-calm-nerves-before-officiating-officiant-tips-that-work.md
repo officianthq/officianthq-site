@@ -1,7 +1,7 @@
 ---
 title: "How to Calm Nerves Before Officiating: Officiant Tips That Work"
 description: "How to calm nerves before officiating a wedding, with preparation, breathing, rehearsal, voice, and day-of routines that actually help first-timers."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T14:02:00Z
 updatedDate: 2027-01-16
 category: nerves-delivery
 product: checklist

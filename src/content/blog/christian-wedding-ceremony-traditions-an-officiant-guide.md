@@ -1,7 +1,7 @@
 ---
 title: "Christian Wedding Ceremony Traditions: An Officiant Guide"
 description: "Christian wedding ceremony traditions explained for officiants: scripture, prayer, vows, unity rituals, denominational differences, and respectful wording."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T12:26:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

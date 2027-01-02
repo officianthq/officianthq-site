@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony With a Sign Language Interpreter: An Officiant Guide"
 description: "How to officiate a wedding with a sign language interpreter: placement, pacing, scripts in advance, lighting, and working as a team so everyone follows."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T23:16:00Z
 updatedDate: 2027-01-06
 category: ceremony-planning
 product: scripts

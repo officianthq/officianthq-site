@@ -1,7 +1,7 @@
 ---
 title: "Elopement Vows: 12 Intimate Examples for Two"
 description: "These elopement vows examples give couples 12 intimate, ready-to-personalize promises for a ceremony for two, plus delivery tips for wind, nerves, and photos."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T12:36:00Z
 updatedDate: 2027-01-07
 category: "vows-readings"
 product: scripts

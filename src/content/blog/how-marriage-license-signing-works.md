@@ -1,7 +1,7 @@
 ---
 title: "How Marriage License Signing Works"
 description: "How marriage license signing works: who signs, when and where, what the officiant completes, and how the license gets filed after your wedding ceremony."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T14:02:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

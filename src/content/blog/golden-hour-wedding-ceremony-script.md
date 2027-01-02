@@ -1,7 +1,7 @@
 ---
 title: "Golden Hour Wedding Ceremony Script"
 description: "A golden hour wedding ceremony script for friend officiants, timed to sunset light with a precise flow, photo cues, and a precise, photo-ready 18-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T15:58:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

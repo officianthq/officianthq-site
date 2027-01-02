@@ -1,7 +1,7 @@
 ---
 title: "LGBTQ+ Wedding Ceremony Script: Inclusive Wording for Every Couple"
 description: "Use this LGBTQ+ wedding ceremony script with inclusive wording for the welcome, vows, rings, and pronouncement, adaptable for every couple and officiant."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T15:48:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

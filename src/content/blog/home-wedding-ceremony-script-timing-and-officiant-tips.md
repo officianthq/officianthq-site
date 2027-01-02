@@ -1,7 +1,7 @@
 ---
 title: "Home Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A home wedding ceremony script with timing, room setup, processional cues and warm officiant wording for an intimate celebration at home today."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T14:41:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

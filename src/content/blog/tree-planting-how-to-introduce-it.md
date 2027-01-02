@@ -1,7 +1,7 @@
 ---
 title: "Tree Planting: How to Introduce It"
 description: "Tree planting ceremony introduction wording for officiants, with soil and watering cues, family roles, setup tips and a sincere closing line."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T23:38:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

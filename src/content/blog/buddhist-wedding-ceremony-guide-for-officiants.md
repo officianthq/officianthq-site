@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Wedding Ceremony Guide for Officiants"
 description: "A Buddhist wedding ceremony guide for officiants covering blessings, vows, readings, interfaith options, and respectful wording friends can use with care."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T14:44:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

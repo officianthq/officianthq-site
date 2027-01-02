@@ -1,7 +1,7 @@
 ---
 title: "Unity Ritual Introduction Wording: Funny Examples for Officiants"
 description: "Unity ritual introduction wording with funny examples for officiants, plus guidance on timing, taste, rehearsal and keeping the meaning clear."
-pubDate: 2027-01-20
+pubDate: 2027-01-21T00:36:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

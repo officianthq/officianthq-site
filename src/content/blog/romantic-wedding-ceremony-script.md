@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Ceremony Script: Full Wording"
 description: "A romantic wedding ceremony script with full wording: tender welcome, love-story moment, heartfelt vows, ring exchange, and a joyful pronouncement."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T15:48:00Z
 updatedDate: 2027-01-08
 category: scripts-wording
 product: scripts

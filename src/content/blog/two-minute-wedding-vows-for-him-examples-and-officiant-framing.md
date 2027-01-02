@@ -1,7 +1,7 @@
 ---
 title: "Two-Minute Wedding Vows for Him: Examples and Officiant Framing"
 description: "Two-minute wedding vows for him with original examples, timing math, structure, officiant framing and practice tips for a full but focused promise."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T01:14:00Z
 updatedDate: 2027-01-16
 category: "vows-readings"
 product: scripts

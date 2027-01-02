@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Joy: Selections for Officiants"
 description: "Wedding readings about joy for officiants, with original joyful selections, placement ideas, and introductions that lift the ceremony without turning cheesy."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T01:34:00Z
 updatedDate: 2027-01-18
 category: "vows-readings"
 product: scripts

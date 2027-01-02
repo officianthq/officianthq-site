@@ -1,7 +1,7 @@
 ---
 title: "Opening Prayer Wording: Religious Examples for Officiants"
 description: "Opening prayer wording with religious examples for officiants: short Christian, interfaith, and blessing prayers to begin a wedding ceremony with reverence."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T20:07:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

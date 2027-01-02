@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Funny wedding vows for the bride with warm examples, officiant framing, joke guardrails, and timing tips so the laughter supports the promise."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T15:19:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

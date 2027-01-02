@@ -1,7 +1,7 @@
 ---
 title: "Wedding Closing Words for Officiants: 12 Ways to End Well"
 description: "Wedding closing words for officiants: 12 original ways to bless, pronounce, invite the kiss, and send guests toward the celebration with warmth."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T23:16:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

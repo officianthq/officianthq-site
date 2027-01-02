@@ -1,7 +1,7 @@
 ---
 title: "Chinese Wedding Ceremony Traditions: An Officiant Guide"
 description: "Chinese wedding ceremony traditions explained for officiants, including tea ceremony, red attire, symbolism, family roles and respectful wording."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T11:29:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

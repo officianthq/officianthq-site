@@ -1,7 +1,7 @@
 ---
 title: "Interfaith Wedding Ceremony Script for a Desert Wedding"
 description: "An interfaith wedding ceremony script for a desert wedding, honoring two traditions respectfully with full wording and outdoor planning guidance."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T17:14:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

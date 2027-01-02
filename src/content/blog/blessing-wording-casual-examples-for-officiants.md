@@ -1,7 +1,7 @@
 ---
 title: "Blessing Wording: Casual Examples for Officiants"
 description: "Casual blessing wording for officiants: relaxed, warm examples for secular and mixed-faith ceremonies, plus when a blessing fits and when to skip it."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T11:48:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

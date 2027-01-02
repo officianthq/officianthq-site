@@ -1,7 +1,7 @@
 ---
 title: "Closing Words Wording: Romantic Examples for Officiants"
 description: "Romantic closing words wording examples for officiants, with tender final lines, pronouncement transitions and send-offs that end the ceremony beautifully."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T12:07:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

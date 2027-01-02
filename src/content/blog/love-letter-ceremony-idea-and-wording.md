@@ -1,7 +1,7 @@
 ---
 title: "Love Letter Ceremony Idea and Wording"
 description: "Love letter ceremony idea and wording for exchanging sealed letters during the wedding, with guidance on privacy, timing, and reading them later."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T16:55:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

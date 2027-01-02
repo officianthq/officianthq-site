@@ -1,7 +1,7 @@
 ---
 title: "Spring Wedding Ceremony Script and Flow"
 description: "A spring wedding ceremony script and flow for friend officiants, with fresh seasonal wording, shower-aware timing, and a bright 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T22:41:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

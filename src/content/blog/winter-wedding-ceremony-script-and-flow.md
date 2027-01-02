@@ -1,7 +1,7 @@
 ---
 title: "Winter Wedding Ceremony Script and Flow"
 description: "A winter wedding ceremony script and flow for friend officiants, with cozy seasonal wording, early-light timing, and a snug 18-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T02:50:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

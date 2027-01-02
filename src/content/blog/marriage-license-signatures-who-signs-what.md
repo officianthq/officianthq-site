@@ -1,7 +1,7 @@
 ---
 title: "Marriage License Signatures: Who Signs What"
 description: "Marriage license signatures explained: who signs what, where witnesses and the officiant sign, and how to avoid errors that delay your marriage record."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T15:58:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

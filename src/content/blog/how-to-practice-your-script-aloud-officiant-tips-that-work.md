@@ -1,7 +1,7 @@
 ---
 title: "How to Practice Your Script Aloud: Officiant Tips That Work"
 description: "How to practice your script aloud as an officiant: timing, pacing, recording yourself, marking pauses, and rehearsing names so delivery feels natural."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T15:58:00Z
 updatedDate: 2027-01-14
 category: nerves-delivery
 product: checklist

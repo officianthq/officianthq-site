@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a Courthouse Wedding: Order and Timing"
 description: "A wedding ceremony outline for a courthouse wedding with order and timing, covering arrival, vows, rings, signing and photos in a short, smooth flow."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T22:41:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

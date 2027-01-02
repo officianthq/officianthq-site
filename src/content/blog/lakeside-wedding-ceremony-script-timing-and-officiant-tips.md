@@ -1,7 +1,7 @@
 ---
 title: "Lakeside Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Lakeside wedding ceremony: script, timing, and officiant tips for dockside vows, breeze-proof paperwork, golden-hour pacing, and guests who can hear every word."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T16:55:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: scripts

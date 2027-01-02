@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Ideas for a Small Guest List"
 description: "Wedding ceremony ideas for a small guest list: participatory rituals, seating in the round, personal touches, and scripts that suit an intimate crowd."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T19:00:00Z
 updatedDate: 2027-01-08
 category: ceremony-planning
 product: scripts

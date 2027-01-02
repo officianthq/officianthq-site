@@ -1,7 +1,7 @@
 ---
 title: "Officiant Checklist Template: A Practical Guide for Officiants"
 description: "Use this officiant checklist template from booking to license return: legal steps, script prep, rehearsal, day-of kit and follow-up, all in order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T18:50:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: checklist

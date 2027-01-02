@@ -1,7 +1,7 @@
 ---
 title: "Lakeside Wedding Ceremony Script and Wording"
 description: "A lakeside wedding ceremony script with water-inspired wording, dock and shoreline logistics, sound tips, and a calm plan for weather and guests."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T20:04:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

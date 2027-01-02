@@ -1,7 +1,7 @@
 ---
 title: "Wedding Officiant Shoes: Comfort for Standing, Style for Photos"
 description: "Wedding officiant shoes that stay comfortable through standing, grass, and photos, with fit tests, heel and flat guidance, and a smart backup plan."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T23:16:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With a Translator: Script, Wording and Practical Tips"
 description: "Officiating a wedding with a translator: how to pace lines for interpretation, script wording, rehearsal, microphone setup, and honoring both languages equally."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T19:48:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: bundle

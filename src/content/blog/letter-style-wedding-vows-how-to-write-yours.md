@@ -1,7 +1,7 @@
 ---
 title: "Letter-Style Wedding Vows: How to Write Yours"
 description: "Letter-style wedding vows explained: how to write yours with a salutation, memories, promises, and a sign-off, plus examples and timing tips for reading aloud."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T15:58:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

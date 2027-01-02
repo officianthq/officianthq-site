@@ -1,7 +1,7 @@
 ---
 title: "Knot Tying Ceremony Script and Wording"
 description: "Knot tying ceremony script and wording for two ropes pulled into one strong knot, with rehearsal tips so the knot tightens cleanly and neatly on cue."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T16:36:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

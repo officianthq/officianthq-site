@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Beach Wedding"
 description: "Learn what to wear officiating a beach wedding, from breathable fabrics and sand-friendly shoes to colors that photograph well in bright coastal light."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T01:53:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

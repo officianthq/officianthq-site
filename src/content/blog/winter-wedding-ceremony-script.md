@@ -1,7 +1,7 @@
 ---
 title: "Winter Wedding Ceremony Script: Cozy Wording for Cold-Weather Vows"
 description: "A winter wedding ceremony script with cozy, seasonal wording for the welcome, vows, and pronouncement, plus practical cold-weather officiant tips."
-pubDate: 2027-01-06
+pubDate: 2027-01-07T02:28:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

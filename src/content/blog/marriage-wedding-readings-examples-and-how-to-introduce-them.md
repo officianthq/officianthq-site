@@ -1,7 +1,7 @@
 ---
 title: "Marriage Wedding Readings: Examples and How to Introduce Them"
 description: "Marriage wedding readings: examples and how to introduce them, with classic, modern, and short options plus reader coaching and placement tips for officiants."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T16:36:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

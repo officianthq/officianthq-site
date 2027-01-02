@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Blended Family Wedding"
 description: "An officiant speech template for a blended family wedding, with inclusive wording for children, family vows, and language that honors every part of the story."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T17:53:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

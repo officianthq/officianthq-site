@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony for Couples Who Met Online: Telling a Modern Love Story"
 description: "A wedding ceremony for couples who met online, with a warm modern love-story script, welcome, vows, and tasteful humor for a friend officiant."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T23:16:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

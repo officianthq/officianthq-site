@@ -1,7 +1,7 @@
 ---
 title: "Buddhist and Christian Interfaith Ceremony Guide for Officiants"
 description: "Buddhist and Christian interfaith ceremony guide: respectful structure, readings and blessings that honor both traditions without blending them."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T12:07:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

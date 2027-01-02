@@ -1,7 +1,7 @@
 ---
 title: "Salt Covenant: Meaning and History"
 description: "Salt covenant meaning and history for wedding officiants: biblical roots, symbolism of preservation and loyalty, modern ceremony wording, and cautions."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T23:38:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

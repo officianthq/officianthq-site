@@ -1,7 +1,7 @@
 ---
 title: "Welcome Wording: Formal Examples for Officiants"
 description: "Formal welcome wording examples for officiants, with elegant opening lines for traditional, ballroom, church and interfaith ceremonies you can adapt easily."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T02:31:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

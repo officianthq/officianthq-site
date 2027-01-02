@@ -1,7 +1,7 @@
 ---
 title: "Rehearsal Questions Every Officiant Should Ask"
 description: "Rehearsal questions every officiant should ask about names, cues, rings, license, photos, weather backup, and announcements before the wedding day."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T21:05:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Vows for Couples: 10 Light Examples"
 description: "Funny wedding vows for couples that stay sweet: 10 light original examples, rules for jokes that land, and tips so humor supports the promise, not steals it."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T13:43:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

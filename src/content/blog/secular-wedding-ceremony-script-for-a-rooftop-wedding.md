@@ -1,7 +1,7 @@
 ---
 title: "Secular Wedding Ceremony Script for a Rooftop Wedding"
 description: "Secular wedding ceremony script for a rooftop wedding: city-skyline order, humanist wording, wind and sound tips, elevator logistics and sunset timing."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T20:07:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

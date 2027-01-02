@@ -1,7 +1,7 @@
 ---
 title: "Anniversary Box: Supplies and Setup Checklist"
 description: "An anniversary box supplies and setup checklist for officiants and couples, covering the box, letters, wine or alternatives, sealing, placement and rehearsal."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T11:10:00Z
 updatedDate: 2027-01-12
 category: ceremony-planning
 product: scripts

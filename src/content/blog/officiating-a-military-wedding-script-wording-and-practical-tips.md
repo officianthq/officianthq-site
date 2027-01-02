@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Military Wedding: Script, Wording and Practical Tips"
 description: "Officiating a military wedding with respectful script wording, uniform and saber-arch guidance, deployment sensitivity, and practical planning tips."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T18:12:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

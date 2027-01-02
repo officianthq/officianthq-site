@@ -1,7 +1,7 @@
 ---
 title: "Unity Ceremony Ideas for Outdoor Weddings"
 description: "Unity ceremony ideas for outdoor weddings that survive wind and weather: sand, handfasting, tree planting, and more, with officiant wording tips."
-pubDate: 2027-01-08
+pubDate: 2027-01-08T17:56:00Z
 updatedDate: 2027-01-08
 category: ceremony-planning
 product: scripts

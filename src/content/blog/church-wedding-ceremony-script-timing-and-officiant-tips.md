@@ -1,7 +1,7 @@
 ---
 title: "Church Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A church wedding ceremony script with timing, processional order, readings and officiant tips for a reverent service that still feels personal and warm."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T11:48:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

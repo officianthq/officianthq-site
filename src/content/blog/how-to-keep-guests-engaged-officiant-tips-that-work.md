@@ -1,7 +1,7 @@
 ---
 title: "How to Keep Guests Engaged: Officiant Tips That Work"
 description: "How to keep wedding guests engaged as officiant: pacing, eye contact, story, participation and delivery tips that hold attention without stealing focus."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T15:00:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

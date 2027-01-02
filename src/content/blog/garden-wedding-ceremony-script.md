@@ -1,7 +1,7 @@
 ---
 title: "Garden Wedding Ceremony Script: Romantic Outdoor Wording"
 description: "A romantic garden wedding ceremony script with outdoor wording, growth imagery, and practical tips for sound, shade, and weather in a garden setting."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T14:44:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

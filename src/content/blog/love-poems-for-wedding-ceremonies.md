@@ -1,7 +1,7 @@
 ---
 title: "Love Poems for Wedding Ceremonies: 10 Timeless Choices"
 description: "Find love poems for wedding ceremonies that read beautifully aloud, with 10 timeless choices, delivery tips, and where each poem fits in the service."
-pubDate: 2027-01-03
+pubDate: 2027-01-03T17:56:00Z
 updatedDate: 2027-01-03
 category: scripts-wording
 product: scripts

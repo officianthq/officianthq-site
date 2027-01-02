@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Partnership: Selections for Officiants"
 description: "Wedding readings about partnership for officiants: what makes a selection work, original example wording, placement, and how to introduce each reader warmly."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T01:34:00Z
 updatedDate: 2027-01-14
 category: "vows-readings"
 product: scripts

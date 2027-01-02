@@ -1,7 +1,7 @@
 ---
 title: "Memorize or Read the Ceremony Script"
 description: "Memorize or read the ceremony script? Compare risks, eye contact, and hybrid approaches so first-time officiants choose the calmer, safer option."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T17:14:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

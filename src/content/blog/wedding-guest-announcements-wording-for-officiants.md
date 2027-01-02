@@ -1,7 +1,7 @@
 ---
 title: "Wedding Guest Announcements: Wording for Every Moment"
 description: "Wedding guest announcements wording for officiants: unplugged phones, seating, delays, photos, and recessional directions guests actually follow."
-pubDate: 2027-01-07
+pubDate: 2027-01-08T00:20:00Z
 updatedDate: 2027-01-07
 category: ceremony-planning
 product: scripts

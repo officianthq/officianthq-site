@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With a Dog: Script, Wording and Practical Tips"
 description: "Officiating a wedding with a dog: script, wording, and practical tips for ring-bearing pups, calm handlers, venue rules, and charming chaos control."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T20:07:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

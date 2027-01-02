@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Surprise Wedding Ceremony"
 description: "Officiating a surprise wedding ceremony? Plan the reveal, keep guests happily in the dark, and lead a joyful ceremony once the secret is finally out."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T19:10:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "New Year Eve Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Plan a New Year Eve wedding ceremony script with midnight timing, countdown wording, sparkle-safe exits and officiant tips for a joyful late-night celebration."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T18:12:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Oathing Stone: Mistakes to Avoid"
 description: "Avoid these oathing stone mistakes: unclear symbolism, awkward passing, slippery stones, and rushed vows. Practical fixes for wedding officiants."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T18:31:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

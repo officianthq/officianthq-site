@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for an Outdoor Wedding"
 description: "An officiant speech template for an outdoor wedding: welcome, love story, vows, rings, and pronouncement wording adapted for wind, sun, and sound."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T19:10:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

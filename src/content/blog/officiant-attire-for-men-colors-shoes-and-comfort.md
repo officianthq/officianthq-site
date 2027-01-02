@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Men: Colors, Shoes and Comfort"
 description: "Officiant attire for men covering colors, shoes and comfort for formal, outdoor and casual weddings, with fit, fabric and photo-ready guidance."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T17:34:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

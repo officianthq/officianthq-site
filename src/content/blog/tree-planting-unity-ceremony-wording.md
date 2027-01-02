@@ -1,7 +1,7 @@
 ---
 title: "Tree Planting Unity Ceremony: Wording and Script Guide"
 description: "Use this tree planting unity ceremony wording guide for a warm script, soil and watering cues, setup checklist, and options for pots or family trees."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T22:12:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

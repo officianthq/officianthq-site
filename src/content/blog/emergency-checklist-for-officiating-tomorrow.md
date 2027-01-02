@@ -1,7 +1,7 @@
 ---
 title: "Emergency Checklist for Officiating Tomorrow"
 description: "Emergency checklist for officiating tomorrow: tonight's script, license, names, outfit, and arrival plan, plus morning-of steps for a calm ceremony."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T13:05:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

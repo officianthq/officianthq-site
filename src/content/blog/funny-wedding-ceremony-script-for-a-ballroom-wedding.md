@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Ceremony Script for a Ballroom Wedding"
 description: "A funny ballroom wedding ceremony script: elegant humor, full structure, timing and delivery tips for laughs that never cheapen the couple's day."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T13:24:00Z
 updatedDate: 2027-01-20
 category: scripts-wording
 product: scripts

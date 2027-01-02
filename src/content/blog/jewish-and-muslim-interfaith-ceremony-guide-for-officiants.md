@@ -4,8 +4,7 @@ title: "Jewish and Muslim Interfaith Ceremony Guide for Officiants"
 
 description: "Jewish and Muslim interfaith ceremony guide for officiants: chuppah, ketubah, nikah, mahr, and how to honor both traditions with respect and clarity."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T14:41:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

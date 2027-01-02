@@ -1,7 +1,7 @@
 ---
 title: "Handfasting: Ideas for Small Weddings"
 description: "Handfasting ideas for small weddings: intimate cord choices, who can place them, wording, and logistics that suit a close-knit, intimate guest list."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T14:02:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

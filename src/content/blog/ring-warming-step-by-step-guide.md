@@ -1,7 +1,7 @@
 ---
 title: "Ring Warming: Step-by-Step Guide"
 description: "Ring warming step by step for friend officiants: timing, pouch setup, exact introduction wording, and how to keep the rings moving safely to the altar."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T22:41:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

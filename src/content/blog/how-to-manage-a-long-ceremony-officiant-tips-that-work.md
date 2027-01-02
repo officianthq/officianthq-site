@@ -1,7 +1,7 @@
 ---
 title: "How to Manage a Long Ceremony: Officiant Tips That Work"
 description: "How to manage a long wedding ceremony as officiant: pacing, structure, guest engagement, timing checkpoints, and graceful ways to keep energy alive."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T15:19:00Z
 updatedDate: 2027-01-18
 category: nerves-delivery
 product: checklist

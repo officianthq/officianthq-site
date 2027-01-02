@@ -1,7 +1,7 @@
 ---
 title: "Moment of Silence Wording for Weddings"
 description: "Moment of silence wording for weddings: honoring deceased loved ones and absent family with gentle introductions, placement, and closing lines."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T17:53:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

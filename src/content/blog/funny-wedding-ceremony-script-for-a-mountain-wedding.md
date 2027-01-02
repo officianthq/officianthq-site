@@ -1,7 +1,7 @@
 ---
 title: "Funny Wedding Ceremony Script for a Mountain Wedding"
 description: "A funny wedding ceremony script for a mountain wedding, with original jokes that respect the altitude, wind, and guests, plus a full flow officiants can adapt."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T13:24:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

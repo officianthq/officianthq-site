@@ -1,7 +1,7 @@
 ---
 title: "First Kiss Announcement Wording: Funny Examples for Officiants"
 description: "First kiss announcement wording with funny examples for officiants, plus timing, pronouncement pairing, and how to keep the humor kind and brief."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T13:05:00Z
 updatedDate: 2027-01-15
 category: scripts-wording
 product: scripts

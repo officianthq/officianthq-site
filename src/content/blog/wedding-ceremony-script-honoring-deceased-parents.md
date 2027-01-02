@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script Honoring Deceased Parents"
 description: "A wedding ceremony script honoring deceased parents, with gentle remembrance wording, reserved-seat and candle ideas, and guidance on tone and timing."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T00:55:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

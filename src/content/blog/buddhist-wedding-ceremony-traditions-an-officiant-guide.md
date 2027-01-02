@@ -1,7 +1,7 @@
 ---
 title: "Buddhist Wedding Ceremony Traditions: An Officiant Guide"
 description: "Buddhist wedding ceremony traditions explained for officiants: blessings, offerings, merit-making, family roles and how to support a couple respectfully."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T11:29:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

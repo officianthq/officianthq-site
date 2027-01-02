@@ -1,7 +1,7 @@
 ---
 title: "Short Ceremony vs Long Ceremony: Which Should You Choose"
 description: "Short ceremony vs long ceremony: honest pros and cons, timing by element, and how officiants help couples choose the length that fits their day."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T23:19:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

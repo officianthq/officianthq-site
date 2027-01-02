@@ -1,7 +1,7 @@
 ---
 title: "Ring Exchange Wording: Modern Examples for Officiants"
 description: "Modern ring exchange wording for officiants: fresh introductions, repeat-after-me lines and short ring vows that sound natural for today's couples."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T21:43:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

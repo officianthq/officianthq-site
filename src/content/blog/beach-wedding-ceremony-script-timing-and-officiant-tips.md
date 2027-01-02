@@ -1,7 +1,7 @@
 ---
 title: "Beach Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A beach wedding ceremony script with timing, wind and sound solutions, sand-friendly staging and officiant tips for a relaxed ceremony by the water."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T11:29:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

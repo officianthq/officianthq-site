@@ -1,7 +1,7 @@
 ---
 title: "Handfasting Wedding Ceremony Script for a Barn Wedding"
 description: "A handfasting wedding ceremony script for a barn wedding, with cord-tying wording, vow prompts, and practical tips for a warm rustic celebration."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T15:19:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

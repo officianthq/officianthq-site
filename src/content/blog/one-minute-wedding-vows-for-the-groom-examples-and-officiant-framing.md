@@ -1,7 +1,7 @@
 ---
 title: "One-Minute Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "One-minute wedding vows for the groom: original examples that fit sixty seconds, plus officiant framing and timing tips that keep them unhurried."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T20:26:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Kids Involved"
 description: "Officiating a wedding with kids involved? Give children joyful, age-appropriate roles, plan for wiggles and tears, and keep the ceremony warm, brief, and calm."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T21:05:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

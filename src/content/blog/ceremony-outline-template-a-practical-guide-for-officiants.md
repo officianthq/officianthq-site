@@ -1,7 +1,7 @@
 ---
 title: "Ceremony Outline Template: A Practical Guide for Officiants"
 description: "A ceremony outline template for officiants: every section in order, timing for each part, what to confirm with the couple and how to adapt it to any wedding."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T11:48:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "Religious Wedding Vows Examples With Scripture"
 description: "Religious wedding vows with scripture: respectful examples, brief public-domain passages, and guidance on working with a faith leader on wording."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T19:48:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

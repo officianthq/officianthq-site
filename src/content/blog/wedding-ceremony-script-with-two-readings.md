@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script With Two Readings"
 description: "A wedding ceremony script with two readings, including placement, introductions, and transitions that keep both readings meaningful and the pacing tight."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T01:34:00Z
 updatedDate: 2027-01-12
 category: "vows-readings"
 product: scripts

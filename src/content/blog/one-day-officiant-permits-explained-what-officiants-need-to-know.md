@@ -1,7 +1,7 @@
 ---
 title: "One-Day Officiant Permits Explained: What Officiants Need to Know"
 description: "One-day officiant permits explained: where they exist, who issues them, how they differ from ordination, and what to confirm with the clerk first."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T20:26:00Z
 updatedDate: 2027-01-17
 category: legal-ordination
 product: checklist

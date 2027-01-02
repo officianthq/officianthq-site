@@ -1,7 +1,7 @@
 ---
 title: "Recessional Wording: Romantic Examples for Officiants"
 description: "Recessional wording with romantic examples for officiants, presentation options, music cues, guest directions, and mistakes that flatten the exit."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T21:05:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

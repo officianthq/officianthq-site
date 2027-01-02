@@ -1,7 +1,7 @@
 ---
 title: "Wine Box Ceremony: Wording, Script, and How It Works"
 description: "Wine box ceremony wording and a complete officiant script: what goes in the box, where it fits, how to seal it, and when the couple should open it."
-pubDate: 2027-01-05
+pubDate: 2027-01-06T01:24:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

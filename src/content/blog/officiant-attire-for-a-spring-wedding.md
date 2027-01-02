@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for a Spring Wedding"
 description: "Pick officiant attire for a spring wedding with fresh colors, light layers for changeable weather, and shoes that handle gardens, lawns, and spring rain."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T17:53:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "How to Handle a Ring Bearer Mishap: Officiant Tips That Work"
 description: "How to handle a ring bearer mishap as officiant: prevention, calm recovery lines, backup rings, and keeping the ceremony joyful when kids improvise."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T15:38:00Z
 updatedDate: 2027-01-14
 category: nerves-delivery
 product: checklist

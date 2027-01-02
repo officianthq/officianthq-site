@@ -1,7 +1,7 @@
 ---
 title: "Sand Ceremony Wording: 10 Scripts for Blended Families and Couples"
 description: "Sand ceremony wording with 10 ready-to-read scripts for couples and blended families, plus setup tips, color meanings, and officiant cues that work."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T17:56:00Z
 updatedDate: 2027-01-04
 category: scripts-wording
 product: scripts

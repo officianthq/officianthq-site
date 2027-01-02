@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings for an Elopement Ceremony"
 description: "Wedding readings for an elopement ceremony that suit mountains, beaches, and courthouses, with short original wording for just the two of you."
-pubDate: 2027-01-09
+pubDate: 2027-01-10T00:20:00Z
 updatedDate: 2027-01-09
 category: "vows-readings"
 product: scripts

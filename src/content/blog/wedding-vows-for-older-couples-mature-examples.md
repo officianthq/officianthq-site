@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Older Couples: Mature Examples"
 description: "Wedding vows for older couples: mature, warm original examples honoring experience, blended families, and choosing love again with full hearts."
-pubDate: 2027-01-11
+pubDate: 2027-01-12T01:34:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

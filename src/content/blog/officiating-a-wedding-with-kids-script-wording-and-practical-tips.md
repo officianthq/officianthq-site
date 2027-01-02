@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Kids: Script, Wording and Practical Tips"
 description: "Officiating a wedding with kids involved, with script wording, roles for children, rehearsal tips, and calm backup plans for first-time officiants."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T19:48:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

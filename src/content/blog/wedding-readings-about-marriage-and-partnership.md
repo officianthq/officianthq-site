@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings About Marriage and Partnership"
 description: "Wedding readings about marriage and partnership, from classic public-domain passages to original wording on teamwork, friendship, and everyday love."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T23:16:00Z
 updatedDate: 2027-01-09
 category: "vows-readings"
 product: scripts

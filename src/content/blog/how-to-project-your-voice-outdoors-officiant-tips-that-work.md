@@ -1,7 +1,7 @@
 ---
 title: "How to Project Your Voice Outdoors: Officiant Tips That Work"
 description: "Project your voice outdoors as a wedding officiant with breath, pacing, microphone and seating tips so every guest hears the vows clearly and calmly."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T16:36:00Z
 updatedDate: 2027-01-17
 category: nerves-delivery
 product: checklist

@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Casual Wedding"
 description: "What to wear officiating a casual wedding: polished-but-relaxed outfit formulas, colors, shoes, and how to look like the officiant without overdressing."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T02:31:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

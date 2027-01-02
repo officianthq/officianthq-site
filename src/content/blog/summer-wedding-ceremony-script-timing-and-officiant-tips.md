@@ -1,7 +1,7 @@
 ---
 title: "Summer Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Summer wedding ceremony script, timing, and officiant tips for heat, shade, hydration, bugs, and keeping guests comfortable through the vows."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T23:19:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

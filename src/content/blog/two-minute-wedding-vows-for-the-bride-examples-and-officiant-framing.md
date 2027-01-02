@@ -1,7 +1,7 @@
 ---
 title: "Two-Minute Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Two-minute wedding vows for the bride: word counts, paced examples, officiant framing, and editing tips to fill the time without rambling on."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T00:36:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

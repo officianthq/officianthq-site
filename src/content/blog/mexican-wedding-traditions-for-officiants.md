@@ -1,7 +1,7 @@
 ---
 title: "Mexican Wedding Traditions for Officiants"
 description: "Learn Mexican wedding traditions for officiants, from padrinos and lazo to arras, mariachi and la víbora de la mar, explained respectfully for every guest."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T17:34:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

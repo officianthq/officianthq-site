@@ -1,7 +1,7 @@
 ---
 title: "Handfasting Wedding Ceremony Script for a Lakeside Wedding"
 description: "A complete handfasting wedding ceremony script for a lakeside wedding, with cord wording, timing, wind-proof setup tips, and a calm closing by the water."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T14:41:00Z
 updatedDate: 2027-01-14
 category: scripts-wording
 product: scripts

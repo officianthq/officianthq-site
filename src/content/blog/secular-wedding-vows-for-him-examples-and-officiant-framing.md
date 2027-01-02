@@ -1,7 +1,7 @@
 ---
 title: "Secular Wedding Vows for Him: Examples and Officiant Framing"
 description: "Secular wedding vows for him: non-religious examples full of warmth, plus officiant framing that honors the couple's values without faith language."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T21:05:00Z
 updatedDate: 2027-01-11
 category: "vows-readings"
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Surprise Wedding: Script, Wording and Practical Tips"
 description: "Officiating a surprise wedding with reveal script wording, guest communication, consent checks, license planning, and calm practical tips. today."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T19:29:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

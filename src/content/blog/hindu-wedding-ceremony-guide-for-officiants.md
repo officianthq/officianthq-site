@@ -1,7 +1,7 @@
 ---
 title: "Hindu Wedding Ceremony Guide for Friend Officiants"
 description: "A Hindu wedding ceremony guide for friend officiants explaining the priest's role, sacred fire, saptapadi steps, regional customs, and respectful guest support."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T16:52:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: bundle

@@ -1,7 +1,7 @@
 ---
 title: "What an Officiant Should Wear to a Garden Wedding"
 description: "What an officiant should wear to a garden wedding, from colors that suit greenery to shoes that survive lawns and fabrics for changing weather."
-pubDate: 2027-01-09
+pubDate: 2027-01-09T16:52:00Z
 updatedDate: 2027-01-09
 category: ceremony-planning
 product: bundle

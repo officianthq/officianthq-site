@@ -1,7 +1,7 @@
 ---
 title: "How to End a Wedding Ceremony Speech: Closings That Land"
 description: "Learn how to end a wedding ceremony speech with closings that land, from the final blessing and pronouncement to the kiss and recessional cue."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T15:48:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

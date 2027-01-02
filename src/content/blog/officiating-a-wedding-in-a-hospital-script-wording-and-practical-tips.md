@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding in a Hospital: Script, Wording and Practical Tips"
 description: "Officiating a wedding in a hospital: gentle script wording, coordination with staff, license and witness basics, and practical tips for a tender day."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T18:50:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: bundle

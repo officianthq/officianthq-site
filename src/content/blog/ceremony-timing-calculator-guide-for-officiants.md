@@ -1,7 +1,7 @@
 ---
 title: "Ceremony Timing Calculator Guide for Officiants"
 description: "A ceremony timing calculator guide for officiants: estimate minutes by section and word count, add processional and pauses, and fit the venue schedule."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T12:07:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: checklist

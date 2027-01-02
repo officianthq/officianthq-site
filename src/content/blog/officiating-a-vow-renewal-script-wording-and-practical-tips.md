@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Vow Renewal: Script, Wording and Practical Tips"
 description: "Officiating a vow renewal: script structure, wording that honors the years behind the couple, involving family, and practical tips including the legal note."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T19:29:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: bundle

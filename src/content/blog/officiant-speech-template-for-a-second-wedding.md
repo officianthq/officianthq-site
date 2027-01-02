@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Second Wedding"
 description: "An officiant speech template for a second wedding: warm welcome, honoring the past without dwelling, blended family lines, vows and pronouncement."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T19:10:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

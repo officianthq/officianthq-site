@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script With Unity Ritual"
 description: "A wedding ceremony script with a unity ritual, covering sand, candle, handfasting, and knot options with exact officiant wording and setup notes."
-pubDate: 2027-01-12
+pubDate: 2027-01-13T01:53:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

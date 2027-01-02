@@ -1,7 +1,7 @@
 ---
 title: "Fall Wedding Ceremony Script and Flow"
 description: "A fall wedding ceremony script and flow for friend officiants, with harvest-season wording, golden timing, and a warm, guest-friendly 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T13:43:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Unity Candle: Wording and Script"
 description: "Unity candle wording and a full officiant script: introducing the taper candles, parent lighting, couple lighting and closing lines that flow."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T23:58:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Courthouse Elopement Script and Wording"
 description: "A courthouse elopement script and wording guide with what to expect, short vows, ring lines, and tips for making a civic ceremony feel personal."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T14:44:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

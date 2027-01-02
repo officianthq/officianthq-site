@@ -1,7 +1,7 @@
 ---
 title: "10-Minute Wedding Ceremony Script: Balanced and Complete"
 description: "Use this 10-minute wedding ceremony script for a complete, balanced service with welcome, vows, rings, and pronouncement that never feels rushed."
-pubDate: 2027-01-06
+pubDate: 2027-01-06T21:08:00Z
 updatedDate: 2027-01-06
 category: scripts-wording
 product: scripts

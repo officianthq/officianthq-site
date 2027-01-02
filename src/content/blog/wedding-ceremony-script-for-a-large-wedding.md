@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Script for a Large Wedding"
 description: "A wedding ceremony script for a large wedding, with projection, pacing, and crowd-management wording for ceremonies of 150 guests or more today."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T23:00:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

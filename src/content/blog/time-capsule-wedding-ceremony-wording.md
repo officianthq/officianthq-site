@@ -1,7 +1,7 @@
 ---
 title: "Time Capsule Wedding Ceremony: Wording and How to Run It"
 description: "How to run a time capsule wedding ceremony: officiant wording, what to seal inside, when to open it, and logistics that keep the ritual smooth."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T19:00:00Z
 updatedDate: 2027-01-07
 category: scripts-wording
 product: scripts

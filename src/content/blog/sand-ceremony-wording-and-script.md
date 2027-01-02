@@ -1,7 +1,7 @@
 ---
 title: "Sand Ceremony: Wording and Script"
 description: "Sand ceremony wording and a full officiant script: what it means, setup checklist, pouring cues, family variations, and tips for wind and photos."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T23:58:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

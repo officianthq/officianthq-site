@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Mobility Needs: Script, Wording and Practical Tips"
 description: "Officiating a wedding with mobility needs: accessible ceremony layout, seated vows, processional planning, and dignified wording for every guest."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T19:10:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: bundle

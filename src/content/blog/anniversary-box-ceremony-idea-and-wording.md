@@ -1,7 +1,7 @@
 ---
 title: "Anniversary Box Ceremony Idea and Wording"
 description: "Anniversary box ceremony idea and wording for sealing mementos, notes, and small treasures to open together on a future milestone anniversary day."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T11:10:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "National Park Wedding Ceremony Script and Permits"
 description: "A national park wedding ceremony script with permit basics, Leave No Trace planning, short outdoor wording, and tips for weather, guests, and timing."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T22:12:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: scripts

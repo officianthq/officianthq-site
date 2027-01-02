@@ -1,7 +1,7 @@
 ---
 title: "Who Can Officiate a Wedding Explained: What Officiants Need to Know"
 description: "Who can officiate a wedding in the US explained: clergy, judges, online-ordained friends and state differences, plus how to confirm your authority legally."
-pubDate: 2027-01-19
+pubDate: 2027-01-20T02:50:00Z
 updatedDate: 2027-01-19
 category: legal-ordination
 product: checklist

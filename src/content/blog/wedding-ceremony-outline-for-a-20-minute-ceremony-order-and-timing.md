@@ -1,7 +1,7 @@
 ---
 title: "Wedding Ceremony Outline for a 20-Minute Ceremony: Order and Timing"
 description: "A wedding ceremony outline for a 20-minute ceremony: exact order of events, minute-by-minute timing, transitions and where readings and rituals fit."
-pubDate: 2027-01-18
+pubDate: 2027-01-19T01:14:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

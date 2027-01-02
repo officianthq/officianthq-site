@@ -1,7 +1,7 @@
 ---
 title: "Introducing the Couple: Recessional Wording"
 description: "Introducing the couple with recessional wording: name options, announcement examples, music cues, and how to send guests to the celebration."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T16:55:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

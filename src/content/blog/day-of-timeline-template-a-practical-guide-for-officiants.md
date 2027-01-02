@@ -1,7 +1,7 @@
 ---
 title: "Day-of Timeline Template: A Practical Guide for Officiants"
 description: "Day-of timeline template for wedding officiants: arrival, sound check, ceremony cues, license signing, and a printable run sheet you can adapt."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T12:46:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: checklist

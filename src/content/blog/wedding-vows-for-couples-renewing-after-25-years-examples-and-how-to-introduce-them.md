@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Couples Renewing After 25 Years: Examples and How to Introduce Them"
 description: "Wedding vows for couples renewing after 25 years, with original examples, introduction wording, and guidance for honoring a quarter century together."
-pubDate: 2027-01-15
+pubDate: 2027-01-16T01:14:00Z
 updatedDate: 2027-01-15
 category: "vows-readings"
 product: scripts

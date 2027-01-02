@@ -1,7 +1,7 @@
 ---
 title: "Mountain Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "Mountain wedding ceremony script, timing, altitude and weather tips, sound advice, and officiant wording for a scenic outdoor celebration. today."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T16:17:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: scripts

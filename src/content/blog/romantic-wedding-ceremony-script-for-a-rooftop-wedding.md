@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Ceremony Script for a Rooftop Wedding"
 description: "A romantic wedding ceremony script for a rooftop wedding, with original city-skyline wording, wind and sound tips, and a sunset-timed flow for officiants."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T22:02:00Z
 updatedDate: 2027-01-19
 category: scripts-wording
 product: scripts

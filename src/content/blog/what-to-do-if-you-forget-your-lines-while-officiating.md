@@ -1,7 +1,7 @@
 ---
 title: "What to Do If You Forget Your Lines While Officiating"
 description: "Forgot your lines while officiating? Calm, practical recovery moves, backup script tricks, and exact phrases to keep the ceremony moving smoothly."
-pubDate: 2027-01-06
+pubDate: 2027-01-07T01:24:00Z
 updatedDate: 2027-01-06
 category: nerves-delivery
 product: scripts

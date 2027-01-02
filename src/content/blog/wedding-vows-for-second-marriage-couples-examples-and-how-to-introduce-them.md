@@ -1,7 +1,7 @@
 ---
 title: "Wedding Vows for Second-Marriage Couples: Examples and How to Introduce Them"
 description: "Wedding vows for second-marriage couples: hopeful examples honoring experience and blended families, plus officiant introductions that set the right tone."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T01:53:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

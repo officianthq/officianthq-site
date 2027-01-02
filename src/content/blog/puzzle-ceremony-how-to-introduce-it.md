@@ -1,7 +1,7 @@
 ---
 title: "Puzzle Ceremony: How to Introduce It"
 description: "How to introduce a puzzle ceremony as officiant: exact wording, setup and timing, missing-piece symbolism, and how it works with kids and blended families."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T21:43:00Z
 updatedDate: 2027-01-13
 category: ceremony-planning
 product: scripts

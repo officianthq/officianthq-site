@@ -1,7 +1,7 @@
 ---
 title: "Handfasting vs Unity Candle Compared"
 description: "Handfasting vs unity candle compared: symbolism, guest involvement, outdoor practicality and keepsakes, so you can choose the unity ritual that feels like you."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T13:43:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

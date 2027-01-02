@@ -1,7 +1,7 @@
 ---
 title: "Barn Wedding Ceremony Script: Rustic Wording That Fits the Setting"
 description: "Use this barn wedding ceremony script with rustic, heartfelt wording for the welcome, vows, rings, and pronouncement — plus officiant delivery tips."
-pubDate: 2027-01-05
+pubDate: 2027-01-05T11:32:00Z
 updatedDate: 2027-01-05
 category: scripts-wording
 product: scripts

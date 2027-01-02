@@ -1,7 +1,7 @@
 ---
 title: "Wedding Readings for a Second Marriage: 10 Honest Choices"
 description: "Ten wedding readings for a second marriage that honor experience, blended families, and chosen love, with delivery tips and wording for friend officiants."
-pubDate: 2027-01-04
+pubDate: 2027-01-05T00:20:00Z
 updatedDate: 2027-01-04
 category: "vows-readings"
 product: scripts

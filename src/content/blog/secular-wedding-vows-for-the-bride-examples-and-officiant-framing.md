@@ -1,7 +1,7 @@
 ---
 title: "Secular Wedding Vows for the Bride: Examples and Officiant Framing"
 description: "Secular wedding vows for the bride with original examples, officiant framing, humanist language and tips for a heartfelt ceremony without religious wording."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T20:26:00Z
 updatedDate: 2027-01-12
 category: "vows-readings"
 product: scripts

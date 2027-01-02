@@ -1,7 +1,7 @@
 ---
 title: "First Kiss Announcement Wording: Religious Examples for Officiants"
 description: "Religious first kiss announcement wording for officiants: reverent pronouncement and kiss lines, blessing options, timing, and photo-friendly delivery."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T13:05:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "Time Capsule: Ideas for Outdoor Weddings"
 description: "Time capsule ideas for outdoor weddings: what to include, ceremony wording, weatherproof containers, guest participation, and opening-date planning."
-pubDate: 2027-01-17
+pubDate: 2027-01-18T00:17:00Z
 updatedDate: 2027-01-17
 category: ceremony-planning
 product: scripts

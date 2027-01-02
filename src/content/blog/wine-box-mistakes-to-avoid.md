@@ -1,7 +1,7 @@
 ---
 title: "Wine Box: Mistakes to Avoid"
 description: "Wine box mistakes to avoid: sealing letters you will regret, wrong bottles, missing tools, and timing errors, plus how officiants can run the ritual smoothly."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T02:50:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

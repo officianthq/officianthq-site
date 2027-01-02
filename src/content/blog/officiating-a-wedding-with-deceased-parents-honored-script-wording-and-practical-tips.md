@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Wedding With Deceased Parents Honored: Script, Wording and Practical Tips"
 description: "Officiating a wedding with deceased parents honored: script, wording, and practical tips for remembrance that comforts without overwhelming the celebration."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T20:26:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

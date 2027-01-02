@@ -1,7 +1,7 @@
 ---
 title: "Muslim Wedding Ceremony Guide for Friend Officiants"
 description: "A Muslim wedding ceremony guide for friend officiants explaining the nikah, mahr, witnesses, imam roles, and respectful support across cultures and families."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T21:08:00Z
 updatedDate: 2027-01-10
 category: ceremony-planning
 product: bundle

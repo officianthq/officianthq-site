@@ -1,7 +1,7 @@
 ---
 title: "Ring Warming: Meaning and History"
 description: "Ring warming meaning and history: where the guest blessing ritual comes from, what it symbolizes, and how officiants can run it without losing the rings."
-pubDate: 2027-01-14
+pubDate: 2027-01-14T22:22:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

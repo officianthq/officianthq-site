@@ -1,7 +1,7 @@
 ---
 title: "Declaration of Intent Wording: Secular Examples for Officiants"
 description: "Secular declaration of intent wording for officiants: clear, non-religious I-do questions, modern and short examples, delivery tips, and legal cautions."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T12:46:00Z
 updatedDate: 2027-01-16
 category: scripts-wording
 product: scripts

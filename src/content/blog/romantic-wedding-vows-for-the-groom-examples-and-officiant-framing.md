@@ -1,7 +1,7 @@
 ---
 title: "Romantic Wedding Vows for the Groom: Examples and Officiant Framing"
 description: "Romantic wedding vows for the groom, with heartfelt examples and warm officiant framing lines to introduce them beautifully at the ceremony."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T23:00:00Z
 updatedDate: 2027-01-13
 category: "vows-readings"
 product: scripts

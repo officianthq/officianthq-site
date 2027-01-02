@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Second Marriage Ceremony"
 description: "Officiating a second marriage ceremony means honoring experience without dwelling on the past. Use respectful wording, vows, and family touches that fit."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T18:50:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

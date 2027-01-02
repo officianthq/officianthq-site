@@ -1,7 +1,7 @@
 ---
 title: "Muslim Wedding Ceremony Traditions Explained"
 description: "Understand Muslim wedding ceremony traditions, including the nikah, mahr and walima, and why an imam or qualified officiant should lead the marriage contract."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T18:31:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

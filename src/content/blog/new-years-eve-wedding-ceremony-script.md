@@ -1,7 +1,7 @@
 ---
 title: "New Year's Eve Wedding Ceremony Script and Countdown"
 description: "A New Year's Eve wedding ceremony script with countdown wording, midnight timing plan, festive readings, and tips for keeping guests energized and on schedule."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T23:16:00Z
 updatedDate: 2027-01-10
 category: scripts-wording
 product: scripts

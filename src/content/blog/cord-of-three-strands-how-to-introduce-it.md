@@ -1,7 +1,7 @@
 ---
 title: "Cord of Three Strands: How to Introduce It"
 description: "How to introduce a cord of three strands ceremony with respectful wording, braiding steps, setup tips and options for Christian and interfaith couples."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T12:26:00Z
 updatedDate: 2027-01-11
 category: ceremony-planning
 product: scripts

@@ -1,7 +1,7 @@
 ---
 title: "How to Practice an Officiant Script Aloud"
 description: "How to practice an officiant script aloud: timed read-throughs, marking breaths and names, recording yourself, and rehearsing cues without over-drilling."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T15:19:00Z
 updatedDate: 2027-01-19
 category: nerves-delivery
 product: checklist

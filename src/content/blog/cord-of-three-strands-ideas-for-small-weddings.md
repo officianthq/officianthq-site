@@ -1,7 +1,7 @@
 ---
 title: "Cord of Three Strands: Ideas for Small Weddings"
 description: "Cord of three strands ideas for small weddings, with braiding cues, faith and secular wording, family roles and intimate ceremony setup tips."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T11:48:00Z
 updatedDate: 2027-01-20
 category: ceremony-planning
 product: scripts

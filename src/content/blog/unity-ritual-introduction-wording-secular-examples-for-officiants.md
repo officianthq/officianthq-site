@@ -1,7 +1,7 @@
 ---
 title: "Unity Ritual Introduction Wording: Secular Examples for Officiants"
 description: "Secular unity ritual introduction wording for officiants: clear, non-religious examples for candles, sand, handfasting, tree planting, and more."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T23:58:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

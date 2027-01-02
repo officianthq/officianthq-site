@@ -1,7 +1,7 @@
 ---
 title: "Native American Wedding Ceremony Traditions: An Officiant Guide"
 description: "Native American wedding traditions for officiants: tribal diversity, permission, respectful roles, and how to support a couple without appropriating sacred."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T18:50:00Z
 updatedDate: 2027-01-18
 category: ceremony-planning
 product: bundle

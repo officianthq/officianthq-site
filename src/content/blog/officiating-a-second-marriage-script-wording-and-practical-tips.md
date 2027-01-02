@@ -4,8 +4,7 @@ title: "Officiating a Second Marriage: Script, Wording and Practical Tips"
 
 description: "Officiating a second marriage with warmth and tact: script wording that honors the past, includes children, and celebrates this choice without comparisons."
 
-pubDate: 2027-01-12
-
+pubDate: 2027-01-12T17:34:00Z
 updatedDate: 2027-01-12
 
 category: ceremony-planning

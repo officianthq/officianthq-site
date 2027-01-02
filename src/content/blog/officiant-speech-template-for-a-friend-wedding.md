@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Friend Wedding"
 description: "An officiant speech template for a friend wedding, with a fill-in structure, personal story prompts, humor guardrails and timing tips for first-time officiants."
-pubDate: 2027-01-11
+pubDate: 2027-01-11T18:12:00Z
 updatedDate: 2027-01-11
 category: scripts-wording
 product: scripts

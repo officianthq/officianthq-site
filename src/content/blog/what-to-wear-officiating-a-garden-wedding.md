@@ -1,7 +1,7 @@
 ---
 title: "What to Wear Officiating a Garden Wedding"
 description: "What to wear officiating a garden wedding: outfit formulas for women and men, colors that photograph well, shoes for grass, weather layers, and what to avoid."
-pubDate: 2027-01-16
+pubDate: 2027-01-17T02:50:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

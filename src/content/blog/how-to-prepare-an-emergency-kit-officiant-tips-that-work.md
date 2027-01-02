@@ -1,7 +1,7 @@
 ---
 title: "How to Prepare an Emergency Kit: Officiant Tips That Work"
 description: "How to prepare an officiant emergency kit: script backups, license supplies, comfort items, tech spares, and a packing system that prevents panic."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T14:41:00Z
 updatedDate: 2027-01-20
 category: nerves-delivery
 product: checklist

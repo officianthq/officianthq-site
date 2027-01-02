@@ -1,7 +1,7 @@
 ---
 title: "Christian Wedding Ceremony Script and Order"
 description: "Use this Christian wedding ceremony script and order with readings, prayer, vows and rings, plus notes on when a pastor or priest should lead instead."
-pubDate: 2027-01-18
+pubDate: 2027-01-18T12:07:00Z
 updatedDate: 2027-01-18
 category: scripts-wording
 product: scripts

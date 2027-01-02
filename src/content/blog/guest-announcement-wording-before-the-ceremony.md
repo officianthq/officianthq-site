@@ -1,7 +1,7 @@
 ---
 title: "Guest Announcement Wording Before the Ceremony"
 description: "Guest announcement wording before the ceremony: phones, seating, photos, and timing announcements that sound warm instead of bossy or awkward on the day."
-pubDate: 2027-01-13
+pubDate: 2027-01-13T14:41:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

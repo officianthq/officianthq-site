@@ -1,7 +1,7 @@
 ---
 title: "Barn Wedding Ceremony Script and Flow"
 description: "A barn wedding ceremony script and flow for first-time officiants, with warm rustic wording, echo-aware pacing, and a relaxed 20-minute order."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T11:29:00Z
 updatedDate: 2027-01-17
 category: scripts-wording
 product: scripts

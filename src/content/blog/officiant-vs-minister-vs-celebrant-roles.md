@@ -1,7 +1,7 @@
 ---
 title: "Officiant vs Minister vs Celebrant Roles"
 description: "Officiant vs minister vs celebrant: what each title means, who can legally marry you, and which role fits a religious, civil or friend-led wedding ceremony."
-pubDate: 2027-01-20
+pubDate: 2027-01-20T18:31:00Z
 updatedDate: 2027-01-20
 category: legal-ordination
 product: checklist

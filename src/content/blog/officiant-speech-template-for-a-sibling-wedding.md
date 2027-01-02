@@ -1,7 +1,7 @@
 ---
 title: "Officiant Speech Template for a Sibling Wedding"
 description: "An officiant speech template for a sibling wedding, with a warm opening, one kind story, vows transition and closing for your brother or sister."
-pubDate: 2027-01-12
+pubDate: 2027-01-12T16:55:00Z
 updatedDate: 2027-01-12
 category: scripts-wording
 product: scripts

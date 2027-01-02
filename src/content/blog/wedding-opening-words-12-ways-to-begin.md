@@ -1,7 +1,7 @@
 ---
 title: "Wedding Opening Words: 12 Ways to Begin"
 description: "Wedding opening words in 12 styles, from traditional and romantic to funny and brief, so a friend officiant can begin the ceremony with calm."
-pubDate: 2027-01-13
+pubDate: 2027-01-14T00:55:00Z
 updatedDate: 2027-01-13
 category: scripts-wording
 product: scripts

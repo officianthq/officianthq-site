@@ -1,7 +1,7 @@
 ---
 title: "Officiant Attire for Women: Colors, Shoes and Comfort"
 description: "Officiant attire for women: colors, shoes, and comfort choices that look authoritative in photos and feel good through long ceremonies and receptions."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T18:12:00Z
 updatedDate: 2027-01-19
 category: ceremony-planning
 product: bundle

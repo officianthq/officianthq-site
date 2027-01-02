@@ -1,7 +1,7 @@
 ---
 title: "How to Write Traditional Wedding Vows: A Step-by-Step Guide"
 description: "How to write traditional wedding vows step by step, with classic structure, modern adaptations, officiant guidance, and examples you can personalize."
-pubDate: 2027-01-17
+pubDate: 2027-01-17T16:55:00Z
 updatedDate: 2027-01-17
 category: "vows-readings"
 product: scripts

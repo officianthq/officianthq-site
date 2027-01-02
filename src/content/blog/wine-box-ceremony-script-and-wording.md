@@ -1,7 +1,7 @@
 ---
 title: "Wine Box Ceremony Script and Wording"
 description: "A wine box ceremony script and wording for sealing a bottle and love letters to open on an anniversary or during a hard season of their marriage."
-pubDate: 2027-01-14
+pubDate: 2027-01-15T02:31:00Z
 updatedDate: 2027-01-14
 category: ceremony-planning
 product: scripts

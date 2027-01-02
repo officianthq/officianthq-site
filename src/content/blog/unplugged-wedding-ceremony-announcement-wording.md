@@ -1,7 +1,7 @@
 ---
 title: "Unplugged Wedding Announcement Wording: 10 Polite Scripts"
 description: "Unplugged wedding announcement wording with 10 polite scripts for officiants, plus timing, signage, and photo-moment tips that keep guests smiling."
-pubDate: 2027-01-07
+pubDate: 2027-01-07T21:08:00Z
 updatedDate: 2027-01-07
 category: ceremony-planning
 product: scripts

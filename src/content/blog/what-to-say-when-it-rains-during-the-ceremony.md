@@ -1,7 +1,7 @@
 ---
 title: "What to Say When It Rains Mid-Ceremony: Calm Officiant Scripts"
 description: "What to say when it rains during the ceremony: calm, word-for-word officiant lines for light drizzle, a sudden downpour, moving indoors, and starting again."
-pubDate: 2027-01-04
+pubDate: 2027-01-05T01:24:00Z
 updatedDate: 2027-01-04
 category: nerves-delivery
 product: scripts

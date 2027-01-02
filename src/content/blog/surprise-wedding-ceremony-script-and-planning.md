@@ -1,7 +1,7 @@
 ---
 title: "Surprise Wedding Ceremony: Script and Planning Guide for Officiants"
 description: "Plan a surprise wedding ceremony with a ready-to-read reveal script, secrecy checklist, legal paperwork tips, and timing cues for friend officiants."
-pubDate: 2027-01-04
+pubDate: 2027-01-04T20:04:00Z
 updatedDate: 2027-01-04
 category: ceremony-planning
 product: scripts

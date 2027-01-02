@@ -1,7 +1,7 @@
 ---
 title: "How Long Is a Marriage License Valid? State Basics"
 description: "How long is a marriage license valid? Learn waiting periods, expiration windows, return deadlines, and how to confirm your license dates with the clerk."
-pubDate: 2027-01-10
+pubDate: 2027-01-10T17:56:00Z
 updatedDate: 2027-01-10
 category: legal-ordination
 product: checklist

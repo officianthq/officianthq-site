@@ -1,7 +1,7 @@
 ---
 title: "Guest Blessing: Mistakes to Avoid"
 description: "Guest blessing mistakes to avoid as an officiant: timing, wording, crowd control, and inclusive phrasing that keeps every guest comfortable."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T14:02:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

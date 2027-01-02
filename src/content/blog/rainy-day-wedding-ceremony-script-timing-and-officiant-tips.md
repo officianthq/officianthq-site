@@ -1,7 +1,7 @@
 ---
 title: "Rainy Day Wedding Ceremony: Script, Timing and Officiant Tips"
 description: "A rainy day wedding ceremony script with timing, backup-plan cues, umbrella logistics and calm officiant wording for wet-weather celebrations."
-pubDate: 2027-01-15
+pubDate: 2027-01-15T21:43:00Z
 updatedDate: 2027-01-15
 category: ceremony-planning
 product: scripts

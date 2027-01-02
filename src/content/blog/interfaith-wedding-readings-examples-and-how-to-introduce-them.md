@@ -1,7 +1,7 @@
 ---
 title: "Interfaith Wedding Readings: Examples and How to Introduce Them"
 description: "Interfaith wedding readings: examples and how to introduce them respectfully, balancing two traditions with framing lines guests of every background can follow."
-pubDate: 2027-01-19
+pubDate: 2027-01-19T16:36:00Z
 updatedDate: 2027-01-19
 category: "vows-readings"
 product: scripts

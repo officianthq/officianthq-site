@@ -1,7 +1,7 @@
 ---
 title: "Japanese Wedding Ceremony Traditions: An Officiant Guide"
 description: "Japanese wedding ceremony traditions for officiants, including Shinto and Western-style elements, san-san-kudo, family roles, and respectful guidance."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T15:19:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle

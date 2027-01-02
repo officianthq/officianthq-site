@@ -1,7 +1,7 @@
 ---
 title: "Officiating a Blended Family Wedding Ceremony"
 description: "Officiating a blended family wedding ceremony? Honor children without pressure, choose family vows and unity rituals, and use wording that welcomes everyone."
-pubDate: 2027-01-16
+pubDate: 2027-01-16T17:14:00Z
 updatedDate: 2027-01-16
 category: ceremony-planning
 product: bundle
