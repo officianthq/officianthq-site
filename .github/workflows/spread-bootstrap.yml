@@ -139,20 +139,20 @@ jobs:
             ('      - name: Trigger Vercel Deploy Hook', steps + '      - name: Trigger Vercel Deploy Hook'),
           ])
           patch('src/pages/admin/index.astro', [
-            ('const scheduledByDate = new Map<string, typeof scheduled>();\nfor (const p of scheduled) {\n  const day = p.data.pubDate.toISOString().slice(0, 10);',
-             'const etDayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });\nconst etTimeFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", timeZoneName: "short" });\nconst scheduledByDate = new Map<string, typeof scheduled>();\nfor (const p of scheduled) {\n  const day = etDayFmt.format(p.data.pubDate);'),
-            ('<h3>{day} — {posts.length}', '<h3>{day} (ET) — {posts.length}'),
-            ('<span class="sched-cat">{p.data.category}</span>',
-             '<span class="sched-cat">{etTimeFmt.format(p.data.pubDate)}</span><span class="sched-cat">{p.data.category}</span>'),
-            ('They publish automatically on their date.',
-             'They publish automatically at their staggered US Eastern times (6am-10pm ET) on the hourly redeploy.'),
+            ('const scheduledByDate = new Map<string, typeof scheduledPosts>();',
+             'const etDayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });\nconst etTimeFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", timeZoneName: "short" });\nconst scheduledByDate = new Map<string, typeof scheduledPosts>();'),
+            ('const day = p.data.pubDate.toISOString().slice(0, 10);',
+             'const day = etDayFmt.format(p.data.pubDate);'),
+            ('<h3 class="sans">{day} — {dayPosts.length} articles</h3>',
+             '<h3 class="sans">{day} (ET) — {dayPosts.length} articles</h3>'),
+            ('<br /><span class="muted">/blog/{p.id}',
+             '<br /><span class="muted">{etTimeFmt.format(p.data.pubDate)} · /blog/{p.id}'),
+            ('Future-dated articles grouped by publish date.',
+             'Future-dated articles grouped by US Eastern publish date, staggered across 6am-10pm ET and live on the hourly redeploy.'),
             ('automatic within 4 hours', 'automatic within 1 hour (hourly redeploy)'),
-            ('new Date(p.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })',
-             'new Date(p.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })'),
+            ('new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })',
+             'new Date(it.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })'),
           ])
-          patch('src/pages/admin/index.astro', [
-            ('grid-template-columns: 1fr auto auto;', 'grid-template-columns: 1fr auto auto auto;'),
-          ], required=False)
           patch('src/utils.ts', [
             ('// Daily redeploy (GitHub Action)',
              '// Hourly redeploy (GitHub Action); scripts/spread-publishing.mjs staggers\n// scheduled pubDates across 6am-10pm ET, stored as UTC datetimes.'),
@@ -178,7 +178,7 @@ jobs:
           node scripts/spread-publishing.mjs
           echo '--- tomorrow batch (UTC) ---'
           grep -h "^pubDate: $(date -u -d tomorrow +%F)T" src/content/blog/*.md | sort | uniq -c
-          echo '--- remaining future date-only pubDates ---'
+          echo '--- remaining date-only pubDates (past/today only expected) ---'
           grep -hE '^pubDate: [0-9]{4}-[0-9]{2}-[0-9]{2}$' src/content/blog/*.md | sort | uniq -c | tail -5 || true
       - name: Validate build
         run: |
