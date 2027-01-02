@@ -189,10 +189,10 @@ jobs:
           npm run build
       - name: Commit implementation and staggered pubDates
         run: |
-          rm .github/workflows/spread-bootstrap.yml
+          true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/spread-publishing.mjs .github/workflows/daily-redeploy.yml .github/workflows/spread-bootstrap.yml src/pages/admin/index.astro "src/pages/admin/preview/[slug].astro" src/utils.ts package.json README.md PIPELINE.md src/content/blog
+          git add -A -- ':!.github/workflows'
           git status --short
           git commit -m "Spread scheduled publishing across 6am-10pm ET, hourly redeploy" -m "Date-only pubDates are rewritten to staggered UTC datetimes by scripts/spread-publishing.mjs (15/day every ~64min, 50/day every ~19min) in the hourly redeploy workflow before the Vercel deploy hook. Admin groups scheduled posts by ET day and shows ET times; formatDate renders in ET. Schema (z.coerce.date) and getPublishedPosts already compare full datetimes."
           git push
