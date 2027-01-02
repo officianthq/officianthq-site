@@ -150,14 +150,17 @@ jobs:
             ('Future-dated articles grouped by publish date.',
              'Future-dated articles grouped by US Eastern publish date, staggered across 6am-10pm ET and live on the hourly redeploy.'),
             ('automatic within 4 hours', 'automatic within 1 hour (hourly redeploy)'),
-            ('new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })',
-             'new Date(it.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })'),
+            ('new Date(it.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year:',
+             'new Date(it.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", month: "short", day: "numeric", year:'),
           ])
+          patch('src/pages/admin/preview/[slug].astro', [
+            ('timeZone: "UTC"', 'timeZone: "America/New_York"'),
+          ], required=False)
           patch('src/utils.ts', [
             ('// Daily redeploy (GitHub Action)',
              '// Hourly redeploy (GitHub Action); scripts/spread-publishing.mjs staggers\n// scheduled pubDates across 6am-10pm ET, stored as UTC datetimes.'),
-            ('    month: "long",\n    day: "numeric",\n    year: "numeric",',
-             '    month: "long",\n    day: "numeric",\n    year: "numeric",\n    timeZone: "America/New_York",'),
+            ('return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });',
+             'return d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "America/New_York" });'),
           ])
           patch('package.json', [
             ('"build": "astro build",', '"build": "astro build",\n    "spread": "node scripts/spread-publishing.mjs",'),
@@ -189,7 +192,7 @@ jobs:
           rm .github/workflows/spread-bootstrap.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add scripts/spread-publishing.mjs .github/workflows/daily-redeploy.yml .github/workflows/spread-bootstrap.yml src/pages/admin/index.astro src/utils.ts package.json README.md PIPELINE.md src/content/blog
+          git add scripts/spread-publishing.mjs .github/workflows/daily-redeploy.yml .github/workflows/spread-bootstrap.yml src/pages/admin/index.astro "src/pages/admin/preview/[slug].astro" src/utils.ts package.json README.md PIPELINE.md src/content/blog
           git status --short
           git commit -m "Spread scheduled publishing across 6am-10pm ET, hourly redeploy" -m "Date-only pubDates are rewritten to staggered UTC datetimes by scripts/spread-publishing.mjs (15/day every ~64min, 50/day every ~19min) in the hourly redeploy workflow before the Vercel deploy hook. Admin groups scheduled posts by ET day and shows ET times; formatDate renders in ET. Schema (z.coerce.date) and getPublishedPosts already compare full datetimes."
           git push
