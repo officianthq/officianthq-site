@@ -1,0 +1,195 @@
+name: Spread publishing bootstrap (one-off)
+
+on:
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  implement:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Write spread script and patch site
+        run: |
+          python3 <<'PY'
+          import pathlib
+          def patch(path, pairs, required=True):
+              p = pathlib.Path(path); s = p.read_text()
+              for old, new in pairs:
+                  if old not in s:
+                      if required: raise SystemExit(f'NOT FOUND in {path}: {old[:90]}')
+                      print(f'warn: not found in {path}: {old[:60]}'); continue
+                  s = s.replace(old, new, 1)
+              p.write_text(s); print('patched', path)
+          script = r'''
+          // Spread scheduled articles across the US Eastern daytime window.
+          //
+          // Articles are scheduled with a date-only pubDate (e.g. 2027-01-03),
+          // which Astro coerces to midnight UTC, so a whole day's batch used to
+          // go live at once on the first redeploy after midnight UTC.
+          // This script rewrites each future date-only pubDate to a full UTC
+          // datetime, spreading that day's articles evenly (centered slots)
+          // across 6:00am-10:00pm America/New_York, DST-aware:
+          //   15/day -> every ~64 min, 6:32am-9:28pm ET
+          //   50/day -> every ~19 min, 6:10am-9:50pm ET (25-min spacing cannot
+          //             fit 50 posts inside a 16-hour window)
+          // Idempotent: articles that already carry a time (including explicit
+          // admin publish times) are left untouched, so rerunning is a no-op
+          // and new date-only batches get spread on the next hourly redeploy.
+          // Usage: node scripts/spread-publishing.mjs [--dry-run]
+          import fs from 'node:fs';
+          import path from 'node:path';
+          const BLOG_DIR = 'src/content/blog';
+          const TZ = 'America/New_York';
+          const START_MIN = 6 * 60;   // 6:00am ET
+          const END_MIN = 22 * 60;    // 10:00pm ET
+          const dryRun = process.argv.includes('--dry-run');
+          const partsFmt = new Intl.DateTimeFormat('en-US', {
+            timeZone: TZ, hourCycle: 'h23',
+            year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', second: '2-digit',
+          });
+          function etParts(date) {
+            const o = {};
+            for (const p of partsFmt.formatToParts(date)) o[p.type] = Number(p.value);
+            return o;
+          }
+          const pad = (n) => String(n).padStart(2, '0');
+          const nowParts = etParts(new Date());
+          const etToday = `${nowParts.year}-${pad(nowParts.month)}-${pad(nowParts.day)}`;
+          const etNowMin = nowParts.hour * 60 + nowParts.minute;
+          // UTC instant for a wall-clock time (minutes after midnight) in ET on dateStr.
+          function etToUtc(dateStr, minutes) {
+            const [y, m, d] = dateStr.split('-').map(Number);
+            const target = Date.UTC(y, m - 1, d, 0, minutes);
+            let guess = target;
+            for (let i = 0; i < 3; i++) {
+              const p = etParts(new Date(guess));
+              const seen = Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second);
+              guess += target - seen;
+            }
+            return new Date(guess);
+          }
+          const hhmm = (min) => `${pad(Math.floor(min / 60))}:${pad(min % 60)}`;
+          const byDate = new Map();
+          for (const file of fs.readdirSync(BLOG_DIR).filter((f) => f.endsWith('.md')).sort()) {
+            const full = path.join(BLOG_DIR, file);
+            const text = fs.readFileSync(full, 'utf8');
+            if (/^draft:\s*true\s*$/m.test(text)) continue;
+            const match = text.match(/^pubDate:\s*"?(\d{4}-\d{2}-\d{2})"?\s*$/m);
+            if (!match) continue; // already a datetime, or no pubDate
+            const date = match[1];
+            // Future days always; today only before the window opens, so
+            // articles already live are never unpublished by a late run.
+            if (date < etToday || (date === etToday && etNowMin >= START_MIN)) continue;
+            if (!byDate.has(date)) byDate.set(date, []);
+            byDate.get(date).push({ file, full, text });
+          }
+          let changed = 0;
+          for (const [date, items] of [...byDate.entries()].sort()) {
+            const n = items.length;
+            const slot = (END_MIN - START_MIN) / n;
+            console.log(`${date}: ${n} article(s), every ~${Math.round(slot)} min ET`);
+            items.forEach((item, i) => {
+              const minutes = Math.round(START_MIN + (i + 0.5) * slot);
+              const iso = etToUtc(date, minutes).toISOString().replace(/\.000Z$/, 'Z');
+              console.log(`  ${hhmm(minutes)} ET  ${iso}  ${item.file}`);
+              if (!dryRun) {
+                fs.writeFileSync(item.full, item.text.replace(
+                  /^pubDate:\s*"?\d{4}-\d{2}-\d{2}"?\s*$/m, `pubDate: ${iso}`));
+              }
+              changed++;
+            });
+          }
+          console.log(changed === 0
+            ? 'No future date-only scheduled articles to spread.'
+            : `${dryRun ? 'Would spread' : 'Spread'} ${changed} article(s).`);
+          '''
+          pathlib.Path('scripts/spread-publishing.mjs').write_text(script.lstrip('\n'))
+          print('wrote scripts/spread-publishing.mjs')
+          steps = '''      - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                node-version: 22
+            - name: Spread scheduled articles across 6am-10pm ET
+              run: node scripts/spread-publishing.mjs
+            - name: Commit staggered pubDates
+              run: |
+                if [ -n "$(git status --porcelain src/content/blog)" ]; then
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git add src/content/blog
+                  git commit -m "Spread scheduled articles across the day (6am-10pm ET)"
+                  git push
+                else
+                  echo "No date-only scheduled articles to spread."
+                fi
+          '''
+          patch('.github/workflows/daily-redeploy.yml', [
+            ('name: Redeploy for scheduled posts (every 4 hours)',
+             'name: Redeploy for scheduled posts (hourly, staggered 6am-10pm ET)'),
+            ('- cron: "0 */4 * * *"', '- cron: "2 * * * *" # hourly; spread script assigns ET times'),
+            ('\njobs:', '\npermissions:\n  contents: write\n\nconcurrency:\n  group: scheduled-redeploy\n  cancel-in-progress: false\n\njobs:'),
+            ('      - name: Trigger Vercel Deploy Hook', steps + '      - name: Trigger Vercel Deploy Hook'),
+          ])
+          patch('src/pages/admin/index.astro', [
+            ('const scheduledByDate = new Map<string, typeof scheduled>();\nfor (const p of scheduled) {\n  const day = p.data.pubDate.toISOString().slice(0, 10);',
+             'const etDayFmt = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" });\nconst etTimeFmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit", timeZoneName: "short" });\nconst scheduledByDate = new Map<string, typeof scheduled>();\nfor (const p of scheduled) {\n  const day = etDayFmt.format(p.data.pubDate);'),
+            ('<h3>{day} — {posts.length}', '<h3>{day} (ET) — {posts.length}'),
+            ('<span class="sched-cat">{p.data.category}</span>',
+             '<span class="sched-cat">{etTimeFmt.format(p.data.pubDate)}</span><span class="sched-cat">{p.data.category}</span>'),
+            ('They publish automatically on their date.',
+             'They publish automatically at their staggered US Eastern times (6am-10pm ET) on the hourly redeploy.'),
+            ('automatic within 4 hours', 'automatic within 1 hour (hourly redeploy)'),
+            ('new Date(p.pubDate).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" })',
+             'new Date(p.pubDate).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", year: "numeric", hour: "numeric", minute: "2-digit" })'),
+          ])
+          patch('src/pages/admin/index.astro', [
+            ('grid-template-columns: 1fr auto auto;', 'grid-template-columns: 1fr auto auto auto;'),
+          ], required=False)
+          patch('src/utils.ts', [
+            ('// Daily redeploy (GitHub Action)',
+             '// Hourly redeploy (GitHub Action); scripts/spread-publishing.mjs staggers\n// scheduled pubDates across 6am-10pm ET, stored as UTC datetimes.'),
+            ('    month: "long",\n    day: "numeric",\n    year: "numeric",',
+             '    month: "long",\n    day: "numeric",\n    year: "numeric",\n    timeZone: "America/New_York",'),
+          ])
+          patch('package.json', [
+            ('"build": "astro build",', '"build": "astro build",\n    "spread": "node scripts/spread-publishing.mjs",'),
+          ])
+          for doc in ('README.md', 'PIPELINE.md'):
+              p = pathlib.Path(doc)
+              if p.exists():
+                  s = p.read_text().replace('every 4 hours', 'every hour').replace('within 4 hours', 'within 1 hour')
+                  p.write_text(s); print('docs', doc)
+          pipe = pathlib.Path('PIPELINE.md')
+          if pipe.exists() and 'spread-publishing' not in pipe.read_text():
+              pipe.write_text(pipe.read_text() + '\n\n## Staggered publishing\n\nSchedule articles with a date-only `pubDate`. The hourly redeploy workflow first runs `scripts/spread-publishing.mjs`, which rewrites each future date-only `pubDate` to a UTC datetime spread evenly across 6am-10pm US Eastern that day (15/day = every ~64 min; 50/day = every ~19 min), commits the change, then triggers the Vercel deploy. Articles that already have a time are never moved. Run `npm run spread -- --dry-run` to preview.\n')
+          PY
+      - name: Spread scheduled articles (and verify idempotence)
+        run: |
+          node scripts/spread-publishing.mjs
+          echo '--- second run must be a no-op ---'
+          node scripts/spread-publishing.mjs
+          echo '--- tomorrow batch (UTC) ---'
+          grep -h "^pubDate: $(date -u -d tomorrow +%F)T" src/content/blog/*.md | sort | uniq -c
+          echo '--- remaining future date-only pubDates ---'
+          grep -hE '^pubDate: [0-9]{4}-[0-9]{2}-[0-9]{2}$' src/content/blog/*.md | sort | uniq -c | tail -5 || true
+      - name: Validate build
+        run: |
+          npm ci
+          npm run build
+      - name: Commit implementation and staggered pubDates
+        run: |
+          rm .github/workflows/spread-bootstrap.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add scripts/spread-publishing.mjs .github/workflows/daily-redeploy.yml .github/workflows/spread-bootstrap.yml src/pages/admin/index.astro src/utils.ts package.json README.md PIPELINE.md src/content/blog
+          git status --short
+          git commit -m "Spread scheduled publishing across 6am-10pm ET, hourly redeploy" -m "Date-only pubDates are rewritten to staggered UTC datetimes by scripts/spread-publishing.mjs (15/day every ~64min, 50/day every ~19min) in the hourly redeploy workflow before the Vercel deploy hook. Admin groups scheduled posts by ET day and shows ET times; formatDate renders in ET. Schema (z.coerce.date) and getPublishedPosts already compare full datetimes."
+          git push
